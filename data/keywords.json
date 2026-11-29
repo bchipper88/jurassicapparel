@@ -2359,20 +2359,34 @@
    ],
    "live_url": "https://jurassicapparel.com/blogs/blog/jurassic-period",
    "shopify_article_id": "gid://shopify/Article/635846197398"
-  }
- ],
- "next_up": [
+  },
   {
    "keyword": "morrison formation",
    "volume": 2900,
    "sd": 29,
    "cpc": 0,
    "intent": "Navigational",
-   "status": "next_up",
-   "verified": "2026-11-28",
+   "status": "published",
+   "verified": "2026-11-29",
    "source": "keyword_overview",
    "seasonality": "Near-flat: 2,400-2,900 most months, Mar-Apr and Aug 3,600",
-   "note": "Day 70 (Sun 2026-11-29). No live post. Run serp_analysis first (navigational intent). Links up to jurassic-period."
+   "note": "Day 70. Late Jurassic formation guide; links up to jurassic-period, 18 dinosaur-facts species posts. Links dinosaur-posters, dinosaur-shirts, dinosaur-puzzles, kids-dinosaur-apparel, Diplodocus poster, Allosaurus hoodie, Serene Pastel Stegosaurus tee, Serene Stegosaurus puzzle, Brontosaurus kids tee.",
+   "date": "2026-11-29",
+   "slug": "morrison-formation"
+  }
+ ],
+ "next_up": [
+  {
+   "keyword": "dinosaur ridge",
+   "volume": 22200,
+   "sd": 24,
+   "cpc": 0.48,
+   "intent": "Informational",
+   "status": "next_up",
+   "verified": "2026-11-29",
+   "source": "keyword_overview",
+   "seasonality": "Dec-Jan 12,100 low, Mar 27,100, May-Jul 33,100 peak",
+   "note": "Day 71 (Mon 2026-11-30). No live post. Visit guide; dinoridge.org will lead the SERP, run serp_analysis first. Links up to morrison-formation. Run weekly rank tracking first."
   }
  ],
  "queued_seasonal": [
@@ -2589,6 +2603,24 @@
    "verified": "2026-11-02",
    "status": "blocked",
    "note": "Flat 49,500 (Dec 33,100). Biggest SD<=30 term found to date. Needs free printable coloring-page image/PDF assets we don't have; owner decision (BACKLOG #61/#67). No live post owns it (2026-11-02)."
+  },
+  {
+   "keyword": "dinosaur national monument",
+   "volume": 33100,
+   "sd": 39,
+   "cpc": 0.82,
+   "verified": "2026-11-29",
+   "seasonality": "Nov-Dec 18,100 low; Jan and Mar-Jul 40,500",
+   "note": "Stretch; NPS owns the SERP. Candidate after dinosaur ridge, ahead of the Jan/Mar ramp."
+  },
+  {
+   "keyword": "stegosaurus vs allosaurus",
+   "volume": 720,
+   "sd": 31,
+   "cpc": 0,
+   "verified": "2026-11-29",
+   "seasonality": "Mar 1,000 peak, otherwise 480-880",
+   "note": "Pairs with allosaurus-vs-t-rex and the spike-in-the-tail fossil."
   }
  ],
  "rescue_queue": [
@@ -3491,6 +3523,27 @@
    "verified": "2026-11-28",
    "source": "keyword_overview",
    "note": "SD 40 at DA 17 and nothing to sell into it. Not queued."
+  },
+  {
+   "keyword": "bone wars",
+   "volume": 1600,
+   "sd": 49,
+   "date": "2026-11-29",
+   "reason": "SD 49 too hard at DA 17; covered as a section of morrison-formation"
+  },
+  {
+   "keyword": "sauropod",
+   "volume": 33100,
+   "sd": 41,
+   "date": "2026-11-29",
+   "reason": "SD 41; no unfair advantage yet (Mar 74,000 school spike). Revisit"
+  },
+  {
+   "keyword": "morrison formation dinosaurs",
+   "volume": 590,
+   "sd": 49,
+   "date": "2026-11-29",
+   "reason": "covered by the morrison-formation dinosaur table"
   }
  ],
  "rescue_content": [
@@ -3610,5 +3663,5 @@
    "verified": "2026-10-29"
   }
  ],
- "last_repull": "2026-11-28"
+ "last_repull": "2026-11-29"
 }

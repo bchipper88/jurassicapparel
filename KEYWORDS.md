@@ -918,16 +918,35 @@ Ubersuggest figure that justified it.
   2026-11-28.
   **LIVE:** https://jurassicapparel.com/blogs/blog/jurassic-period
 
+- ✅ Published (2026-11-29) **morrison formation** — 2,900/mo | Near-flat: 2,400–2,900, Mar–Apr and Aug 3,600 |
+  **SD 29** | $0 CPC | Navigational → `morrison-formation`
+  Day 70, planned target, verified with `keyword_overview` (locId 2840, 2026-11-29): unchanged from 11-28.
+  `serp_analysis` (last collected 2026-11-09, not refreshed): Reddit #1, YouTube, Britannica, a Columbia lecture page,
+  Facebook, ResearchGate, Smithsonian; paleogallery.com (DA 14) at #11. No dedicated, complete guide in the top 10.
+  Angle: at-a-glance table, Arthur Lakes 1877 and the 1896 naming, ash-bed dating (~157–150 Ma), the world (rivers,
+  semi-arid seasonal climate, Lake T'oo'dichi', no flowers, uranium), sauropod niche-splitting, an 18-row dinosaur table
+  linking our species posts, the Brontosaurus comeback, small animals and Fruitafossor, the Bone Wars, famous fossils
+  (Carnegie Quarry, Dippy, Cleveland-Lloyd, Big Al, the spike-in-the-tail vertebra, Sophie, Riggs Hill), sister faunas
+  in Portugal and Tanzania, a where-to-see table, permit rules, kids' facts, 9-question FAQ. Sells into dinosaur-posters,
+  dinosaur-shirts, dinosaur-puzzles, kids-dinosaur-apparel, plus Diplodocus poster, Allosaurus hoodie, Serene Pastel
+  Stegosaurus tee, Serene Stegosaurus puzzle, Brontosaurus kids' tee, all ACTIVE with inventory 2026-11-29.
+
 ## 🎯 NEXT UP
 
-- 🎯 **Day 70 (Sun 2026-11-29): `morrison formation`** — 2,900/mo | **SD 29** | $0 CPC | Navigational
-  (`keyword_overview`, locId 2840, 2026-11-28). Curve: Sep 2025 2,400, Oct 2,900, Nov 2025–Feb 2026 2,400, **Mar–Apr
-  3,600**, May–Jul 2,900, **Aug 3,600**, Sep 2,900. Fairly flat with a spring and a late-summer (dig/trip season) bump,
-  so no seasonal deadline; winnable SD. No live post found (`title:*Morrison* OR handle:*morrison*`, 2026-11-28, zero
-  results). Same shape as `hell-creek-formation` (Day 66): the formation, its age, its dinosaurs (we have live posts for
-  most of them), the Bone Wars, where to see it (Dinosaur National Monument, Cleveland-Lloyd, Morrison/Dinosaur Ridge,
-  Como Bluff). Links up to `jurassic-period`. Navigational intent means the SERP may be led by park/USGS pages: run
-  `serp_analysis` before writing. Fallback: next evergreen item.
+- 🎯 **Day 71 (Mon 2026-11-30): `dinosaur ridge`** — 22,200/mo | **SD 24** | $0.48 CPC | Informational
+  (`keyword_overview`, locId 2840, 2026-11-29). Curve: Oct 2025 22,200, Nov 14,800, **Dec–Jan 12,100 low**, Feb
+  14,800, **Mar 27,100**, Apr 22,200, **May–Jul 33,100 peak**, Aug–Sep 27,100, Oct 22,200. A visit/trip term: publishing
+  now is ~14 weeks ahead of the March ramp and ~22 ahead of the summer peak. Lowest SD for its volume we've seen in the
+  science cluster. No live post (`title:*Ridge* OR handle:*ridge*`, 2026-11-29, zero results). The SERP will be led by
+  dinoridge.org itself: run `serp_analysis` first and only write if there's room for an independent visitor guide
+  (Morrison bones side vs Dakota Sandstone tracks side, Arthur Lakes 1877, what you can see, how long it takes, with
+  kids). Links up to `morrison-formation`. Monday: run weekly rank tracking first. Fallback: next evergreen item.
+
+- ✅ **Day 70 (Sun 2026-11-29): `morrison formation` published** (planned target held, see ✅ Published). Socks
+  rewrite still unapproved. Also pulled: `dinosaur national monument` 33,100 SD 39 (Jan–Jul 40,500; stretch, NPS owns
+  the SERP; held as a candidate after `dinosaur ridge`), `bone wars` 1,600 SD 49 ⏭️, `morrison formation dinosaurs` 590
+  SD 49 (covered by today's table, not targeted), `cleveland lloyd dinosaur quarry` 1,300 SD 39 (covered as a section),
+  `stegosaurus vs allosaurus` 720 SD 31 (Mar 1,000; queued as a later candidate), `sauropod` 33,100 SD 41 ⏭️ for now.
 
 - ✅ **Day 69 (Sat 2026-11-28): `jurassic period` published** (planned target held, see ✅ Published). Socks
   rewrite still unapproved. **`archaeopteryx` is 60,500/mo at SD 30** (Mar–May 74,000), but a live `dinosaur-facts`
