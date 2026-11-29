@@ -2,7 +2,10 @@
 title: "The Morrison Formation: Where America's Jurassic Giants Come From"
 slug: morrison-formation
 date: 2026-11-29
-status: draft
+status: published
+live_url: https://jurassicapparel.com/blogs/blog/morrison-formation
+shopify_article_id: "gid://shopify/Article/635849834646"
+published_at: 2026-11-29T11:08:06Z
 metrics_source: "Ubersuggest live, locId 2840, verified 2026-11-29"
 target_keyword: "morrison formation"
 target_volume: 2900

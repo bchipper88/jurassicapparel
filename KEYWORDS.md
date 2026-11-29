@@ -930,6 +930,7 @@ Ubersuggest figure that justified it.
   in Portugal and Tanzania, a where-to-see table, permit rules, kids' facts, 9-question FAQ. Sells into dinosaur-posters,
   dinosaur-shirts, dinosaur-puzzles, kids-dinosaur-apparel, plus Diplodocus poster, Allosaurus hoodie, Serene Pastel
   Stegosaurus tee, Serene Stegosaurus puzzle, Brontosaurus kids' tee, all ACTIVE with inventory 2026-11-29.
+  **LIVE:** https://jurassicapparel.com/blogs/blog/morrison-formation
 
 ## 🎯 NEXT UP
 
