@@ -945,6 +945,7 @@ Ubersuggest figure that justified it.
   dinoridge.org"), with-kids tips, nearby-stops table, 10 facts, 9-question FAQ. Sells into dinosaur-shirts,
   kids-dinosaur-apparel, dinosaur-hats, dinosaur-purses, plus Brontosaurus Fade adult tee, Brontosaurus kids' tee, Pink
   Stegosaurus toddler tee, Serene Stegosaurus notebook, Fossils purse, all ACTIVE with inventory 2026-11-30.
+  **LIVE:** https://jurassicapparel.com/blogs/blog/dinosaur-ridge
 
 ## 🎯 NEXT UP
 

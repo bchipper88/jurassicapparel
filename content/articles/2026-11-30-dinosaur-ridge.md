@@ -2,7 +2,10 @@
 title: "Dinosaur Ridge, Colorado: A Visitor's Guide to the Bones, the Tracks and the Story Behind Them"
 slug: dinosaur-ridge
 date: 2026-11-30
-status: draft
+status: published
+live_url: https://jurassicapparel.com/blogs/blog/dinosaur-ridge
+shopify_article_id: "gid://shopify/Article/635857010838"
+published_at: 2026-11-30T11:06:58Z
 metrics_source: "Ubersuggest live, locId 2840, verified 2026-11-30"
 target_keyword: "dinosaur ridge"
 target_volume: 22200
