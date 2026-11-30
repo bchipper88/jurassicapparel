@@ -932,16 +932,31 @@ Ubersuggest figure that justified it.
   Stegosaurus tee, Serene Stegosaurus puzzle, Brontosaurus kids' tee, all ACTIVE with inventory 2026-11-29.
   **LIVE:** https://jurassicapparel.com/blogs/blog/morrison-formation
 
+- ✅ Published (2026-11-30) **dinosaur ridge** — 22,200/mo | Visit term: Dec–Jan 12,100 low, Mar 27,100, May–Jul 33,100 |
+  **SD 24** | $0.48 CPC | Informational → `dinosaur-ridge`
+  Day 71, planned target, verified with `keyword_overview` (locId 2840, 2026-11-30): unchanged from 11-29. Secondaries:
+  `dinosaur ridge colorado` 22,200 SD 26 (same curve), `dinosaur ridge trail` 1,000 SD 39 (Dec–Jan 1,600).
+  `serp_analysis` (last collected 2026-11-07, not refreshed): YouTube #1, Tripadvisor #3, History Colorado (DA 62) #6,
+  Instagram, castlepinesconnection.com (DA 39) #9, icr.org, Expedia, coloradoencyclopedia.org (DA 49), AllTrails. AI
+  overview and PAA present. dinoridge.org is not in the collected top 27. Room for an independent visitor guide.
+  Angle: at-a-glance table, why a tilted hogback shows two ages, Arthur Lakes 1877 and Marsh's *Apatosaurus ajax* /
+  *Stegosaurus armatus*, the bone side (in-rock bone, Brontosaur Bulges), state fossil, the 1937 road cut and the track
+  slab (ornithopod/*Caririchnium* vs theropod table), the Dinosaur Freeway, planning (no hours/fees claimed; "check
+  dinoridge.org"), with-kids tips, nearby-stops table, 10 facts, 9-question FAQ. Sells into dinosaur-shirts,
+  kids-dinosaur-apparel, dinosaur-hats, dinosaur-purses, plus Brontosaurus Fade adult tee, Brontosaurus kids' tee, Pink
+  Stegosaurus toddler tee, Serene Stegosaurus notebook, Fossils purse, all ACTIVE with inventory 2026-11-30.
+
 ## 🎯 NEXT UP
 
-- 🎯 **Day 71 (Mon 2026-11-30): `dinosaur ridge`** — 22,200/mo | **SD 24** | $0.48 CPC | Informational
-  (`keyword_overview`, locId 2840, 2026-11-29). Curve: Oct 2025 22,200, Nov 14,800, **Dec–Jan 12,100 low**, Feb
-  14,800, **Mar 27,100**, Apr 22,200, **May–Jul 33,100 peak**, Aug–Sep 27,100, Oct 22,200. A visit/trip term: publishing
-  now is ~14 weeks ahead of the March ramp and ~22 ahead of the summer peak. Lowest SD for its volume we've seen in the
-  science cluster. No live post (`title:*Ridge* OR handle:*ridge*`, 2026-11-29, zero results). The SERP will be led by
-  dinoridge.org itself: run `serp_analysis` first and only write if there's room for an independent visitor guide
-  (Morrison bones side vs Dakota Sandstone tracks side, Arthur Lakes 1877, what you can see, how long it takes, with
-  kids). Links up to `morrison-formation`. Monday: run weekly rank tracking first. Fallback: next evergreen item.
+- 🎯 **Day 72 (Tue 2026-12-01): `dinosaur national monument`** — 33,100/mo | **SD 39** (stretch) | Informational
+  (`keyword_overview`, locId 2840, 2026-11-29; Jan and Mar–Jul 40,500). A visit term like `dinosaur ridge`, so the same
+  14+-week lead applies. NPS owns the SERP, so run `serp_analysis` first and write only if the non-NPS results are thin
+  (a visitor guide to the Quarry Exhibit Hall wall, the Morrison layer, and the Colorado vs Utah sides). It completes
+  the Morrison cluster: `morrison-formation` and `dinosaur-ridge` both link to it once live. Dec 1 is also the monthly
+  scan day, which can override this. Fallback: `stegosaurus vs allosaurus` 720 SD 31.
+
+- ✅ **Day 71 (Mon 2026-11-30): `dinosaur ridge` published** (planned target held, see ✅ Published). Weekly rank
+  tracking ran first. Socks rewrite still unapproved.
 
 - ✅ **Day 70 (Sun 2026-11-29): `morrison formation` published** (planned target held, see ✅ Published). Socks
   rewrite still unapproved. Also pulled: `dinosaur national monument` 33,100 SD 39 (Jan–Jul 40,500; stretch, NPS owns

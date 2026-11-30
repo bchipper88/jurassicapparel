@@ -1727,6 +1727,14 @@ Not urgent enough to act on one week of data: some of this is the 11-19 collecti
 **Next step (agent, Dec 1 scan):** compare two collections (11-19 and the next one) for these five terms; if the swaps
 persist, write a short internal-linking brief per collection. **Ask (owner):** none yet.
 
+**Update 2026-11-30 (weekly pull, 11-19 → 11-26 collection):** the swaps persist and are still moving. `dinosaur purse`
+1 → 11 while `dinosaur purses` 26 → 16; `dinosaur backpacks` 26 → 19 (still a product) while `dinosaur backpack` 2 → 1
+(blog post); `dinosaur clothes for adults` 2 → 35 (a product page replaced the collection); `dinosaur hoodie` 18 → 4. New
+instance: `irritator` (14,800/mo) jumped 37 → 4, but the URL is the **tag page** `/blogs/dinosaur-facts/tagged/irritator`,
+not the Irritator article. Tag pages are thin and unstable; the article should hold that rank. Two collections now show
+the pattern, so the Dec 1 scan writes the internal-linking briefs (purses, backpacks, adult apparel) and checks why the
+Irritator article lost out to its own tag page.
+
 ## 78. Two live `dinosaur-facts` posts are labeled with the wrong period 🟢 LOW — blog accuracy — added 2026-11-27
 
 Found during the Day 68 Shopify title search for Cretaceous posts:
