@@ -1,6 +1,6 @@
 {
   "_comment": "Shopify catalog snapshot. The internal-link map. Refresh monthly (CLAUDE.md monthly routine). Never link to a collection in empty_collections_do_not_link or draft_heavy_do_not_link. NOTE: a collection's product count includes DRAFT products, which are invisible to customers — always verify ACTIVE count before linking.",
-  "snapshot_date": "2026-11-01",
+  "snapshot_date": "2026-12-01",
   "shop": {
     "name": "Jurassic Apparel",
     "domain": "jurassicapparel.com",
@@ -84,30 +84,34 @@
       {
         "handle": "adult-dinosaur-apparel",
         "title": "Adult Dinosaur Apparel",
-        "products": 472,
+        "products": 483,
         "active": 448,
-        "active_verified": "2026-11-01"
+        "active_verified": "2026-11-01",
+        "products_verified": "2026-12-01"
       },
       {
         "handle": "adult-dinosaur-shirt",
         "title": "Adult Dinosaur Shirt",
-        "products": 110,
+        "products": 112,
         "active": 107,
-        "active_verified": "2026-11-01"
+        "active_verified": "2026-11-01",
+        "products_verified": "2026-12-01"
       },
       {
         "handle": "adult-dinosaur-hoodie",
         "title": "Adult Dinosaur Hoodie",
-        "products": 53,
+        "products": 58,
         "active": 51,
-        "active_verified": "2026-11-01"
+        "active_verified": "2026-11-01",
+        "products_verified": "2026-12-01"
       },
       {
         "handle": "shoes-adult",
         "title": "Dinosaur Shoes For Adults",
         "products": 62,
         "active": 55,
-        "active_verified": "2026-11-01"
+        "active_verified": "2026-11-01",
+        "products_verified": "2026-12-01"
       }
     ],
     "mens": [
@@ -116,42 +120,48 @@
         "title": "Men's Dinosaur T-Shirts",
         "products": 62,
         "active": 59,
-        "active_verified": "2026-11-01"
+        "active_verified": "2026-11-01",
+        "products_verified": "2026-12-01"
       },
       {
         "handle": "mens-unisex-shirts",
         "title": "Dinosaur Shirt Mens",
-        "products": 86,
+        "products": 88,
         "active": 83,
-        "active_verified": "2026-11-01"
+        "active_verified": "2026-11-01",
+        "products_verified": "2026-12-01"
       },
       {
         "handle": "mens-unisex-shoes",
         "title": "Dinosaur Shoes Mens",
         "products": 32,
         "active": 31,
-        "active_verified": "2026-11-01"
+        "active_verified": "2026-11-01",
+        "products_verified": "2026-12-01"
       },
       {
         "handle": "mens-dinosaur-sweatshirts",
         "title": "Men's Dinosaur Sweatshirts",
-        "products": 20,
+        "products": 23,
         "active": 20,
-        "active_verified": "2026-11-01"
+        "active_verified": "2026-11-01",
+        "products_verified": "2026-12-01"
       },
       {
         "handle": "dinosaur-socks-mens",
         "title": "Dinosaur Socks Mens",
         "products": 34,
         "active": 34,
-        "active_verified": "2026-11-01"
+        "active_verified": "2026-11-01",
+        "products_verified": "2026-12-01"
       },
       {
         "handle": "dadasaurus-collection",
         "title": "Dadasaurus Collection",
         "products": 12,
         "active": 12,
-        "active_verified": "2026-11-01"
+        "active_verified": "2026-11-01",
+        "products_verified": "2026-12-01"
       }
     ],
     "womens": [
@@ -160,122 +170,139 @@
         "title": "Dinosaur Dresses & Skirts",
         "products": 69,
         "active": 65,
-        "active_verified": "2026-11-01"
+        "active_verified": "2026-11-01",
+        "products_verified": "2026-12-01"
       },
       {
         "handle": "dinosaur-shoes-womens",
         "title": "Dinosaur Shoes Womens",
         "products": 55,
         "active": 48,
-        "active_verified": "2026-11-01"
+        "active_verified": "2026-11-01",
+        "products_verified": "2026-12-01"
       },
       {
         "handle": "womens-shirts",
         "title": "Dinosaur Shirt Womens",
         "products": 45,
         "active": 44,
-        "active_verified": "2026-11-01"
+        "active_verified": "2026-11-01",
+        "products_verified": "2026-12-01"
       },
       {
         "handle": "womens-dinosaur-hoodies",
         "title": "Women's Dinosaur Hoodies",
-        "products": 30,
+        "products": 34,
         "active": 30,
-        "active_verified": "2026-11-01"
+        "active_verified": "2026-11-01",
+        "products_verified": "2026-12-01"
       },
       {
         "handle": "womens-dinosaur-swimsuits",
         "title": "Womens Dinosaur Swimsuits",
         "products": 14,
         "active": 14,
-        "active_verified": "2026-11-01"
+        "active_verified": "2026-11-01",
+        "products_verified": "2026-12-01"
       },
       {
         "handle": "womens-dinosaur-tank-tops",
         "title": "Women's Dinosaur Tank Tops",
         "products": 9,
         "active": 9,
-        "active_verified": "2026-11-01"
+        "active_verified": "2026-11-01",
+        "products_verified": "2026-12-01"
       },
       {
         "handle": "mamasaurus",
         "title": "Mamasaurus Collection",
         "products": 21,
         "active": 21,
-        "active_verified": "2026-11-01"
+        "active_verified": "2026-11-01",
+        "products_verified": "2026-12-01"
       }
     ],
     "kids": [
       {
         "handle": "kids-dinosaur-apparel",
         "title": "Kids Dinosaur Apparel",
-        "products": 209,
+        "products": 210,
         "active": 199,
-        "active_verified": "2026-11-01"
+        "active_verified": "2026-11-01",
+        "products_verified": "2026-12-01"
       },
       {
         "handle": "girls-dinosaur-apparel",
         "title": "Girls Dinosaur Apparel",
-        "products": 123,
+        "products": 124,
         "active": 115,
-        "active_verified": "2026-11-01"
+        "active_verified": "2026-11-01",
+        "products_verified": "2026-12-01"
       },
       {
         "handle": "boys-dinosaur-apparel",
         "title": "Boys Dinosaur Apparel",
-        "products": 85,
+        "products": 86,
         "active": 78,
-        "active_verified": "2026-11-01"
+        "active_verified": "2026-11-01",
+        "products_verified": "2026-12-01"
       },
       {
         "handle": "dinosaur-shirts-for-girls",
         "title": "Girls Dinosaur Shirts",
         "products": 44,
         "active": 42,
-        "active_verified": "2026-11-01"
+        "active_verified": "2026-11-01",
+        "products_verified": "2026-12-01"
       },
       {
         "handle": "boys-dinosaur-shirts",
         "title": "Boys Dinosaur Shirts",
         "products": 42,
         "active": 40,
-        "active_verified": "2026-11-01"
+        "active_verified": "2026-11-01",
+        "products_verified": "2026-12-01"
       },
       {
         "handle": "toddler-apparel",
         "title": "Toddler Apparel",
-        "products": 45,
+        "products": 47,
         "active": 45,
-        "active_verified": "2026-11-01"
+        "active_verified": "2026-11-01",
+        "products_verified": "2026-12-01"
       },
       {
         "handle": "dinosaur-baby-outfit",
         "title": "Dinosaur Baby Outfit",
-        "products": 49,
+        "products": 50,
         "active": 47,
         "active_verified": "2026-11-01",
-        "note": "5 ACTIVE organic bodysuits are unbuyable (BACKLOG #48)"
+        "note": "5 ACTIVE organic bodysuits are unbuyable (BACKLOG #48)",
+        "products_verified": "2026-12-01"
       },
       {
         "handle": "dinosaur-shoes-for-kids",
         "title": "Dinosaur Shoes Kids",
         "products": 29,
         "active": 27,
-        "active_verified": "2026-11-01"
+        "active_verified": "2026-11-01",
+        "products_verified": "2026-12-01"
       },
       {
         "handle": "girls-shoes",
         "title": "Girls Dinosaur Shoes",
         "products": 28,
         "active": 26,
-        "active_verified": "2026-11-01"
+        "active_verified": "2026-11-01",
+        "products_verified": "2026-12-01"
       },
       {
         "handle": "boys-shoes",
         "title": "Boys Dinosaur Shoes",
         "products": 21,
         "active": 20,
-        "active_verified": "2026-11-01"
+        "active_verified": "2026-11-01",
+        "products_verified": "2026-12-01"
       },
       {
         "handle": "baby-dinosaur-bodysuits",
@@ -283,72 +310,82 @@
         "products": 27,
         "active": 25,
         "active_verified": "2026-11-01",
-        "note": "5 of the 18 ACTIVE are organic bodysuits that cannot be bought (BACKLOG #48)"
+        "note": "5 of the 18 ACTIVE are organic bodysuits that cannot be bought (BACKLOG #48)",
+        "products_verified": "2026-12-01"
       },
       {
         "handle": "toddler-shirts",
         "title": "Toddler Dinosaur Shirts",
-        "products": 22,
+        "products": 23,
         "active": 22,
-        "active_verified": "2026-11-01"
+        "active_verified": "2026-11-01",
+        "products_verified": "2026-12-01"
       },
       {
         "handle": "kids-dinosaur-hoodie",
         "title": "Kids Dinosaur Hoodie",
         "products": 14,
         "active": 14,
-        "active_verified": "2026-11-01"
+        "active_verified": "2026-11-01",
+        "products_verified": "2026-12-01"
       },
       {
         "handle": "boys-hoodies",
         "title": "Boys Dinosaur Hoodies",
         "products": 7,
         "active": 7,
-        "active_verified": "2026-11-01"
+        "active_verified": "2026-11-01",
+        "products_verified": "2026-12-01"
       },
       {
         "handle": "girls-dinosaur-hoodies",
         "title": "Girls Dinosaur Hoodies",
         "products": 7,
         "active": 7,
-        "active_verified": "2026-11-01"
+        "active_verified": "2026-11-01",
+        "products_verified": "2026-12-01"
       }
     ],
     "core": [
       {
         "handle": "dinosaur-apparel",
         "title": "Dinosaur Apparel",
-        "products": 627,
+        "products": 639,
         "active": 595,
-        "active_verified": "2026-11-01"
+        "active_verified": "2026-11-01",
+        "products_verified": "2026-12-01"
       },
       {
         "handle": "dinosaur-shirts",
         "title": "Dinosaur Shirts",
-        "products": 217,
+        "products": 220,
         "active": 212,
-        "active_verified": "2026-11-01"
+        "active_verified": "2026-11-01",
+        "products_verified": "2026-12-01"
       },
       {
         "handle": "dinosaur-shoes-dinosaur-sneakers",
         "title": "Dinosaur Shoes",
         "products": 84,
         "active": 76,
-        "active_verified": "2026-11-01"
+        "active_verified": "2026-11-01",
+        "products_verified": "2026-12-01"
       },
       {
         "handle": "dinosaur-hoodie",
         "title": "Dinosaur Hoodies",
-        "products": 67,
+        "products": 72,
         "active": 65,
-        "active_verified": "2026-11-01"
+        "active_verified": "2026-11-01",
+        "products_verified": "2026-12-01"
       },
       {
         "handle": "dinosaur-leggings",
         "title": "Dinosaur Leggings",
         "products": 40,
         "active": 40,
-        "active_verified": "2026-11-01"
+        "active_verified": "2026-11-01",
+        "products_verified": "2026-12-01"
       },
       {
         "handle": "dinosaur-socks",
@@ -356,35 +393,40 @@
         "products": 36,
         "active": 35,
         "active_verified": "2026-11-01",
-        "note": "35 ACTIVE + 1 UNLISTED (sublimation-crew-socks-sketch2), 2026-10-01."
+        "note": "35 ACTIVE + 1 UNLISTED (sublimation-crew-socks-sketch2), 2026-10-01.",
+        "products_verified": "2026-12-01"
       },
       {
         "handle": "dinosaur-high-tops",
         "title": "Dinosaur High Tops",
         "products": 30,
         "active": 29,
-        "active_verified": "2026-11-01"
+        "active_verified": "2026-11-01",
+        "products_verified": "2026-12-01"
       },
       {
         "handle": "dinosaur-swimsuits",
         "title": "Dinosaur Swimsuits",
         "products": 25,
         "active": 25,
-        "active_verified": "2026-11-01"
+        "active_verified": "2026-11-01",
+        "products_verified": "2026-12-01"
       },
       {
         "handle": "dinosaur-polos",
         "title": "Dinosaur Polo's",
-        "products": 15,
+        "products": 16,
         "active": 15,
-        "active_verified": "2026-11-01"
+        "active_verified": "2026-11-01",
+        "products_verified": "2026-12-01"
       },
       {
         "handle": "dinosaur-hawaiian-shirts",
         "title": "Dinosaur Hawaiian Shirts",
-        "products": 10,
+        "products": 11,
         "active": 10,
-        "active_verified": "2026-11-01"
+        "active_verified": "2026-11-01",
+        "products_verified": "2026-12-01"
       }
     ],
     "accessories_home": [
@@ -394,7 +436,8 @@
         "products": 92,
         "active": 90,
         "active_verified": "2026-11-01",
-        "note": "2026-09-28: 84 ACTIVE (paged count). The 2026-09-24 figure of 50 was one 50-item page, not the total. 26 designs offer 20 oz. 2026-10-01: active 84 -> 85 (paged recount)."
+        "note": "2026-09-28: 84 ACTIVE (paged count). The 2026-09-24 figure of 50 was one 50-item page, not the total. 26 designs offer 20 oz. 2026-10-01: active 84 -> 85 (paged recount).",
+        "products_verified": "2026-12-01"
       },
       {
         "handle": "disappearing-dinosaur-mug",
@@ -402,7 +445,8 @@
         "products": 2,
         "active": 2,
         "active_verified": "2026-11-01",
-        "note": "Smart collection on product type 'Mug - Disappearing'. Misses Raptor Watching (typed 'Mug'). BACKLOG #32."
+        "note": "Smart collection on product type 'Mug - Disappearing'. Misses Raptor Watching (typed 'Mug'). BACKLOG #32.",
+        "products_verified": "2026-12-01"
       },
       {
         "handle": "phone-cases",
@@ -410,35 +454,40 @@
         "products": 62,
         "active": 62,
         "active_verified": "2026-11-01",
-        "note": "2026-10-01: active 50 -> 62 (paged recount)."
+        "note": "2026-10-01: active 50 -> 62 (paged recount).",
+        "products_verified": "2026-12-01"
       },
       {
         "handle": "dinosaur-tote-bag",
         "title": "Dinosaur Tote Bag",
         "products": 50,
         "active": 50,
-        "active_verified": "2026-11-01"
+        "active_verified": "2026-11-01",
+        "products_verified": "2026-12-01"
       },
       {
         "handle": "dinosaur-stickers",
         "title": "Dinosaur Stickers",
         "products": 31,
         "active": 29,
-        "active_verified": "2026-11-01"
+        "active_verified": "2026-11-01",
+        "products_verified": "2026-12-01"
       },
       {
         "handle": "toys",
         "title": "Dinosaur Toys",
         "products": 30,
         "active": 0,
-        "active_verified": "2026-11-01"
+        "active_verified": "2026-11-01",
+        "products_verified": "2026-12-01"
       },
       {
         "handle": "dinosaur-purses",
         "title": "Dinosaur Purses",
         "products": 24,
         "active": 24,
-        "active_verified": "2026-11-01"
+        "active_verified": "2026-11-01",
+        "products_verified": "2026-12-01"
       },
       {
         "handle": "dinosaur-hats",
@@ -446,21 +495,24 @@
         "products": 22,
         "active": 20,
         "active_verified": "2026-11-01",
-        "note": "2026-10-26: 20 ACTIVE (9 bucket, 7 dad, 1 trucker, 3 beanies); DRAFT: Diplodocus dad hat, DILF Fossils hat."
+        "note": "2026-10-26: 20 ACTIVE (9 bucket, 7 dad, 1 trucker, 3 beanies); DRAFT: Diplodocus dad hat, DILF Fossils hat.",
+        "products_verified": "2026-12-01"
       },
       {
         "handle": "dinosaur-backpack",
         "title": "Dinosaur Backpacks",
         "products": 14,
         "active": 14,
-        "active_verified": "2026-11-01"
+        "active_verified": "2026-11-01",
+        "products_verified": "2026-12-01"
       },
       {
         "handle": "dinosaur-puzzles",
         "title": "Dinosaur Puzzles",
         "products": 14,
         "active": 14,
-        "active_verified": "2026-11-01"
+        "active_verified": "2026-11-01",
+        "products_verified": "2026-12-01"
       },
       {
         "handle": "dinosaur-pillows-cases",
@@ -468,7 +520,8 @@
         "products": 11,
         "active": 9,
         "active_verified": "2026-11-01",
-        "note": "Duplicate of dinosaur-throw-pillow (same 11 products). Link dinosaur-throw-pillow instead. BACKLOG #2/#36."
+        "note": "Duplicate of dinosaur-throw-pillow (same 11 products). Link dinosaur-throw-pillow instead. BACKLOG #2/#36.",
+        "products_verified": "2026-12-01"
       },
       {
         "handle": "dinosaur-throw-pillow",
@@ -476,22 +529,25 @@
         "products": 11,
         "active": 9,
         "active_verified": "2026-11-01",
-        "note": "2026-10-01: 6 shaped (10/16/22in, $29.99-$34.54) + 3 square ACTIVE; 2 personalized DRAFT. Same 11 products as dinosaur-pillows-cases (BACKLOG #36)."
+        "note": "2026-10-01: 6 shaped (10/16/22in, $29.99-$34.54) + 3 square ACTIVE; 2 personalized DRAFT. Same 11 products as dinosaur-pillows-cases (BACKLOG #36).",
+        "products_verified": "2026-12-01"
       },
       {
         "handle": "dinosaur-blankets",
         "title": "Dinosaur Blankets",
-        "products": 12,
+        "products": 13,
         "active": 12,
         "active_verified": "2026-11-01",
-        "note": "2026-10-20: 10 -> 12 (Museum Dinosaurs sherpa, Dino Nursery baby fleece added). 9 printed/sherpa/woven throws, 2 hooded, 1 baby fleece (ships from Latvia)."
+        "note": "2026-10-20: 10 -> 12 (Museum Dinosaurs sherpa, Dino Nursery baby fleece added). 9 printed/sherpa/woven throws, 2 hooded, 1 baby fleece (ships from Latvia).",
+        "products_verified": "2026-12-01"
       },
       {
         "handle": "dinosaur-ties",
         "title": "Dinosaur Ties",
         "products": 9,
         "active": 7,
-        "active_verified": "2026-11-01"
+        "active_verified": "2026-11-01",
+        "products_verified": "2026-12-01"
       },
       {
         "handle": "dinosaur-posters",
@@ -499,21 +555,24 @@
         "products": 16,
         "active": 15,
         "active_verified": "2026-11-01",
-        "note": "2026-10-18: 8 -> 15 (collection productsCount 15; 15 ACTIVE products of type *poster*). 2026-10-19: productsCount 16; the 16th is a DRAFT personalized photo poster (dino-scene-personalized-photo-dinosaur-poster), not linkable. Still 15 ACTIVE."
+        "note": "2026-10-18: 8 -> 15 (collection productsCount 15; 15 ACTIVE products of type *poster*). 2026-10-19: productsCount 16; the 16th is a DRAFT personalized photo poster (dino-scene-personalized-photo-dinosaur-poster), not linkable. Still 15 ACTIVE.",
+        "products_verified": "2026-12-01"
       },
       {
         "handle": "dinosaur-dog-bandanas",
         "title": "Dinosaur Dog Bandanas",
         "products": 6,
         "active": 6,
-        "active_verified": "2026-11-01"
+        "active_verified": "2026-11-01",
+        "products_verified": "2026-12-01"
       },
       {
         "handle": "dinosaur-bandanas",
         "title": "Dinosaur Bandanas",
         "products": 6,
         "active": 6,
-        "active_verified": "2026-11-01"
+        "active_verified": "2026-11-01",
+        "products_verified": "2026-12-01"
       },
       {
         "handle": "dinosaur-jewelry",
@@ -527,15 +586,17 @@
         "title": "Dinosaur Flip Flops",
         "products": 4,
         "active": 4,
-        "active_verified": "2026-11-01"
+        "active_verified": "2026-11-01",
+        "products_verified": "2026-12-01"
       },
       {
         "handle": "dinosaur-printables",
         "title": "Dinosaur Printables",
-        "products": 11,
+        "products": 12,
         "active": 11,
         "active_verified": "2026-11-01",
-        "note": "2026-10-19: added to the map. 11 ACTIVE digital downloads (7 wall-art prints $5.99, 3 coloring pages $3.99, 1 coloring 3-pack $7.99). Created around 2026-10-16 outside this routine."
+        "note": "2026-10-19: added to the map. 11 ACTIVE digital downloads (7 wall-art prints $5.99, 3 coloring pages $3.99, 1 coloring 3-pack $7.99). Created around 2026-10-16 outside this routine.",
+        "products_verified": "2026-12-01"
       },
       {
         "handle": "dinosaur-bedding",
@@ -543,7 +604,8 @@
         "products": 8,
         "active": 8,
         "active_verified": "2026-11-01",
-        "note": "2026-10-21: re-verified 8 ACTIVE, all availableForSale. 2026-10-20: added to the map. Created 2026-10-19 (gid://shopify/Collection/510046306454). 8 ACTIVE duvet covers, Twin/Twin XL $94.99, Queen $109.99, King $124.99; cover only (no insert, no pillowcases); 2-5 + 4-6 business days. 2 are Christmas prints."
+        "note": "2026-10-21: re-verified 8 ACTIVE, all availableForSale. 2026-10-20: added to the map. Created 2026-10-19 (gid://shopify/Collection/510046306454). 8 ACTIVE duvet covers, Twin/Twin XL $94.99, Queen $109.99, King $124.99; cover only (no insert, no pillowcases); 2-5 + 4-6 business days. 2 are Christmas prints.",
+        "products_verified": "2026-12-01"
       },
       {
         "handle": "dinosaur-beanie",
@@ -551,38 +613,43 @@
         "products": 3,
         "active": 3,
         "active_verified": "2026-11-01",
-        "note": "2026-10-20: was empty; now 3 ACTIVE (Dino Nuggies embroidered, Fossil Hunter embroidered, Museum Dinosaurs). Moved off the empty list."
+        "note": "2026-10-20: was empty; now 3 ACTIVE (Dino Nuggies embroidered, Fossil Hunter embroidered, Museum Dinosaurs). Moved off the empty list.",
+        "products_verified": "2026-12-01"
       }
     ],
     "seasonal": [
       {
         "handle": "dinosaur-christmas",
         "title": "Dinosaur Christmas",
-        "products": 72,
+        "products": 86,
         "active": 65,
         "active_verified": "2026-11-01",
-        "note": "2026-09-29: 45 ACTIVE / 7 DRAFT (the deliberate Christmas pajamas, BACKLOG #0), paged count. Merry Little Rexmas sweatshirt and Christmas Arms Rex mug are NOT members (BACKLOG #34)."
+        "note": "2026-09-29: 45 ACTIVE / 7 DRAFT (the deliberate Christmas pajamas, BACKLOG #0), paged count. Merry Little Rexmas sweatshirt and Christmas Arms Rex mug are NOT members (BACKLOG #34).",
+        "products_verified": "2026-12-01"
       },
       {
         "handle": "christmas-dinosaur-stockings",
         "title": "Dinosaur Christmas Stockings",
         "products": 16,
         "active": 16,
-        "active_verified": "2026-11-01"
+        "active_verified": "2026-11-01",
+        "products_verified": "2026-12-01"
       },
       {
         "handle": "4th-of-july-dinosaur-apparel",
         "title": "4th of July Dinosaur Apparel",
         "products": 12,
         "active": 12,
-        "active_verified": "2026-11-01"
+        "active_verified": "2026-11-01",
+        "products_verified": "2026-12-01"
       },
       {
         "handle": "dinosaur-christmas-ornaments",
         "title": "Dinosaur Christmas Ornaments",
         "products": 10,
         "active": 10,
-        "active_verified": "2026-11-01"
+        "active_verified": "2026-11-01",
+        "products_verified": "2026-12-01"
       },
       {
         "handle": "dinosaur-christmas-pajamas",
@@ -596,68 +663,77 @@
         "title": "Dinosaur Christmas Wrapping Paper",
         "products": 6,
         "active": 6,
-        "active_verified": "2026-11-01"
+        "active_verified": "2026-11-01",
+        "products_verified": "2026-12-01"
       },
       {
         "handle": "matching-family-dinosaur-christmas-pajamas",
         "title": "Matching Family Dinosaur Christmas Pajamas",
-        "products": 7,
+        "products": 8,
         "active": 7,
         "active_verified": "2026-11-01",
-        "note": "New (found 2026-10-23). Cozy Christmas Dinos print: adult PJ pants, women's PJ top + pants, kids 2T-7 and youth 8-20 leggings, baby bodysuit 12M-24M, Christmas Dinosaur Pattern Hoodie. All ACTIVE and buyable. NOT the BACKLOG #0 drafts; those live in dinosaur-christmas-pajamas(-1)."
+        "note": "New (found 2026-10-23). Cozy Christmas Dinos print: adult PJ pants, women's PJ top + pants, kids 2T-7 and youth 8-20 leggings, baby bodysuit 12M-24M, Christmas Dinosaur Pattern Hoodie. All ACTIVE and buyable. NOT the BACKLOG #0 drafts; those live in dinosaur-christmas-pajamas(-1).",
+        "products_verified": "2026-12-01"
       },
       {
         "handle": "dinosaur-christmas-sweaters",
         "title": "Dinosaur Ugly Christmas Sweaters",
-        "products": 13,
+        "products": 17,
         "active": 13,
         "active_verified": "2026-11-01",
-        "note": "New (found 2026-10-25, collection updated 2026-10-24). 9 jacquard-knit adult sweaters (3XS-3XL, $79.99-83.99, knitted to order in China: 7-14 + 6-9 days) + 3 printed Christmas sweatshirts (Tree Rex, Merry Little Rexmas, T-Rex Winter Forest). 1 DRAFT: Jingle Bell Roar youth sweatshirt. Storefront products.json shows 12. 2026-11-01: 13/13 ACTIVE; the Jingle Bell Roar youth sweatshirt draft is now live."
+        "note": "New (found 2026-10-25, collection updated 2026-10-24). 9 jacquard-knit adult sweaters (3XS-3XL, $79.99-83.99, knitted to order in China: 7-14 + 6-9 days) + 3 printed Christmas sweatshirts (Tree Rex, Merry Little Rexmas, T-Rex Winter Forest). 1 DRAFT: Jingle Bell Roar youth sweatshirt. Storefront products.json shows 12. 2026-11-01: 13/13 ACTIVE; the Jingle Bell Roar youth sweatshirt draft is now live.",
+        "products_verified": "2026-12-01"
       }
     ],
     "gifting": [
       {
         "handle": "best-sellers",
         "title": "Best Sellers",
-        "products": 1158,
+        "products": 1174,
         "active": 1039,
-        "active_verified": "2026-11-01"
+        "active_verified": "2026-11-01",
+        "products_verified": "2026-12-01"
       },
       {
         "handle": "new-arrivals",
         "title": "New Arrivals",
-        "products": 1160,
+        "products": 1177,
         "active": 1040,
-        "active_verified": "2026-11-01"
+        "active_verified": "2026-11-01",
+        "products_verified": "2026-12-01"
       },
       {
         "handle": "dinosaur-gifts-for-girlfriend",
         "title": "Dinosaur Gifts for Girlfriend",
-        "products": 328,
+        "products": 336,
         "active": 312,
-        "active_verified": "2026-11-01"
+        "active_verified": "2026-11-01",
+        "products_verified": "2026-12-01"
       },
       {
         "handle": "womens-best-sellers",
         "title": "Women's Best Sellers",
-        "products": 328,
+        "products": 336,
         "active": 312,
-        "active_verified": "2026-11-01"
+        "active_verified": "2026-11-01",
+        "products_verified": "2026-12-01"
       },
       {
         "handle": "mens-best-sellers",
         "title": "Men's Best Sellers",
-        "products": 245,
+        "products": 255,
         "active": 232,
-        "active_verified": "2026-11-01"
+        "active_verified": "2026-11-01",
+        "products_verified": "2026-12-01"
       },
       {
         "handle": "unique-dinosaur-gifts",
         "title": "Unique Dinosaur Gifts",
-        "products": 46,
+        "products": 49,
         "active": 46,
         "active_verified": "2026-11-01",
-        "note": "2026-11-01: grew 3 -> 46, all ACTIVE."
+        "note": "2026-11-01: grew 3 -> 46, all ACTIVE.",
+        "products_verified": "2026-12-01"
       }
     ],
     "unmapped_2026_10_01": [
@@ -678,63 +754,73 @@
         "handle": "on-sale",
         "products": 4,
         "active": 0,
-        "active_verified": "2026-11-01"
+        "active_verified": "2026-11-01",
+        "products_verified": "2026-12-01"
       },
       {
         "handle": "personalized",
         "products": 9,
         "active": 4,
         "active_verified": "2026-11-01",
-        "note": "2026-11-01: 9 products / 4 ACTIVE (ornament, stocking, 2 kids name/birthday tees); 5 DRAFT."
+        "note": "2026-11-01: 9 products / 4 ACTIVE (ornament, stocking, 2 kids name/birthday tees); 5 DRAFT.",
+        "products_verified": "2026-12-01"
       },
       {
         "handle": "funny-dinosaur-shirts",
         "products": 4,
         "active": 4,
-        "active_verified": "2026-11-01"
+        "active_verified": "2026-11-01",
+        "products_verified": "2026-12-01"
       },
       {
         "handle": "dinosaur-ornaments",
         "products": 10,
         "active": 10,
         "active_verified": "2026-11-01",
-        "note": "Duplicate collection; link the kept one instead (duplicate_collections)."
+        "note": "Duplicate collection; link the kept one instead (duplicate_collections).",
+        "products_verified": "2026-12-01"
       },
       {
         "handle": "baby-girl-dinosaur-clothes",
         "products": 39,
         "active": 37,
-        "active_verified": "2026-11-01"
+        "active_verified": "2026-11-01",
+        "products_verified": "2026-12-01"
       },
       {
         "handle": "dinosaur-baby-bibs",
         "products": 5,
         "active": 5,
-        "active_verified": "2026-11-01"
+        "active_verified": "2026-11-01",
+        "products_verified": "2026-12-01"
       },
       {
         "handle": "dinosaur-laptop-bags",
         "products": 2,
         "active": 2,
-        "active_verified": "2026-11-01"
+        "active_verified": "2026-11-01",
+        "products_verified": "2026-12-01"
       },
       {
         "handle": "america-dinosaurs",
         "products": 17,
         "active": 16,
-        "active_verified": "2026-11-01"
+        "active_verified": "2026-11-01",
+        "products_verified": "2026-12-01"
       },
       {
         "handle": "dinosaur-flower-pots",
         "products": 2,
         "active": 2,
-        "active_verified": "2026-11-01"
+        "active_verified": "2026-11-01",
+        "products_verified": "2026-12-01"
       },
       {
         "handle": "dinosaur-leggings-plus-size",
         "products": 15,
         "active": 15,
-        "active_verified": "2026-11-01"
+        "active_verified": "2026-11-01",
+        "products_verified": "2026-12-01"
       },
       {
         "handle": "dinosaur-earrings",
@@ -753,60 +839,69 @@
         "handle": "dinosaur-flags",
         "products": 1,
         "active": 1,
-        "active_verified": "2026-11-01"
+        "active_verified": "2026-11-01",
+        "products_verified": "2026-12-01"
       },
       {
         "handle": "dinosaur-welcome-mats",
         "products": 2,
         "active": 2,
-        "active_verified": "2026-11-01"
+        "active_verified": "2026-11-01",
+        "products_verified": "2026-12-01"
       },
       {
         "handle": "womens-dinosaur-sweatshirts",
-        "products": 21,
+        "products": 24,
         "active": 21,
-        "active_verified": "2026-11-01"
+        "active_verified": "2026-11-01",
+        "products_verified": "2026-12-01"
       },
       {
         "handle": "womens-just-arrived",
-        "products": 328,
+        "products": 336,
         "active": 312,
-        "active_verified": "2026-11-01"
+        "active_verified": "2026-11-01",
+        "products_verified": "2026-12-01"
       },
       {
         "handle": "mens-dinosaur-swimsuits",
         "products": 4,
         "active": 4,
-        "active_verified": "2026-11-01"
+        "active_verified": "2026-11-01",
+        "products_verified": "2026-12-01"
       },
       {
         "handle": "mens-just-arrived",
-        "products": 245,
+        "products": 255,
         "active": 232,
-        "active_verified": "2026-11-01"
+        "active_verified": "2026-11-01",
+        "products_verified": "2026-12-01"
       },
       {
         "handle": "boys-shirts",
         "products": 42,
         "active": 40,
-        "active_verified": "2026-11-01"
+        "active_verified": "2026-11-01",
+        "products_verified": "2026-12-01"
       },
       {
         "handle": "dinosaur-nuggie-clothing",
-        "products": 48,
+        "products": 51,
         "active": 43,
         "active_verified": "2026-11-01",
-        "note": "2026-10-28: 47 products, 40 ACTIVE / 4 DRAFT / 3 ARCHIVED (line grew in October: pajama pants, joggers, bomber jacket, duvet cover, beanie, apron and more). 2026-10-11: 26 products, 22 ACTIVE / 4 DRAFT (pins set, women's pajama shorts, Dino Nuggies Stack T-Shirt, Dino Nuggies T-Shirt)."
+        "note": "2026-10-28: 47 products, 40 ACTIVE / 4 DRAFT / 3 ARCHIVED (line grew in October: pajama pants, joggers, bomber jacket, duvet cover, beanie, apron and more). 2026-10-11: 26 products, 22 ACTIVE / 4 DRAFT (pins set, women's pajama shorts, Dino Nuggies Stack T-Shirt, Dino Nuggies T-Shirt).",
+        "products_verified": "2026-12-01"
       }
     ],
     "unmapped_2026_11_01": [
       {
         "handle": "dinosaur-gifts",
         "title": "Dinosaur Gifts",
-        "products": 56,
+        "products": 61,
         "active": 56,
         "active_verified": "2026-11-01",
-        "note": "New collection, first seen in the 2026-11-01 refresh."
+        "note": "New collection, first seen in the 2026-11-01 refresh.",
+        "products_verified": "2026-12-01"
       },
       {
         "handle": "black-friday",
@@ -814,7 +909,42 @@
         "products": 217,
         "active": 217,
         "active_verified": "2026-11-01",
-        "note": "New collection, first seen in the 2026-11-01 refresh."
+        "note": "New collection, first seen in the 2026-11-01 refresh.",
+        "products_verified": "2026-12-01"
+      }
+    ],
+    "unmapped_2026_12_01": [
+      {
+        "handle": "dinosaur-gifts-for-adults",
+        "title": "Dinosaur Gifts for Adults",
+        "products": 32,
+        "active": 32,
+        "active_verified": "2026-12-01",
+        "note": "New (created 2026-11-16). 32 ACTIVE; 2 at totalInventory 0, so check a product before linking it."
+      },
+      {
+        "handle": "dinosaur-pajamas",
+        "title": "Dinosaur Pajamas",
+        "products": 9,
+        "active": 9,
+        "active_verified": "2026-12-01",
+        "note": "New (created 2026-11-09). 9 ACTIVE with inventory. Not the BACKLOG #0 Christmas pajama drafts."
+      },
+      {
+        "handle": "dinosaur-sweatshirts",
+        "title": "Dinosaur Sweatshirts",
+        "products": 16,
+        "active": 16,
+        "active_verified": "2026-12-01",
+        "note": "New (created 2026-11-10). 16 ACTIVE with inventory."
+      },
+      {
+        "handle": "personalized-dinosaur-shirt",
+        "title": "Personalized Dinosaur Shirt",
+        "products": 3,
+        "active": 2,
+        "active_verified": "2026-12-01",
+        "note": "2 ACTIVE, 1 DRAFT."
       }
     ]
   },
@@ -900,5 +1030,6 @@
       "note": "Duplicate of dinosaur-christmas-pajamas; all 7 DRAFT by design. Do not link. Verified 2026-10-01. Re-verified 2026-11-01."
     }
   ],
-  "collections_verified": "2026-11-01 monthly refresh: product totals for all 106 live collections re-pulled via Admin GraphQL productsCount; ACTIVE counts derived from a full paged list of the 117 DRAFT + 3 ARCHIVED + 1 UNLISTED products (store: 1,040 ACTIVE of 1,161), spot-checked live for personalized, personalized-dinosaur-shirt and dinosaur-christmas-sweaters. 2 new collections (unmapped_2026_11_01). Earlier: 2026-10-01 monthly refresh: product totals for all 100 live collections re-pulled (no total changed among the 73 mapped); ACTIVE counts derived from a full paged list of the 109 DRAFT + 1 UNLISTED products, then spot-checked live for mugs, socks, toys and phone-cases. Earlier: 2026-08-30 baseline; 2026-09-24 gifting/sleepwear subsets."
+  "collections_verified": "2026-11-01 monthly refresh: product totals for all 106 live collections re-pulled via Admin GraphQL productsCount; ACTIVE counts derived from a full paged list of the 117 DRAFT + 3 ARCHIVED + 1 UNLISTED products (store: 1,040 ACTIVE of 1,161), spot-checked live for personalized, personalized-dinosaur-shirt and dinosaur-christmas-sweaters. 2 new collections (unmapped_2026_11_01). Earlier: 2026-10-01 monthly refresh: product totals for all 100 live collections re-pulled (no total changed among the 73 mapped); ACTIVE counts derived from a full paged list of the 109 DRAFT + 1 UNLISTED products, then spot-checked live for mugs, socks, toys and phone-cases. Earlier: 2026-08-30 baseline; 2026-09-24 gifting/sleepwear subsets.",
+  "_refresh_2026_12_01": "Monthly refresh: productsCount re-pulled for every collection on the first 100-by-updated page (33 changed, all up; dinosaur-christmas 72->86, christmas sweaters 13->17). 'active' counts were NOT re-paged this month except for the 4 new collections; treat them as 2026-11-01 figures and re-check a collection's ACTIVE count before linking it. Empty/zero-active list unchanged: toys (30/0), on-sale, dinosaur-christmas-pajamas(-1), dinosaur-earrings, dinosaur-jewelry (1 active)."
 }

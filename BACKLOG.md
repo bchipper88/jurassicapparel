@@ -5,24 +5,28 @@ scopes and proposes. The owner executes or approves.
 
 Ordered by value ÷ effort. Discovered 2026-08-30 unless noted.
 
-### Monthly review — 2026-11-01
+### Monthly review — 2026-12-01
 
-**Closed this month:** #18 (nine Christmas sweaters went live 2026-10-18; the Day 35 post sells them),
-#28 (folded into #54, where the root cause is: run `python3 -m pip install -r requirements.txt`, not bare `pip`.
-That worked first time on 2026-11-01). #62's collection half is done; its pajama-post correction is still open.
+**Closed this month:** **#21**: a `dinosaur-pajamas` collection now exists (created 2026-11-09, 9 ACTIVE with
+inventory). The routine can link it from here on, and its Day 5 post can be pointed at it when #62 is fixed.
 
-**Catalog refresh 2026-11-01** (live Shopify, read-only): 106 collections (up from 100). 1,161 products: 1,040 ACTIVE,
-117 DRAFT, 3 ARCHIVED, 1 UNLISTED. The store added about 130 ACTIVE products in October. No collection became empty.
-What changed is in #66.
+**Catalog refresh 2026-12-01** (live Shopify, read-only): productsCount re-pulled for 100 collections. 33 grew and none
+shrank (dinosaur-christmas 72 → 86, christmas sweaters 13 → 17, adult hoodies 53 → 58, dinosaur-gifts 56 → 61). There
+are four new collections: `dinosaur-pajamas` (9), `dinosaur-sweatshirts` (16), `dinosaur-gifts-for-adults` (32, two
+at zero stock) and `personalized-dinosaur-shirt` (3, 2 ACTIVE). Nothing new became empty. ACTIVE counts weren't re-paged
+for the older collections, so check before linking (noted in `catalog.json`).
 
-**If the owner does five things in November, in this order:**
-1. **#60:** kids' dinosaur shoes can't be bought in any kid size. Christmas shoe orders close about mid-November.
-2. **Socks rewrite** (`content/rescues/2026-10-02-dinosaur-socks-rewrite.md`): `dinosaur socks` goes from 1,600
-   in November to 1,900 in December, and the live post dates from 2020.
-3. **#12 gifts consolidation:** the new `dinosaur-gifts` collection (56) and the restocked
-   `unique-dinosaur-gifts` (3 → 46) give the brief real places to link. `dinosaur gifts` peaks at 4,400 in December.
-4. **#65 flying-dinosaurs rescue:** the page ranks #9 for 5,400/mo. The brief is ready.
-5. **#25 / #30:** shipping policy page and stocking lead times, before December orders.
+**New briefs delivered:** #76 (`content/rescues/2026-12-01-t-rex-facts-consolidation.md`) and #77
+(`content/rescues/2026-12-01-internal-linking-url-swaps.md`). Both lead with a small first step.
+
+**If the owner does five things in December, in this order:**
+1. **Socks retitle** (`content/rescues/2026-10-02-dinosaur-socks-rewrite.md`): `dinosaur socks` peaks at 1,900 in
+   December. The H1/title swap alone takes two minutes.
+2. **#65 flying dinosaurs:** the page is now **#21 for `dinosaurs that fly` (27,100/mo, SD 23)**. One 301 redirect
+   plus the brief.
+3. **#76 T. rex facts:** approve the merge plan (two redirects), so the rewrite is done before the March ramp.
+4. **#60:** kids' shoe sizes still can't be bought.
+5. **#77 backpacks:** one footer line on 14 listings.
 
 Everything else stands as written below.
 
@@ -597,7 +601,7 @@ the largest recoverable leak visible in the data.
 *Items 21-24 discovered 2026-09-24 while verifying sleepwear inventory for the `dinosaur pajamas`
 article. Logged by a second run on the same day as items 17-20; the two sets do not overlap.*
 
-## 21. No `dinosaur-pajamas` collection exists, and the term is the best-value keyword we own 🔴 HIGH — added 2026-09-24
+## 21. ~~No `dinosaur-pajamas` collection exists~~ ✅ RESOLVED — collection created 2026-11-09 (9 ACTIVE), verified 2026-12-01 — added 2026-09-24
 
 `dinosaur pajamas` is **1,600/mo, SD 17, $1.57 CPC** (Ubersuggest, locId 2840, 2026-09-24),
 peaking at 2,900/mo in December. SD 17 is the joint-lowest difficulty of anything with real
@@ -1757,3 +1761,28 @@ The 300+ species posts were bulk-written; there are probably more like this. The
 **Next step (agent):** spot-check the period in the titles of the species posts the period hubs link to before
 linking them (done for the Day 68 13 and the Day 69 17). **Ask (owner):** correct the Amygdalodon title and check its body; optional
 handle fix with a redirect for Amargasaurus.
+
+## 79. Monthly opportunity scan, 2026-12-01: 672 duplicate meta descriptions, a 27,100/mo term at #21, and costume demand we can't sell 🟡 MEDIUM — SEO / merchandising — added 2026-12-01
+
+From `seo_opportunities` (project 0e26…5e39, 2026-12-01). It has 1,766 keyword rows (551 new-content, 1,215
+existing-content, 0 quick wins) and 5 site-audit items:
+- **Site audit:** **672 pages with duplicate meta descriptions**, 199 long titles, 8 duplicate titles, 4 thin pages and
+  2 short titles. The 672 are almost certainly product pages using the theme's default description. A Shopify SEO-app
+  bulk template ("{product title}: dinosaur {product type} from Jurassic Apparel…") would fix most of them at once.
+  **Ask (owner):** decide whether to bulk-template product meta descriptions. This is a theme/product-copy change, so
+  it's gated.
+- **Striking distance (existing pages, positions 8–40, ≥1,900/mo, SD ≤ 35):** `dinosaurs that fly` 27,100 #21
+  (flying-dinosaurs post, #65), `alamosaurus dinosaur` 9,900 #15, `size of velociraptor` 8,100 #20, `dinosaur
+  ornithomimus` 6,600 #22, `dinosaur carnivore` 6,600 #15, the T. rex facts set (#76), `how to spell dinosaur` 4,400
+  #20, `dinosaur pentaceratops` 4,400 #29 (SD 17), `dinosaur outfits for adults` 3,600 #14, `dinosaur blanket` 3,600
+  #15, `valentine dinosaurs` 2,400 #27 (needs to be done by mid-January). The agent will turn the top species ones into
+  short briefs one at a time, between daily articles.
+- **Archaeopteryx check (from Day 69):** the `archaeopteryx-the-bridge-between-dinosaurs-and-birds` post ranks only for
+  long-tail terms (#21–#46, all ≤210/mo). It doesn't rank for `archaeopteryx` itself (60,500, SD 30). That makes it a
+  rescue candidate for a full rewrite. It's queued behind #65 and #76.
+- **Unserved demand (new_content, SD ≤ 30):** `dino mask` 8,100, `dinosaur blow up` 6,600, `inflatable dinosaur`
+  5,400, `t rex costume` 5,400, `childrens inflatable dinosaur costume` 4,400, `party supplies dinosaur` 4,400 (SD 15),
+  `dinosaur costume adult` 3,600, `dinosaur onesie` 3,600, `dinosaur cookie cutters` 1,900 (SD 15). We stock none of
+  these. Costumes and inflatables peak in October. **Ask (owner):** decide by June 2027 whether to add any costume or
+  inflatable product; it extends #14 and #6.
+

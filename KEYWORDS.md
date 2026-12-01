@@ -1224,6 +1224,19 @@ Tracked project keywords already include `dinosaur christmas`, `dinosaur christm
 
 ## 🔁 RESCUE QUEUE — striking distance (existing URLs, position 8–40)
 
+**2026-12-01 monthly scan (`seo_opportunities`, locId 2840).** New and updated entries are below. Full list in BACKLOG #79.
+- 🔁 **dinosaurs that fly**: 27,100/mo | SD 23 | **#21** on `flying-dinosaurs-the-complete-guide-…-sky-2` (not in
+  its top 50 on 10-29). Folded into the existing #65 brief, which is now the highest-value rescue we have.
+- 🔁 **t rex facts**: 5,400/mo | SD 29 | Top 10 post at #18–#35 for the facts set. Brief:
+  `content/rescues/2026-12-01-t-rex-facts-consolidation.md` (#76), `awaiting-owner-approval`.
+- 🔁 **dinosaur backpacks**: 5,400/mo | SD 17 | collection #19. Internal-linking brief:
+  `content/rescues/2026-12-01-internal-linking-url-swaps.md` (#77), which also covers purses, adult apparel and
+  Irritator.
+- 🔁 **alamosaurus dinosaur** 9,900 SD 31 #15, **size of velociraptor** 8,100 SD 30 #20, **dinosaur ornithomimus** 6,600
+  SD 25 #22, **valentine dinosaurs** 2,400 SD 28 #27 (needs to be done by mid-January). Briefs to come, one at a time.
+- 🔁 **archaeopteryx**: 60,500/mo | SD 30 | the live post doesn't rank for the head term (only long-tail, #21–#46).
+  It needs a full-rewrite candidate.
+
 - 🔁 **dinosaur socks** — 880/mo avg | **Nov 1,600 · Dec 1,900** | floor 480–590 | SD 15 | $1.16 CPC
   | Transactional → rewrite `/blogs/blog/dinosaur-socks` in place
   **Not published 2026-10-02.** Written and link-checked as Day 12, then `articleCreate` failed:

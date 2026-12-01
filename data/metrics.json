@@ -511,6 +511,31 @@
       },
       "articles_published": 71,
       "notes": "Average position 12.42 -> 12.90. Top 3 17 -> 11 (from latest positions); positions 4-10 29 -> 30. Week-on-week (11-19 -> 11-26) moves >5: 'irritator' (14,800) 37 -> 4, but on the tag page /blogs/dinosaur-facts/tagged/irritator, not the article; 'dinosaur hoodie' 18 -> 4; 'dinosaur socks' 34 -> 19; 'dinosaur purses' 26 -> 16 while 'dinosaur purse' 1 -> 11; 'dinosaur phone cases' 39 -> 26; 'dinosaur backpacks' 26 -> 19; 'dinosaur christmas sweater' 28 -> 18; 'dino christmas wrapping paper' 26 -> 18; 'dinosaur clothes for adults' 2 -> 35 (now a product page); 'dinosaur blanket' 10 -> 15. 'dinosaur christmas' still not ranking. DA 15; backlinks 2,627 -> 2,692, ref domains 1,270 -> 1,341. Domain overview still has no November traffic estimate (Oct 1,117)."
+    },
+    {
+      "date": "2026-12-01",
+      "type": "monthly",
+      "source": "Ubersuggest domain_overview (locId 2840, 2026-12-01); seo_opportunities (project 0e26…5e39, 2026-12-01). No new rank collection since 2026-11-26 (next due 12-03), so tracked-keyword bins are not repeated here; see the 2026-11-30 weekly snapshot.",
+      "domain_authority": 15,
+      "organic_keywords": 4392,
+      "est_monthly_organic_traffic": 1117,
+      "traffic_month": "202610",
+      "backlinks": 2692,
+      "ref_domains": 1341,
+      "articles_published": 72,
+      "seo_opportunities": {
+        "keyword_new_content": 551,
+        "keyword_existing_content": 1215,
+        "quick_win": 0,
+        "site_audit": {
+          "duplicate_meta_descriptions": 672,
+          "title_long": 199,
+          "have_title_duplicates": 8,
+          "content_count_words": 4,
+          "title_short": 2
+        }
+      },
+      "notes": "Ubersuggest still has no November 2026 traffic month on 12-01 (latest 202610 = 1,117). Domain figures are identical to the 11-30 weekly pull. Striking distance: `dinosaurs that fly` 27,100 SD 23 now #21 on the flying-dinosaurs post (not in its top 50 on 10-29)."
     }
   ],
   "traffic_history": {
