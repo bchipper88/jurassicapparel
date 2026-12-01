@@ -947,14 +947,31 @@ Ubersuggest figure that justified it.
   Stegosaurus toddler tee, Serene Stegosaurus notebook, Fossils purse, all ACTIVE with inventory 2026-11-30.
   **LIVE:** https://jurassicapparel.com/blogs/blog/dinosaur-ridge
 
+- ✅ Published (2026-12-01) **dinosaur national monument** — 33,100/mo | Visit term: Nov–Dec 18,100 low, Jan 40,500,
+  Mar–Jul 40,500 peak | **SD 39** (stretch) | $0.82 CPC | Informational → `dinosaur-national-monument`
+  Day 72, planned target, verified with `keyword_overview` (locId 2840, 2026-12-01): unchanged from 11-29. Secondaries:
+  `dinosaur national park` 3,600 SD 48 (Jun 6,600, Jul 9,900; answered in a "park or monument?" section, not targeted),
+  `dinosaur quarry` 210 SD 53. `serp_analysis` (last collected 2026-11-07, not refreshed): NPS knowledge panel, YouTube
+  #3, CBS News #4, **mycoloradoparks.com (DA 33) #6 and #8**, utah.com, oars.com, outdoorsy.com, Getty; mtnmamas.org (DA
+  22) #19. A DA 33 site holding two page-one spots is the evidence there's room for us.
+  Angle: at-a-glance table, park vs monument (Dinosaur Provincial Park, Jurassic NM), how a river channel became a
+  tilted wall, a quarry-dinosaur table linking our species posts, Douglass 1909 and the Carnegie Quarry, the 1915
+  proclamation, the 1938 expansion and Echo Park dam fight, the 1958/2011 hall, the Fossil Discovery Trail, Cub Creek
+  petroglyphs, the canyons, dark sky, planning (no hours/fees/shuttle times claimed; "check nps.gov/dino"), a which-side
+  table, kids' tips, nearby stops, 10 facts, 9-question FAQ. Sells into dinosaur-hats, dinosaur-backpack,
+  dinosaur-shirts, kids-dinosaur-apparel, plus Prehistoric Fossils bucket hat, Fossil Hunter beanie, Dinosaur Skeletons
+  kids' backpack, Diplodocus poster, Fossil Hunter tee and youth hoodie, all ACTIVE with inventory 2026-12-01.
+
 ## 🎯 NEXT UP
 
-- 🎯 **Day 72 (Tue 2026-12-01): `dinosaur national monument`** — 33,100/mo | **SD 39** (stretch) | Informational
-  (`keyword_overview`, locId 2840, 2026-11-29; Jan and Mar–Jul 40,500). A visit term like `dinosaur ridge`, so the same
-  14+-week lead applies. NPS owns the SERP, so run `serp_analysis` first and write only if the non-NPS results are thin
-  (a visitor guide to the Quarry Exhibit Hall wall, the Morrison layer, and the Colorado vs Utah sides). It completes
-  the Morrison cluster: `morrison-formation` and `dinosaur-ridge` both link to it once live. Dec 1 is also the monthly
-  scan day, which can override this. Fallback: `stegosaurus vs allosaurus` 720 SD 31.
+- 🎯 **Day 73 (Wed 2026-12-02): `stegosaurus vs allosaurus`** — 720/mo | **SD 31** | Informational
+  (`keyword_overview`, locId 2840, 2026-12-01; Mar 1,000, Apr 880, flat 480–720 otherwise). The matchup the Morrison
+  cluster keeps pointing at: the punctured *Allosaurus* vertebra, the Carnegie Quarry, Cleveland-Lloyd. Links up to
+  `allosaurus-vs-t-rex`, `morrison-formation` and `dinosaur-national-monument`. Sells into dinosaur-shirts, hoodies,
+  posters, puzzles. Run `serp_analysis` first; SD 31 is at the edge of winnable.
+
+- ✅ **Day 72 (Tue 2026-12-01): `dinosaur national monument` published** (planned target held, see ✅ Published).
+  Monthly routine ran (see `updates/2026-12-01.md`). Socks rewrite still unapproved.
 
 - ✅ **Day 71 (Mon 2026-11-30): `dinosaur ridge` published** (planned target held, see ✅ Published). Weekly rank
   tracking ran first. Socks rewrite still unapproved.
