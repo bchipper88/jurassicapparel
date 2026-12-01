@@ -122,8 +122,8 @@ headliners:
 | *Apatosaurus* | Heavy long-neck with a thick neck. Douglass's first find here was its tail vertebrae. | Huge, broad neck and back vertebrae. *Apatosaurus louisae* is named for Louise Carnegie. |
 | [*Diplodocus*](/blogs/dinosaur-facts/diplodocus) | Long, lighter sauropod with a whip-like tail | Long runs of slender tail vertebrae |
 | *Barosaurus* | A *Diplodocus* relative with an even longer neck | Rarer; ask a ranger which bones are its |
-| [*Allosaurus*](/blogs/dinosaur-facts/allosaurus-king-of-the-jurassic-predators) | The top predator of the Late Jurassic, up to about 30 feet long | A skull on the wall is one of the hall's highlights; teeth and claws turn up throughout |
-| [*Stegosaurus*](/blogs/dinosaur-facts/stegosaurus) | The plated, spike-tailed plant-eater | Plates and spikes are less common, which makes them fun to spot |
+| [*Allosaurus*](/blogs/dinosaur-facts/allosaurus-king-of-the-jurassic-predators) | The top predator of the Late Jurassic, up to about 30 feet long | Teeth, claws and limb bones turn up across the wall |
+| [*Stegosaurus*](/blogs/dinosaur-facts/stegosaurus) | The plated, spike-tailed plant-eater | Plates and tail spikes are worth hunting for |
 | *Ceratosaurus* and *Torvosaurus* | Two more meat-eaters, rarer than *Allosaurus* | Mostly known here from scattered bones |
 | *Camptosaurus* and *Dryosaurus* | Smaller plant-eaters that walked on two legs or four | Small limb bones that are easy to miss beside the sauropods |
 
@@ -339,7 +339,7 @@ reduced. Check nps.gov/dino for current conditions whenever you go.
 
 ## Wear the quarry home
 
-Douglass called himself a bone digger, and the wall makes every visitor feel a bit like one. The
+The wall makes every visitor feel a bit like a bone digger. The
 [Fossil Hunter dinosaur T-shirt](/products/fossil-hunter-dinosaur-t-shirt) comes in sizes S to 3XL and five colors.
 For younger diggers, the [Fossil Hunter youth hoodie](/products/fossil-hunter-youth-dinosaur-hoodie) comes in youth XS
 to XL, which helps on a cold desert morning. There are plenty more in our
