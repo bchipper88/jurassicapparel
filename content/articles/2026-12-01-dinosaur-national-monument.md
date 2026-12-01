@@ -2,7 +2,10 @@
 title: "Dinosaur National Monument: A Visitor's Guide to the Wall of Bones, the Canyons and the Story in the Rock"
 slug: dinosaur-national-monument
 date: 2026-12-01
-status: draft
+status: published
+live_url: https://jurassicapparel.com/blogs/blog/dinosaur-national-monument
+shopify_article_id: "gid://shopify/Article/635865464982"
+published_at: 2026-12-01T11:07:32Z
 metrics_source: "Ubersuggest live, locId 2840, verified 2026-12-01"
 target_keyword: "dinosaur national monument"
 target_volume: 33100
