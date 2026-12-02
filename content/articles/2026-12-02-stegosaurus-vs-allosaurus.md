@@ -2,7 +2,10 @@
 title: "Stegosaurus vs Allosaurus: The Jurassic Fight We Have Real Evidence For"
 slug: stegosaurus-vs-allosaurus
 date: 2026-12-02
-status: draft
+status: published
+live_url: https://jurassicapparel.com/blogs/blog/stegosaurus-vs-allosaurus
+shopify_article_id: "gid://shopify/Article/635873558678"
+published_at: 2026-12-02T11:07:12Z
 metrics_source: "Ubersuggest live, locId 2840, verified 2026-12-02"
 target_keyword: "stegosaurus vs allosaurus"
 target_volume: 720
