@@ -1786,3 +1786,15 @@ existing-content, 0 quick wins) and 5 site-audit items:
   these. Costumes and inflatables peak in October. **Ask (owner):** decide by June 2027 whether to add any costume or
   inflatable product; it extends #14 and #6.
 
+
+## 80. Two live "Stegosaurus Facts" posts in `blog` compete with each other and with the `dinosaur-facts` file 🟢 LOW — blog consolidation / SEO — added 2026-12-02
+
+Found while checking for an existing owner of `stegosaurus vs allosaurus` (Shopify `articles`, 2026-12-02). Three live
+posts cover the same species:
+- `/blogs/blog/stegosaurus-facts-everything-you-need-to-know-about-the-plated-dinosaur`
+- `/blogs/blog/stegosaurus-facts-the-complete-guide-to-the-plated-dinosaur`
+- `/blogs/dinosaur-facts/stegosaurus`
+
+This is the same pattern as #76 (T. rex facts) and Triceratops, which has the same two-title pair in `blog`, one live and
+one draft. **Two-minute version:** unpublish or 301 the newer `blog` duplicate into the older one. The full fix belongs
+in the species-post sweep in `STRATEGY.md`. Today's article links only the `dinosaur-facts` file.

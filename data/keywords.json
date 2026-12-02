@@ -2431,20 +2431,46 @@
    ],
    "live_url": "https://jurassicapparel.com/blogs/blog/dinosaur-national-monument",
    "shopify_article_id": "gid://shopify/Article/635865464982"
-  }
- ],
- "next_up": [
+  },
   {
    "keyword": "stegosaurus vs allosaurus",
    "volume": 720,
    "sd": 31,
    "cpc": 0,
    "intent": "Informational",
-   "status": "next_up",
-   "verified": "2026-12-01",
+   "status": "published",
+   "verified": "2026-12-02",
    "source": "keyword_overview",
-   "seasonality": "Mar 1,000, Apr 880; otherwise 480-720",
-   "note": "Day 73 (Wed 2026-12-02). Morrison matchup; run serp_analysis first."
+   "seasonality": "Near-flat: Feb 480 low, Mar 1,000 peak, Apr 880, otherwise 590-720",
+   "note": "Day 73. They really met: Carpenter et al. 2005 spike-punctured Allosaurus vertebra and bitten Stegosaurus neck plate; at-a-glance table, shared Morrison quarries, thagomizer, verdict by matchup, FAQ. SERP (2026-11-18): no real article on page one; DA 15 forum ~7th organic. Links morrison-formation, dinosaur-national-monument, allosaurus-vs-t-rex, stegosaurus and allosaurus fact files; dinosaur-shirts, dinosaur-hoodie, dinosaur-puzzles, kids-dinosaur-apparel and 5 ACTIVE products.",
+   "date": "2026-12-02",
+   "slug": "stegosaurus-vs-allosaurus",
+   "secondary": [
+    {
+     "keyword": "allosaurus vs stegosaurus",
+     "volume": 720,
+     "sd": 31
+    },
+    {
+     "keyword": "stegosaurus size",
+     "volume": 1000,
+     "sd": 44
+    }
+   ]
+  }
+ ],
+ "next_up": [
+  {
+   "keyword": "triceratops vs t rex",
+   "volume": 2400,
+   "sd": 26,
+   "cpc": 0,
+   "intent": "Informational",
+   "status": "next_up",
+   "verified": "2026-12-02",
+   "source": "keyword_overview",
+   "seasonality": "Dec-Jan 1,900 low, Mar 3,600 peak, Apr 2,900, otherwise 2,400",
+   "note": "Day 74 (Thu 2026-12-03). Hell Creek matchup; bite-marked Triceratops bones. No live post owns it. Run serp_analysis first."
   }
  ],
  "queued_seasonal": [
@@ -2672,13 +2698,22 @@
    "note": "Stretch; NPS owns the SERP. Candidate after dinosaur ridge, ahead of the Jan/Mar ramp."
   },
   {
-   "keyword": "stegosaurus vs allosaurus",
-   "volume": 720,
-   "sd": 31,
+   "keyword": "stegosaurus vs t rex",
+   "volume": 590,
+   "sd": 30,
    "cpc": 0,
-   "verified": "2026-11-29",
-   "seasonality": "Mar 1,000 peak, otherwise 480-880",
-   "note": "Pairs with allosaurus-vs-t-rex and the spike-in-the-tail fossil."
+   "verified": "2026-12-02",
+   "seasonality": "Mar 880, otherwise 480-590",
+   "note": "Pulled 2026-12-02. They never met; a section, not a page."
+  },
+  {
+   "keyword": "stegosaurus vs ankylosaurus",
+   "volume": 480,
+   "sd": 28,
+   "cpc": 0,
+   "verified": "2026-12-02",
+   "seasonality": "Mar 720, Jun 320 low, otherwise 390-480",
+   "note": "Pulled 2026-12-02. Matchup candidate."
   }
  ],
  "rescue_queue": [

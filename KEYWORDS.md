@@ -963,13 +963,35 @@ Ubersuggest figure that justified it.
   kids' backpack, Diplodocus poster, Fossil Hunter tee and youth hoodie, all ACTIVE with inventory 2026-12-01.
   **LIVE:** https://jurassicapparel.com/blogs/blog/dinosaur-national-monument
 
+- ✅ Published (2026-12-02) **stegosaurus vs allosaurus** — 720/mo | Near-flat: Feb 480 low, Mar 1,000 peak, Apr 880,
+  otherwise 590–720 | **SD 31** (edge of stretch) | $0 CPC | Informational → `stegosaurus-vs-allosaurus`
+  Day 73, planned target, verified with `keyword_overview` (locId 2840, 2026-12-02): unchanged. Secondaries:
+  `allosaurus vs stegosaurus` 720 SD 31 (same query reversed), `stegosaurus size` 1,000 SD 44 (Mar 1,600; answered by
+  the comparison table, not targeted). `serp_analysis` (last collected 2026-11-18, not refreshed): AI overview, Reddit,
+  Quora, YouTube ×4, ha.com (DA 76), **dinosaurpivoting.boards.net (DA 15) about 7th organic**, thoughtco #14,
+  a-z-animals #20. No real article on page one, and a DA 15 forum thread is there, so it meets the STRATEGY rule for
+  SD 31–40. No live post owned the matchup (checked Shopify `articles`).
+  Angle: they really met. At-a-glance table, shared Morrison quarries (Carnegie, Garden Park, Cleveland-Lloyd), Marsh
+  1877 for both, the Carpenter et al. 2005 spike-punctured *Allosaurus* vertebra and bitten *Stegosaurus* neck plate,
+  roughly one in ten spikes damaged (2001), the thagomizer and its *Far Side* origin, a verdict split by matchup (adult
+  vs adult: Stegosaurus; juveniles: Allosaurus; group: Allosaurus at a cost), and a 7-question FAQ. Links
+  morrison-formation, dinosaur-national-monument, allosaurus-vs-t-rex, and the stegosaurus and allosaurus fact files.
+  Sells into dinosaur-shirts, dinosaur-hoodie, dinosaur-puzzles, kids-dinosaur-apparel, plus the Allosaurus adult
+  hoodie, Serene Pastel Stegosaurus tee, Serene Stegosaurus puzzle, Pink Stegosaurus toddler shirt and Merry & Bright
+  Stegosaurus Christmas sweater, all ACTIVE with inventory 2026-12-02.
+
 ## 🎯 NEXT UP
 
-- 🎯 **Day 73 (Wed 2026-12-02): `stegosaurus vs allosaurus`** — 720/mo | **SD 31** | Informational
-  (`keyword_overview`, locId 2840, 2026-12-01; Mar 1,000, Apr 880, flat 480–720 otherwise). The matchup the Morrison
-  cluster keeps pointing at: the punctured *Allosaurus* vertebra, the Carnegie Quarry, Cleveland-Lloyd. Links up to
-  `allosaurus-vs-t-rex`, `morrison-formation` and `dinosaur-national-monument`. Sells into dinosaur-shirts, hoodies,
-  posters, puzzles. Run `serp_analysis` first; SD 31 is at the edge of winnable.
+- 🎯 **Day 74 (Thu 2026-12-03): `triceratops vs t rex`** — 2,400/mo | **SD 26** | Informational
+  (`keyword_overview`, locId 2840, 2026-12-02; Dec–Jan 1,900 low, Mar 3,600 peak, Apr 2,900, otherwise 2,400). They
+  really did meet, at Hell Creek, and there are bite-marked *Triceratops* bones to show it. The Cretaceous follow-up to
+  today's Jurassic matchup. No live post owns it: Shopify has only fact files (`dinosaur-facts/triceratops` and two
+  `blog` facts posts, one a draft). Links hell-creek-formation, the T. rex cluster and today's page. Run `serp_analysis`
+  first. Also pulled 2026-12-02: `stegosaurus vs t rex` 590 SD 30 (Mar 880; a section, not a page, since they never
+  met), `stegosaurus vs ankylosaurus` 480 SD 28 (Mar 720; candidate).
+
+- ✅ **Day 73 (Wed 2026-12-02): `stegosaurus vs allosaurus` published** (planned target held, see ✅ Published).
+  Socks rewrite still unapproved.
 
 - ✅ **Day 72 (Tue 2026-12-01): `dinosaur national monument` published** (planned target held, see ✅ Published).
   Monthly routine ran (see `updates/2026-12-01.md`). Socks rewrite still unapproved.
