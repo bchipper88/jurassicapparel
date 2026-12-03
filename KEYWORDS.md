@@ -981,15 +981,36 @@ Ubersuggest figure that justified it.
   Stegosaurus Christmas sweater, all ACTIVE with inventory 2026-12-02.
   **LIVE:** https://jurassicapparel.com/blogs/blog/stegosaurus-vs-allosaurus
 
+- ✅ Published (2026-12-03) **triceratops vs t rex** — 2,400/mo | Near-flat: Dec–Jan 1,900 low, Mar 3,600 peak, Apr
+  2,900, otherwise 2,400 | **SD 26** | $0 CPC | Informational → `triceratops-vs-t-rex`
+  (`keyword_overview`, locId 2840, 2026-12-03; unchanged from 12-02). Secondary `t rex vs triceratops` 2,400 **SD 37**
+  (same query reversed, harder; answered by the same page). `serp_analysis` (last collected 2026-11-09, not refreshed):
+  AI overview, Reddit #2, **thsgazette.com (DA 8) #3**, fandom, PBS, onlydinosaurs (DA 32), archosaurmusings,
+  **gecaiculture.com (DA 7)** and **paleon.store (DA 5)** on the first two pages. Weak page one. No live post owned the
+  matchup (checked Shopify `articles`).
+  Angle: they really lived together at Hell Creek. At-a-glance table, the 2011 Hell Creek census (Triceratops ~40% of
+  big-dinosaur specimens), Erickson & Olson 1996 bite-marked pelvis, the 2012 head-pulling frill bites, Happ 2008
+  healed bitten-off horn, the "Dueling Dinosaurs" with the 2025 *Nanotyrannus* caveat, Farke 2009 horn-locking wounds,
+  a verdict split by matchup, and a 7-question FAQ. Links hell-creek-formation, where-did-t-rex-live, t-rex-teeth,
+  t-rex-size, allosaurus-vs-t-rex, stegosaurus-vs-allosaurus and the Triceratops facts post. Sells into
+  dinosaur-shirts, kids-dinosaur-apparel, dinosaur-hoodie, dinosaur-mugs, plus the Triceratops & T-Rex mug, Triceratops
+  Head adult shirt, T-Rex adult shirt, Retro Triceratops Sunset hoodie, Triceratops and T-Rex kids shirts and
+  Triceratops toddler shirt, all ACTIVE with inventory 2026-12-03.
+
 ## 🎯 NEXT UP
 
-- 🎯 **Day 74 (Thu 2026-12-03): `triceratops vs t rex`** — 2,400/mo | **SD 26** | Informational
-  (`keyword_overview`, locId 2840, 2026-12-02; Dec–Jan 1,900 low, Mar 3,600 peak, Apr 2,900, otherwise 2,400). They
-  really did meet, at Hell Creek, and there are bite-marked *Triceratops* bones to show it. The Cretaceous follow-up to
-  today's Jurassic matchup. No live post owns it: Shopify has only fact files (`dinosaur-facts/triceratops` and two
-  `blog` facts posts, one a draft). Links hell-creek-formation, the T. rex cluster and today's page. Run `serp_analysis`
-  first. Also pulled 2026-12-02: `stegosaurus vs t rex` 590 SD 30 (Mar 880; a section, not a page, since they never
-  met), `stegosaurus vs ankylosaurus` 480 SD 28 (Mar 720; candidate).
+- 🎯 **Day 75 (Fri 2026-12-04): `t rex vs spinosaurus`** — 5,400/mo | **SD 34** | Informational
+  (`keyword_overview`, locId 2840, 2026-12-03; Jun–Jul 4,400 low, **Mar 12,100 peak**, Apr–May 6,600, otherwise 5,400).
+  A stretch on SD, but `serp_analysis` (last collected 2026-11-07) shows **no real article in the top ~19**: YouTube,
+  Reddit, Facebook, comicvine forums, Instagram, Dailymotion. That meets the STRATEGY rule for SD 31–40. The angle is the
+  opposite of today's: they never met (different continents and ~30 million years apart), so it's a "why the
+  *Jurassic Park III* fight couldn't happen" page with honest size and bite comparisons. Sells only the T. rex side: no
+  ACTIVE Spinosaurus product exists (BACKLOG #81). Link the live `blog/spinosaurus-the-river-monster-that-keeps-changing`
+  and `dinosaur-facts/spinosaurus`. Fallback if it doesn't hold: `ankylosaurus vs t rex` 1,000 SD 31 (Mar 2,400; they
+  did meet at Hell Creek), then `stegosaurus vs ankylosaurus` 480 SD 28.
+
+- ✅ **Day 74 (Thu 2026-12-03): `triceratops vs t rex` published** (planned target held, see ✅ Published).
+  Socks rewrite still unapproved.
 
 - ✅ **Day 73 (Wed 2026-12-02): `stegosaurus vs allosaurus` published** (planned target held, see ✅ Published).
   Socks rewrite still unapproved.

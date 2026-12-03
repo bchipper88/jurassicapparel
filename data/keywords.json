@@ -1,6 +1,6 @@
 {
  "_comment": "Machine-readable mirror of KEYWORDS.md. Figures Ubersuggest, locId 2840. KEYWORDS.md is the human source of truth; keep them in sync.",
- "pulled": "2026-11-25",
+ "pulled": "2026-12-03",
  "loc_id": 2840,
  "published": [
   {
@@ -2459,20 +2459,41 @@
    ],
    "live_url": "https://jurassicapparel.com/blogs/blog/stegosaurus-vs-allosaurus",
    "shopify_article_id": "gid://shopify/Article/635873558678"
-  }
- ],
- "next_up": [
+  },
   {
    "keyword": "triceratops vs t rex",
    "volume": 2400,
    "sd": 26,
    "cpc": 0,
    "intent": "Informational",
-   "status": "next_up",
-   "verified": "2026-12-02",
+   "status": "published",
+   "verified": "2026-12-03",
    "source": "keyword_overview",
    "seasonality": "Dec-Jan 1,900 low, Mar 3,600 peak, Apr 2,900, otherwise 2,400",
-   "note": "Day 74 (Thu 2026-12-03). Hell Creek matchup; bite-marked Triceratops bones. No live post owns it. Run serp_analysis first."
+   "note": "Day 74. Hell Creek matchup: 2011 census, Erickson & Olson 1996 bite-marked pelvis, 2012 head-pulling frill bites, Happ 2008 healed bitten horn, Dueling Dinosaurs with 2025 Nanotyrannus caveat, verdict by matchup, FAQ. SERP (2026-11-09): DA 8, DA 7 and DA 5 pages on the first two pages. Links hell-creek-formation and T. rex cluster; dinosaur-shirts, kids-dinosaur-apparel, dinosaur-hoodie, dinosaur-mugs and 7 ACTIVE products.",
+   "date": "2026-12-03",
+   "slug": "triceratops-vs-t-rex",
+   "secondary": [
+    {
+     "keyword": "t rex vs triceratops",
+     "volume": 2400,
+     "sd": 37
+    }
+   ]
+  }
+ ],
+ "next_up": [
+  {
+   "keyword": "t rex vs spinosaurus",
+   "volume": 5400,
+   "sd": 34,
+   "cpc": 0,
+   "intent": "Informational",
+   "status": "next_up",
+   "verified": "2026-12-03",
+   "source": "keyword_overview",
+   "seasonality": "Jun-Jul 4,400 low, Mar 12,100 peak, Apr-May 6,600, otherwise 5,400",
+   "note": "Day 75 (Fri 2026-12-04). Stretch SD, but SERP (2026-11-07) has no real article in top ~19. They never met. No ACTIVE Spinosaurus product (BACKLOG #81); sells T. rex side. Fallback: ankylosaurus vs t rex 1,000 SD 31 (verified 2026-12-03, Mar 2,400)."
   }
  ],
  "queued_seasonal": [
@@ -2716,6 +2737,18 @@
    "verified": "2026-12-02",
    "seasonality": "Mar 720, Jun 320 low, otherwise 390-480",
    "note": "Pulled 2026-12-02. Matchup candidate."
+  },
+  {
+   "keyword": "ankylosaurus vs t rex",
+   "volume": 1000,
+   "sd": 31,
+   "cpc": 0,
+   "intent": "Informational",
+   "status": "queued",
+   "verified": "2026-12-03",
+   "source": "keyword_overview",
+   "seasonality": "Dec-Feb 880 low, Mar 2,400 peak, Apr-May 1,300, otherwise 880-1,000",
+   "note": "Hell Creek matchup; they met. Next after spinosaurus."
   }
  ],
  "rescue_queue": [

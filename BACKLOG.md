@@ -1798,3 +1798,14 @@ posts cover the same species:
 This is the same pattern as #76 (T. rex facts) and Triceratops, which has the same two-title pair in `blog`, one live and
 one draft. **Two-minute version:** unpublish or 301 the newer `blog` duplicate into the older one. The full fix belongs
 in the species-post sweep in `STRATEGY.md`. Today's article links only the `dinosaur-facts` file.
+
+## 81. Spinosaurus: no ACTIVE products, and two near-duplicate live "Hell Heron" posts in `blog` 🟢 LOW — merchandising / blog consolidation — added 2026-12-03
+
+Found while vetting tomorrow's target (Shopify `products` and `articles`, 2026-12-03).
+- **No sellable Spinosaurus product.** `products(query: "title:*spinosaurus* AND status:active")` returns nothing, yet
+  `t rex vs spinosaurus` is 5,400/mo (SD 34; Mar 12,100) and Spinosaurus is a top-five kid favorite. A matchup page can
+  only sell the T. rex side. **Ask:** is one Spinosaurus print (adult tee + kids tee) worth adding to the POD line?
+- **Duplicate posts.** Four Spinosaurus posts are live in `blog`, and two of them are the same story:
+  `spinosaurus-mirabilis-the-hell-heron-discovery-thats-rewriting-dinosaur-history` and
+  `spinosaurus-mirabilis-the-hell-heron-dinosaur-discovered-in-the-sahara`. Four more sit in DRAFT. This is the same
+  pattern as #76 and #80. **Two-minute version:** 301 the newer Hell Heron post into the older one.
