@@ -36,6 +36,8 @@ products_linked:   # ACTIVE with inventory, checked 2026-12-03; sizes and colors
 articles_linked:
   - /blogs/blog/hell-creek-formation
   - /blogs/blog/stegosaurus-vs-allosaurus
+  - /blogs/blog/allosaurus-vs-t-rex
+  - /blogs/blog/where-did-t-rex-live
   - /blogs/blog/t-rex-teeth
   - /blogs/blog/t-rex-size
   - /blogs/blog/triceratops-facts-everything-you-need-to-know-about-the-three-horned-giant
@@ -59,7 +61,7 @@ last couple of million years before the asteroid hit, about 66 million years ago
 plant-eater there, and *T. rex* was the biggest predator. They met all the time.
 
 The short answer: *T. rex* ate *Triceratops*, and we have the chewed bones to prove it. But at least one *Triceratops*
-took a *T. rex* bite to the face and lived for years afterward. Against a healthy adult, *T. rex* had the edge in
+took a *T. rex* bite to the face and lived long enough for the wound to heal. Against a healthy adult, *T. rex* had the edge in
 weapons. *Triceratops* had the weight, the horns and a fair chance of walking away.
 
 Here's how they compared, what each could do, and what the fossils tell us.
