@@ -2,7 +2,10 @@
 title: "Triceratops vs T. Rex: The Hell Creek Rivalry, and What the Bite Marks Say"
 slug: triceratops-vs-t-rex
 date: 2026-12-03
-status: draft
+status: published
+live_url: https://jurassicapparel.com/blogs/blog/triceratops-vs-t-rex
+shopify_article_id: "gid://shopify/Article/635880177814"
+published_at: 2026-12-03T11:07:08Z
 metrics_source: "Ubersuggest live, locId 2840, verified 2026-12-03"
 target_keyword: "triceratops vs t rex"
 target_volume: 2400
