@@ -2481,20 +2481,41 @@
     }
    ],
    "live_url": "https://jurassicapparel.com/blogs/blog/triceratops-vs-t-rex"
-  }
- ],
- "next_up": [
+  },
   {
    "keyword": "t rex vs spinosaurus",
    "volume": 5400,
    "sd": 34,
    "cpc": 0,
    "intent": "Informational",
-   "status": "next_up",
-   "verified": "2026-12-03",
+   "status": "published",
+   "verified": "2026-12-04",
    "source": "keyword_overview",
-   "seasonality": "Jun-Jul 4,400 low, Mar 12,100 peak, Apr-May 6,600, otherwise 5,400",
-   "note": "Day 75 (Fri 2026-12-04). Stretch SD, but SERP (2026-11-07) has no real article in top ~19. They never met. No ACTIVE Spinosaurus product (BACKLOG #81); sells T. rex side. Fallback: ankylosaurus vs t rex 1,000 SD 31 (verified 2026-12-03, Mar 2,400)."
+   "seasonality": "Jun-Jul 4,400 low, Mar 12,100 peak, Apr-May 6,600, Oct 6,600, otherwise 5,400",
+   "note": "Day 75. They never met (~30 My and an ocean apart). Table, Moros/Carcharodontosaurus, lost Stromer bones, Rayfield 2007 skull mechanics, swimming debate, verdict by setting (land: T. rex), JP3 fight, FAQ. SERP (2026-11-07): no real article in top ~19. Sells T. rex side only (BACKLOG #81): dinosaur-shirts, kids-dinosaur-apparel, dinosaur-hoodie, dinosaur-posters and 4 ACTIVE products.",
+   "date": "2026-12-04",
+   "slug": "t-rex-vs-spinosaurus",
+   "secondary": [
+    {
+     "keyword": "spinosaurus vs t rex",
+     "volume": 5400,
+     "sd": 31
+    }
+   ]
+  }
+ ],
+ "next_up": [
+  {
+   "keyword": "ankylosaurus vs t rex",
+   "volume": 1000,
+   "sd": 31,
+   "cpc": 0,
+   "intent": "Informational",
+   "status": "next_up",
+   "verified": "2026-12-04",
+   "source": "keyword_overview",
+   "seasonality": "Dec-Feb 880 low, Mar 2,400 peak, Apr-May 1,300, otherwise 1,000",
+   "note": "Day 76 (Sat 2026-12-05). They met at Hell Creek. Fallback: stegosaurus vs ankylosaurus 480 SD 28."
   }
  ],
  "queued_seasonal": [

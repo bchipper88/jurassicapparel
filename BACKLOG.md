@@ -1809,3 +1809,13 @@ Found while vetting tomorrow's target (Shopify `products` and `articles`, 2026-1
   `spinosaurus-mirabilis-the-hell-heron-discovery-thats-rewriting-dinosaur-history` and
   `spinosaurus-mirabilis-the-hell-heron-dinosaur-discovered-in-the-sahara`. Four more sit in DRAFT. This is the same
   pattern as #76 and #80. **Two-minute version:** 301 the newer Hell Heron post into the older one.
+
+## 82. A live Spinosaurus post links off-domain to `jurassicapparel.shop` 🟢 LOW — blog accuracy / internal linking — added 2026-12-04
+
+Found while reading `blog/spinosaurus-the-river-monster-that-keeps-changing` (live, `gid://shopify/Article/578375221398`)
+to keep today's `t-rex-vs-spinosaurus` consistent with it. Its closing line links "dinosaur apparel" to
+`https://jurassicapparel.shop/collections/all`, not `jurassicapparel.com`. From this container that URL returned
+**502** (2026-12-04); that may be the sandbox proxy rather than the domain, so it's unconfirmed. Either way an
+off-domain link passes no internal link equity, and if the `.shop` domain isn't ours or doesn't redirect, it's a dead
+link on a page we now link to. **Ask (gated: edits a live page):** change it to `/collections/dinosaur-apparel`. Worth a
+quick search for other posts written in the same batch (Jan 2026) that carry the same link.

@@ -998,17 +998,31 @@ Ubersuggest figure that justified it.
   Triceratops toddler shirt, all ACTIVE with inventory 2026-12-03.
   **LIVE:** https://jurassicapparel.com/blogs/blog/triceratops-vs-t-rex
 
+- ✅ Published (2026-12-04) **t rex vs spinosaurus** — 5,400/mo | Oct 6,600, Nov–Feb 5,400, **Mar 12,100 peak**, Apr–May
+  6,600, Jun–Jul 4,400 low | **SD 34** | $0 CPC | Informational → `t-rex-vs-spinosaurus`
+  (`keyword_overview`, locId 2840, 2026-12-04; unchanged from 12-03). Secondary `spinosaurus vs t rex` 5,400 **SD 31**
+  (same curve; same page answers it). Stretch SD taken because `serp_analysis` (2026-11-07) shows no real article in the
+  top ~19. No live post owned the matchup (checked Shopify `articles`: only `dinosaur-facts/spinosaurus` and the
+  River Monster post). Angle: they never met (~30 million years and an ocean apart). At-a-glance table, *Moros* and
+  *Carcharodontosaurus* as the real neighbors, the lost Stromer bones, Rayfield 2007 gharial-like skull mechanics,
+  Baryonyx gut contents and the pterosaur tooth, the swimming debate (Ibrahim 2014/2020, Fabbri 2022 vs Hone & Holtz
+  2021, Sereno 2022), a verdict by setting (land: T. rex), the *Jurassic Park III* fight and a 7-question FAQ. Links
+  cretaceous-period, where-did-t-rex-live, t-rex-teeth, t-rex-size, allosaurus-vs-t-rex, triceratops-vs-t-rex and the
+  River Monster post. Sells only the T. rex side (no Spinosaurus product, BACKLOG #81): dinosaur-shirts,
+  kids-dinosaur-apparel, dinosaur-hoodie, dinosaur-posters, plus the T-Rex adult shirt, T-Rex kids shirt, Sunset T-Rex
+  hoodie and T-Rex Sunset poster, all ACTIVE with inventory 2026-12-04.
+
 ## 🎯 NEXT UP
 
-- 🎯 **Day 75 (Fri 2026-12-04): `t rex vs spinosaurus`** — 5,400/mo | **SD 34** | Informational
-  (`keyword_overview`, locId 2840, 2026-12-03; Jun–Jul 4,400 low, **Mar 12,100 peak**, Apr–May 6,600, otherwise 5,400).
-  A stretch on SD, but `serp_analysis` (last collected 2026-11-07) shows **no real article in the top ~19**: YouTube,
-  Reddit, Facebook, comicvine forums, Instagram, Dailymotion. That meets the STRATEGY rule for SD 31–40. The angle is the
-  opposite of today's: they never met (different continents and ~30 million years apart), so it's a "why the
-  *Jurassic Park III* fight couldn't happen" page with honest size and bite comparisons. Sells only the T. rex side: no
-  ACTIVE Spinosaurus product exists (BACKLOG #81). Link the live `blog/spinosaurus-the-river-monster-that-keeps-changing`
-  and `dinosaur-facts/spinosaurus`. Fallback if it doesn't hold: `ankylosaurus vs t rex` 1,000 SD 31 (Mar 2,400; they
-  did meet at Hell Creek), then `stegosaurus vs ankylosaurus` 480 SD 28.
+- 🎯 **Day 76 (Sat 2026-12-05): `ankylosaurus vs t rex`** — 1,000/mo | **SD 31** | Informational
+  (`keyword_overview`, locId 2840, 2026-12-04; Dec–Feb 880 low, **Mar 2,400 peak**, Apr–May 1,300, otherwise
+  1,000). They really met at Hell Creek, so it's the evidence page like `triceratops-vs-t-rex`: the tail club, armor
+  and what a *T. rex* could and couldn't bite through. Stretch SD by one point; run `serp_analysis` before drafting if
+  credits allow. Check Shopify for an ACTIVE Ankylosaurus product (sells the T. rex side otherwise) and link the
+  `dinosaur-facts` Ankylosaurus post if one is live. Fallback: `stegosaurus vs ankylosaurus` 480 SD 28.
+
+- ✅ **Day 75 (Fri 2026-12-04): `t rex vs spinosaurus` published** (planned target held, see ✅ Published).
+  Socks rewrite still unapproved.
 
 - ✅ **Day 74 (Thu 2026-12-03): `triceratops vs t rex` published** (planned target held, see ✅ Published).
   Socks rewrite still unapproved.
