@@ -1011,6 +1011,7 @@ Ubersuggest figure that justified it.
   River Monster post. Sells only the T. rex side (no Spinosaurus product, BACKLOG #81): dinosaur-shirts,
   kids-dinosaur-apparel, dinosaur-hoodie, dinosaur-posters, plus the T-Rex adult shirt, T-Rex kids shirt, Sunset T-Rex
   hoodie and T-Rex Sunset poster, all ACTIVE with inventory 2026-12-04.
+  **LIVE:** https://jurassicapparel.com/blogs/blog/t-rex-vs-spinosaurus
 
 ## 🎯 NEXT UP
 

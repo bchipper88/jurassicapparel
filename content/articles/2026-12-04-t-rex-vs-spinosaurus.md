@@ -2,7 +2,10 @@
 title: "T. Rex vs Spinosaurus: Who Would Win, and Why They Never Met"
 slug: t-rex-vs-spinosaurus
 date: 2026-12-04
-status: draft
+status: published
+live_url: https://jurassicapparel.com/blogs/blog/t-rex-vs-spinosaurus
+shopify_article_id: "gid://shopify/Article/635887911062"
+published_at: 2026-12-04T11:06:12Z
 metrics_source: "Ubersuggest live, locId 2840, verified 2026-12-04"
 target_keyword: "t rex vs spinosaurus"
 target_volume: 5400
