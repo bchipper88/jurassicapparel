@@ -1028,6 +1028,7 @@ Ubersuggest figure that justified it.
   Sells both sides: dinosaur-throw-pillow, dinosaur-high-tops, dinosaur-shirts, kids-dinosaur-apparel, plus the
   Ankylosaurus pillow (inventory 29,997), Ankylosaurus high tops (made to order, tracking off), T-Rex adult and kids
   shirts, all ACTIVE 2026-12-05.
+  **LIVE:** https://jurassicapparel.com/blogs/blog/ankylosaurus-vs-t-rex
 
 ## 🎯 NEXT UP
 

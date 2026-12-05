@@ -2,7 +2,10 @@
 title: "Ankylosaurus vs T. Rex: Who Would Win When the Tank Met the Tyrant"
 slug: ankylosaurus-vs-t-rex
 date: 2026-12-05
-status: draft
+status: published
+live_url: https://jurassicapparel.com/blogs/blog/ankylosaurus-vs-t-rex
+shopify_article_id: "gid://shopify/Article/635893219478"
+published_at: 2026-12-05T11:05:48Z
 metrics_source: "Ubersuggest live, locId 2840, verified 2026-12-05"
 target_keyword: "ankylosaurus vs t rex"
 target_volume: 1000
