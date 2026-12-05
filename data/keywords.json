@@ -2504,20 +2504,46 @@
    ],
    "live_url": "https://jurassicapparel.com/blogs/blog/t-rex-vs-spinosaurus",
    "shopify_article_id": "gid://shopify/Article/635887911062"
-  }
- ],
- "next_up": [
+  },
   {
    "keyword": "ankylosaurus vs t rex",
    "volume": 1000,
    "sd": 31,
    "cpc": 0,
    "intent": "Informational",
-   "status": "next_up",
-   "verified": "2026-12-04",
+   "status": "published",
+   "verified": "2026-12-05",
    "source": "keyword_overview",
-   "seasonality": "Dec-Feb 880 low, Mar 2,400 peak, Apr-May 1,300, otherwise 1,000",
-   "note": "Day 76 (Sat 2026-12-05). They met at Hell Creek. Fallback: stegosaurus vs ankylosaurus 480 SD 28."
+   "seasonality": "Dec-Feb 880 low, Jul 880, Mar 2,400 peak, Apr-May 1,300, otherwise 1,000",
+   "note": "Day 76. They shared Hell Creek; no published T. rex bite on Ankylosaurus bone, so reasoned from anatomy. Table, 2011 census, tail club + Arbour 2009, Zuul 2022, osteoderms, Borealopelta, verdict by matchup (adults: Ankylosaurus survives), FAQ. SERP (2026-11-15): only real article a-z-animals (DA 73) at #14. Sells both sides: dinosaur-throw-pillow, dinosaur-high-tops, dinosaur-shirts, kids-dinosaur-apparel and 4 ACTIVE products.",
+   "date": "2026-12-05",
+   "slug": "ankylosaurus-vs-t-rex",
+   "secondary": [
+    {
+     "keyword": "t rex vs ankylosaurus",
+     "volume": 1000,
+     "sd": 30
+    },
+    {
+     "keyword": "ankylosaurus tail club",
+     "volume": 170,
+     "sd": 44
+    }
+   ]
+  }
+ ],
+ "next_up": [
+  {
+   "keyword": "stegosaurus vs ankylosaurus",
+   "volume": 480,
+   "sd": 28,
+   "cpc": 0.02,
+   "intent": "Informational",
+   "status": "next_up",
+   "verified": "2026-12-05",
+   "source": "keyword_overview",
+   "seasonality": "Jun 320 low, Jul-Aug 390, Mar 720 peak, otherwise 480",
+   "note": "Day 77 (Sun 2026-12-06). Completes armored trio with stegosaurus-vs-allosaurus and ankylosaurus-vs-t-rex. Never met (~80 My apart)."
   }
  ],
  "queued_seasonal": [
@@ -2760,7 +2786,7 @@
    "cpc": 0,
    "verified": "2026-12-02",
    "seasonality": "Mar 720, Jun 320 low, otherwise 390-480",
-   "note": "Pulled 2026-12-02. Matchup candidate."
+   "note": "Pulled 2026-12-02. Matchup candidate. Promoted to next_up 2026-12-05 (re-verified 480, SD 28)."
   },
   {
    "keyword": "ankylosaurus vs t rex",
@@ -2768,11 +2794,11 @@
    "sd": 31,
    "cpc": 0,
    "intent": "Informational",
-   "status": "queued",
+   "status": "published",
    "verified": "2026-12-03",
    "source": "keyword_overview",
    "seasonality": "Dec-Feb 880 low, Mar 2,400 peak, Apr-May 1,300, otherwise 880-1,000",
-   "note": "Hell Creek matchup; they met. Next after spinosaurus."
+   "note": "Hell Creek matchup; they met. Next after spinosaurus. Published 2026-12-05 (see Published)."
   }
  ],
  "rescue_queue": [

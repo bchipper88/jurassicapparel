@@ -1013,14 +1013,33 @@ Ubersuggest figure that justified it.
   hoodie and T-Rex Sunset poster, all ACTIVE with inventory 2026-12-04.
   **LIVE:** https://jurassicapparel.com/blogs/blog/t-rex-vs-spinosaurus
 
+- ✅ Published (2026-12-05) **ankylosaurus vs t rex** — 1,000/mo | Oct–Nov 1,000, Dec–Feb 880 low, **Mar 2,400 peak**,
+  Apr–May 1,300, Jun 1,000, Jul 880, Aug–Oct 1,000 | **SD 31** | $0 CPC | Informational → `ankylosaurus-vs-t-rex`
+  (`keyword_overview`, locId 2840, 2026-12-05; unchanged from 12-04). Secondary `t rex vs ankylosaurus` 1,000 **SD 30**
+  (identical curve; same page answers it); `ankylosaurus tail club` 170 SD 44 covered as a section, not targeted.
+  SERP (`serp_analysis`, collected 2026-11-15, not refreshed): Reddit, YouTube, Quora, a fandom wiki, Facebook and
+  vsbattles; the only real article is a-z-animals (DA 73) at #14. No live post owned the matchup (checked Shopify
+  `articles`: only `dinosaur-facts/ankylosaurus-the-armored-titan-of-the-cretaceous`). Angle: they really shared Hell
+  Creek, but there's no published T. rex bite on Ankylosaurus bone, so the page says so and reasons from anatomy.
+  At-a-glance table, 2011 Hell Creek census (ankylosaurs rare), tail-club build and Arbour 2009 impact forces, Zuul
+  crurivastator 2022 (clubs used on each other), osteoderm histology, Borealopelta countershading, T. rex bite and
+  coprolite, verdict by matchup (adults: Ankylosaurus survives), on-screen section, 7-question FAQ. Links
+  hell-creek-formation, triceratops-vs-t-rex, t-rex-teeth, stegosaurus-vs-allosaurus and the Ankylosaurus facts post.
+  Sells both sides: dinosaur-throw-pillow, dinosaur-high-tops, dinosaur-shirts, kids-dinosaur-apparel, plus the
+  Ankylosaurus pillow (inventory 29,997), Ankylosaurus high tops (made to order, tracking off), T-Rex adult and kids
+  shirts, all ACTIVE 2026-12-05.
+
 ## 🎯 NEXT UP
 
-- 🎯 **Day 76 (Sat 2026-12-05): `ankylosaurus vs t rex`** — 1,000/mo | **SD 31** | Informational
-  (`keyword_overview`, locId 2840, 2026-12-04; Dec–Feb 880 low, **Mar 2,400 peak**, Apr–May 1,300, otherwise
-  1,000). They really met at Hell Creek, so it's the evidence page like `triceratops-vs-t-rex`: the tail club, armor
-  and what a *T. rex* could and couldn't bite through. Stretch SD by one point; run `serp_analysis` before drafting if
-  credits allow. Check Shopify for an ACTIVE Ankylosaurus product (sells the T. rex side otherwise) and link the
-  `dinosaur-facts` Ankylosaurus post if one is live. Fallback: `stegosaurus vs ankylosaurus` 480 SD 28.
+- 🎯 **Day 77 (Sun 2026-12-06): `stegosaurus vs ankylosaurus`** — 480/mo | **SD 28** | $0.02 CPC | Informational
+  (`keyword_overview`, locId 2840, 2026-12-05; Jun 320 low, Jul–Aug 390, **Mar 720 peak**, otherwise 480). Winnable SD,
+  completes the armored-dinosaur trio with `stegosaurus-vs-allosaurus` and today's page. They never met (Late Jurassic
+  vs Late Cretaceous, ~80 million years apart), so it's a "how two kinds of armor worked" comparison. Sells the
+  Ankylosaurus pillow and high tops; check Shopify for ACTIVE Stegosaurus products and for any live post owning the
+  matchup before drafting.
+
+- ✅ **Day 76 (Sat 2026-12-05): `ankylosaurus vs t rex` published** (planned target held, see ✅ Published).
+  Socks rewrite still unapproved.
 
 - ✅ **Day 75 (Fri 2026-12-04): `t rex vs spinosaurus` published** (planned target held, see ✅ Published).
   Socks rewrite still unapproved.
