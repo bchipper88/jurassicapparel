@@ -2532,20 +2532,41 @@
    ],
    "live_url": "https://jurassicapparel.com/blogs/blog/ankylosaurus-vs-t-rex",
    "shopify_article_id": "gid://shopify/Article/635893219478"
-  }
- ],
- "next_up": [
+  },
   {
    "keyword": "stegosaurus vs ankylosaurus",
    "volume": 480,
    "sd": 28,
    "cpc": 0.02,
    "intent": "Informational",
-   "status": "next_up",
-   "verified": "2026-12-05",
+   "status": "published",
+   "verified": "2026-12-06",
    "source": "keyword_overview",
-   "seasonality": "Jun 320 low, Jul-Aug 390, Mar 720 peak, otherwise 480",
-   "note": "Day 77 (Sun 2026-12-06). Completes armored trio with stegosaurus-vs-allosaurus and ankylosaurus-vs-t-rex. Never met (~80 My apart)."
+   "seasonality": "Oct-Feb 480, Mar 720 peak, Apr-May 480, Jun 320 low, Jul-Aug 390",
+   "note": "Day 77. Never met (~80+ My apart) but thyreophoran cousins; Stegosaurus shared the Morrison with early ankylosaurs. Plates (display) vs osteoderms (armor), thagomizer vs club, verdict Ankylosaurus. Sells both sides: dinosaur-shirts, dinosaur-blankets, dinosaur-throw-pillow, dinosaur-high-tops + 5 ACTIVE products.",
+   "date": "2026-12-06",
+   "slug": "stegosaurus-vs-ankylosaurus",
+   "secondary": [
+    {
+     "keyword": "ankylosaurus vs stegosaurus",
+     "volume": 480,
+     "sd": 30
+    }
+   ]
+  }
+ ],
+ "next_up": [
+  {
+   "keyword": "spinosaurus vs giganotosaurus",
+   "volume": 1300,
+   "sd": 30,
+   "cpc": 0,
+   "intent": "Informational",
+   "status": "next_up",
+   "verified": "2026-12-06",
+   "source": "keyword_overview",
+   "seasonality": "Nov-Jan 1,600, Feb 1,300, Mar 1,900 peak, Apr 1,600, May 1,300, Jun-Sep 1,000 low, Oct 1,300",
+   "note": "Day 78 (Mon 2026-12-07). No live post owns the matchup. No ACTIVE Giganotosaurus/Spinosaurus products by title search 2026-12-06; sell via general collections."
   }
  ],
  "queued_seasonal": [
@@ -2788,7 +2809,8 @@
    "cpc": 0,
    "verified": "2026-12-02",
    "seasonality": "Mar 720, Jun 320 low, otherwise 390-480",
-   "note": "Pulled 2026-12-02. Matchup candidate. Promoted to next_up 2026-12-05 (re-verified 480, SD 28)."
+   "note": "Pulled 2026-12-02. Matchup candidate. Promoted to next_up 2026-12-05 (re-verified 480, SD 28). Published 2026-12-06 (Day 77).",
+   "status": "published"
   },
   {
    "keyword": "ankylosaurus vs t rex",
@@ -2801,6 +2823,15 @@
    "source": "keyword_overview",
    "seasonality": "Dec-Feb 880 low, Mar 2,400 peak, Apr-May 1,300, otherwise 880-1,000",
    "note": "Hell Creek matchup; they met. Next after spinosaurus. Published 2026-12-05 (see Published)."
+  },
+  {
+   "keyword": "triceratops vs ankylosaurus",
+   "volume": 480,
+   "sd": 30,
+   "cpc": 0,
+   "verified": "2026-12-06",
+   "seasonality": "Dec 320 low, Mar 720 peak, May 590, Oct 590, otherwise 390-480",
+   "note": "Pulled 2026-12-06. They shared Hell Creek. Runner-up matchup; sells Ankylosaurus pillow/high tops."
   }
  ],
  "rescue_queue": [

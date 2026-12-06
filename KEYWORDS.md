@@ -1029,15 +1029,33 @@ Ubersuggest figure that justified it.
   Ankylosaurus pillow (inventory 29,997), Ankylosaurus high tops (made to order, tracking off), T-Rex adult and kids
   shirts, all ACTIVE 2026-12-05.
   **LIVE:** https://jurassicapparel.com/blogs/blog/ankylosaurus-vs-t-rex
+- ✅ Published (2026-12-06) **stegosaurus vs ankylosaurus** — 480/mo | Oct–Feb 480, **Mar 720 peak**, Apr–May 480,
+  Jun 320 low, Jul–Aug 390 | **SD 28** | $0.02 CPC | Informational (`keyword_overview`, locId 2840, 2026-12-06; unchanged
+  from 12-05). Secondary `ankylosaurus vs stegosaurus` 480/mo, SD 30, identical curve (pulled 2026-12-06).
+  → `content/articles/2026-12-06-stegosaurus-vs-ankylosaurus.md` (slug `stegosaurus-vs-ankylosaurus`, ~2,090 words).
+  No live post owned the matchup (checked Shopify `articles`). Angle: they never met (~80+ million years apart) but are
+  thyreophoran cousins; Stegosaurus did share the Morrison with early ankylosaurs (Gargoyleosaurus, Mymoorapelta).
+  At-a-glance table, plates-as-display vs osteoderms-as-armor, thagomizer vs club (stab vs bludgeon), verdict
+  (Ankylosaurus: its armor covers where spikes land; Stegosaurus flanks/legs exposed to the club), kids' ID guide,
+  7-question FAQ. Links stegosaurus-vs-allosaurus, ankylosaurus-vs-t-rex, morrison-formation and both facts posts.
+  Sells both sides: dinosaur-shirts, dinosaur-blankets, dinosaur-throw-pillow, dinosaur-high-tops, plus Serene Pastel
+  Stegosaurus tee, Serene Stegosaurus throw blanket, Fake Leather Stegosaurus high tops, Ankylosaurus pillow and high
+  tops, all ACTIVE 2026-12-06.
 
 ## 🎯 NEXT UP
 
-- 🎯 **Day 77 (Sun 2026-12-06): `stegosaurus vs ankylosaurus`** — 480/mo | **SD 28** | $0.02 CPC | Informational
-  (`keyword_overview`, locId 2840, 2026-12-05; Jun 320 low, Jul–Aug 390, **Mar 720 peak**, otherwise 480). Winnable SD,
-  completes the armored-dinosaur trio with `stegosaurus-vs-allosaurus` and today's page. They never met (Late Jurassic
-  vs Late Cretaceous, ~80 million years apart), so it's a "how two kinds of armor worked" comparison. Sells the
-  Ankylosaurus pillow and high tops; check Shopify for ACTIVE Stegosaurus products and for any live post owning the
-  matchup before drafting.
+- 🎯 **Day 78 (Mon 2026-12-07): `spinosaurus vs giganotosaurus`** — 1,300/mo | **SD 30** | $0 CPC | Informational
+  (`keyword_overview`, locId 2840, 2026-12-06; Nov–Jan 1,600, **Mar 1,900 peak**, Jun–Sep 1,000 low). Biggest winnable
+  matchup left, and already in its winter high. They never met (Cenomanian North Africa vs South America, both
+  ~100–95 Ma, similar age, different continents). Live posts exist for each animal (`dinosaur-facts/giganotosaurus`,
+  `dinosaur-facts/spinosaurus`, several Spinosaurus blog posts, `t-rex-vs-spinosaurus`) but none owns the matchup.
+  **No ACTIVE Giganotosaurus or Spinosaurus products found by title search 2026-12-06** (BACKLOG #81 notes one
+  Spinosaurus print) — sell via general predator/shirt collections; re-check before drafting. Monday: run weekly
+  rank tracking first.
+  Runner-up: `triceratops vs ankylosaurus` 480/mo, SD 30, Mar 720 peak (pulled 2026-12-06).
+
+- ✅ **Day 77 (Sun 2026-12-06): `stegosaurus vs ankylosaurus` published** (planned target held, see ✅ Published).
+  Socks rewrite still unapproved.
 
 - ✅ **Day 76 (Sat 2026-12-05): `ankylosaurus vs t rex` published** (planned target held, see ✅ Published).
   Socks rewrite still unapproved.
