@@ -2,7 +2,10 @@
 title: "Stegosaurus vs Ankylosaurus: Two Ways to Build an Armored Dinosaur"
 slug: stegosaurus-vs-ankylosaurus
 date: 2026-12-06
-status: draft
+status: published
+live_url: https://jurassicapparel.com/blogs/blog/stegosaurus-vs-ankylosaurus
+shopify_article_id: "gid://shopify/Article/635896234134"
+published_at: 2026-12-06T11:05:29Z
 metrics_source: "Ubersuggest live, locId 2840, verified 2026-12-06"
 target_keyword: "stegosaurus vs ankylosaurus"
 target_volume: 480
