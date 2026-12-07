@@ -1055,6 +1055,7 @@ Ubersuggest figure that justified it.
   No Spinosaurus/Giganotosaurus products (#81): sells via dinosaur-shirts, kids-dinosaur-apparel, dinosaur-hoodie,
   dinosaur-posters plus Allosaurus hoodie (Giganotosaurus's allosauroid cousin), Multicolor Skeleton kids tee and T-Rex
   Sunset poster, all ACTIVE 2026-12-07.
+  **LIVE:** https://jurassicapparel.com/blogs/blog/spinosaurus-vs-giganotosaurus
 
 ## 🎯 NEXT UP
 

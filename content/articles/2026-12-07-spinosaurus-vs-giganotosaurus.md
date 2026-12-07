@@ -2,7 +2,10 @@
 title: "Spinosaurus vs Giganotosaurus: Two Giants, Same Age, Different Continents"
 slug: spinosaurus-vs-giganotosaurus
 date: 2026-12-07
-status: draft
+status: published
+live_url: https://jurassicapparel.com/blogs/blog/spinosaurus-vs-giganotosaurus
+shopify_article_id: "gid://shopify/Article/635902165142"
+published_at: 2026-12-07T11:06:50Z
 metrics_source: "Ubersuggest live, locId 2840, verified 2026-12-07"
 target_keyword: "spinosaurus vs giganotosaurus"
 target_volume: 1300
