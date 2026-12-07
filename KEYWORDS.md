@@ -1042,18 +1042,32 @@ Ubersuggest figure that justified it.
   Stegosaurus tee, Serene Stegosaurus throw blanket, Fake Leather Stegosaurus high tops, Ankylosaurus pillow and high
   tops, all ACTIVE 2026-12-06.
   **LIVE:** https://jurassicapparel.com/blogs/blog/stegosaurus-vs-ankylosaurus
+- ✅ Published (2026-12-07) **spinosaurus vs giganotosaurus** — 1,300/mo | Oct 1,300, Nov–Jan 1,600, Feb 1,300,
+  **Mar 1,900 peak**, Apr 1,600, May 1,300, Jun–Sep 1,000 low | **SD 30** | $0 CPC | Informational (`keyword_overview`,
+  locId 2840, 2026-12-07; unchanged from 12-06). Secondary `giganotosaurus vs spinosaurus` 1,300/mo, SD 30, same curve
+  (pulled 2026-12-07), so ~2,600/mo combined.
+  → `content/articles/2026-12-07-spinosaurus-vs-giganotosaurus.md` (slug `spinosaurus-vs-giganotosaurus`, ~2,160 words).
+  No live post owned the matchup (only the two dinosaur-facts profiles). Angle: same age (~100–95 Ma), different
+  continents; the real-world version is Spinosaurus vs Carcharodontosaurus. At-a-glance table, Carolini 1993 find,
+  slicing vs fish-grabbing jaws, Mapusaurus bonebed, verdict by setting (land Giganotosaurus, deep water Spinosaurus),
+  movie fights, kids' ID guide, 7-question FAQ. Links both facts profiles, mapusaurus, t-rex-vs-spinosaurus,
+  river-monster post, allosaurus-vs-t-rex, cretaceous-period, carnivore guide.
+  No Spinosaurus/Giganotosaurus products (#81): sells via dinosaur-shirts, kids-dinosaur-apparel, dinosaur-hoodie,
+  dinosaur-posters plus Allosaurus hoodie (Giganotosaurus's allosauroid cousin), Multicolor Skeleton kids tee and T-Rex
+  Sunset poster, all ACTIVE 2026-12-07.
 
 ## 🎯 NEXT UP
 
-- 🎯 **Day 78 (Mon 2026-12-07): `spinosaurus vs giganotosaurus`** — 1,300/mo | **SD 30** | $0 CPC | Informational
-  (`keyword_overview`, locId 2840, 2026-12-06; Nov–Jan 1,600, **Mar 1,900 peak**, Jun–Sep 1,000 low). Biggest winnable
-  matchup left, and already in its winter high. They never met (Cenomanian North Africa vs South America, both
-  ~100–95 Ma, similar age, different continents). Live posts exist for each animal (`dinosaur-facts/giganotosaurus`,
-  `dinosaur-facts/spinosaurus`, several Spinosaurus blog posts, `t-rex-vs-spinosaurus`) but none owns the matchup.
-  **No ACTIVE Giganotosaurus or Spinosaurus products found by title search 2026-12-06** (BACKLOG #81 notes one
-  Spinosaurus print) — sell via general predator/shirt collections; re-check before drafting. Monday: run weekly
-  rank tracking first.
+- 🎯 **Day 79 (Tue 2026-12-08): `giganotosaurus vs t rex`** — **8,100/mo** | **SD 31** | $0.11 CPC | Informational
+  (`keyword_overview`, locId 2840, 2026-12-07; Oct 6,600, Nov 8,100, Dec–Feb 6,600, **Mar 14,800 peak**, Apr–May 8,100,
+  Jun 5,400 low). Found today; not previously queued. SD 31 is a stretch, but it's the biggest matchup left, the T. rex
+  side sells (T-Rex adult/kids tees, Sunset poster, all ACTIVE) and the matchup series now links into it from four
+  pages. Only live Giganotosaurus page is `dinosaur-facts/giganotosaurus`; no post owns the matchup (checked 2026-12-07).
+  Angle: never met (~30 My and a hemisphere apart); the *Jurassic World Dominion* fight; slicing vs crushing bite.
   Runner-up: `triceratops vs ankylosaurus` 480/mo, SD 30, Mar 720 peak (pulled 2026-12-06).
+
+- ✅ **Day 78 (Mon 2026-12-07): `spinosaurus vs giganotosaurus` published** (planned target held, see ✅ Published).
+  Weekly rank routine ran. Socks rewrite still unapproved.
 
 - ✅ **Day 77 (Sun 2026-12-06): `stegosaurus vs ankylosaurus` published** (planned target held, see ✅ Published).
   Socks rewrite still unapproved.

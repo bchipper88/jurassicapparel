@@ -536,6 +536,49 @@
         }
       },
       "notes": "Ubersuggest still has no November 2026 traffic month on 12-01 (latest 202610 = 1,117). Domain figures are identical to the 11-30 weekly pull. Striking distance: `dinosaurs that fly` 27,100 SD 23 now #21 on the flying-dinosaurs post (not in its top 50 on 10-29)."
+    },
+    {
+      "date": "2026-12-07",
+      "type": "weekly",
+      "source": "Ubersuggest project_position_info (locId 2840, en, desktop, 2026-11-07..2026-12-07, done=true, latest collection 2026-12-03 for 89 of 91 keywords; old position mostly 2026-11-19; next_update 2026-12-10); domain_overview (locId 2840, 2026-12-07).",
+      "domain_authority": 15,
+      "organic_keywords": 4602,
+      "est_monthly_organic_traffic": 1576,
+      "traffic_month": "202611",
+      "backlinks": 3050,
+      "ref_domains": 1715,
+      "tracked_keywords": 91,
+      "rank_movement": {
+        "up": 42,
+        "down": 16,
+        "unchanged": 33,
+        "_basis": "mostly 11-19 vs 12-03 (tool compares window start to latest)"
+      },
+      "tracked_bins": {
+        "top_3": {
+          "old": 17,
+          "new": 26
+        },
+        "top_10": {
+          "old": 28,
+          "new": 30
+        },
+        "top_100": {
+          "old": 35,
+          "new": 28
+        },
+        "not_ranking": {
+          "old": 11,
+          "new": 7
+        }
+      },
+      "average_position": {
+        "2026-11-19": 12.42,
+        "2026-11-26": 12.9,
+        "2026-12-03": 9.96
+      },
+      "articles_published": 78,
+      "notes": "Best average position on record: 12.90 -> 9.96. Top 3 recovered 11 -> 26. Most of the gain is collections winning back terms from their own product pages (#77 swap reversing): dinosaur hoodie 18->3, dinosaur hat 13->4, dinosaur swimsuits 11->2, dinosaur leggings 21->2, women's dinosaur dress 21->2, dinosaur polo 41->3, dinosaur throw pillow 59->3, dinosaur clothes for adults 35->2, dino christmas wrapping paper 26->7, dinosaur christmas sweater 28->9, dinosaur phone cases 39->14, dinosaur backpacks 26->14. Losses: dinosaur backpack 2->26 (old blog post replaced by a product page), dinosaur blanket 10->27, dinosaur posters 4->27, dinosaur purse 1->13, irritator 4 (11-26, tag page) -> 46 (now the article). New rankings: dino converse adults #3, mamasaurus cups #8, dadasaurus #15, dinosaur puzzle #34. Domain overview now has Nov 2026: 1,576 (Oct revised to 1,171), the highest month since Sep 2025; backlinks 2,692 -> 3,050, ref domains 1,341 -> 1,715."
     }
   ],
   "traffic_history": {
@@ -554,7 +597,9 @@
     "202607": 1141,
     "202608": 1163,
     "202609": 1050,
-    "202610": 1095
+    "202610": 1095,
+    "202611": 1576,
+    "202610_revised_2026-12-07": 1171
   },
   "leading_indicator": {
     "_comment": "Tracked keywords in positions 4-10. Moves before traffic does. Populate on the first Monday rank pull.",
@@ -613,6 +658,14 @@
         "previous_date": "2026-11-23",
         "top_3": 11,
         "note": "Counted from latest positions (mostly the 2026-11-26 collection, 69 keywords). top_3 17 -> 11: losses are mostly URL swaps (#77) and in-season Christmas terms."
+      },
+      {
+        "date": "2026-12-07",
+        "positions_4_10": 30,
+        "previous": 30,
+        "previous_date": "2026-11-30",
+        "top_3": 26,
+        "note": "Counted from the 2026-12-03 collection (89 keywords). top_3 11 -> 26: collections reclaimed terms from product pages."
       }
     ]
   },

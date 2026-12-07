@@ -1739,6 +1739,15 @@ not the Irritator article. Tag pages are thin and unstable; the article should h
 the pattern, so the Dec 1 scan writes the internal-linking briefs (purses, backpacks, adult apparel) and checks why the
 Irritator article lost out to its own tag page.
 
+**Update 2026-12-07 (weekly pull, 12-03 collection, 89 of 91 keywords):** mostly resolving in our favor. The
+collections took the head terms back: `dinosaur hoodie` 3, `dinosaur hat` 4, `dinosaur swimsuits` 2, `dinosaur leggings`
+2, `dinosaur clothes for adults` 2, `dinosaur backpacks` 14, `dinosaur phone cases` 14 (all on the collection URL now).
+Top 3 went 11 → 26 and average position 12.90 → 9.96. Still swapping: `dinosaur backpack` 2 → 26 (the blog post lost
+it to `tiny-dinos-kids-dinosaur-backpack`), `dinosaur purse` 1 → 13 and `dinosaur purses` 26 → 10 on two different
+purse products, `dinosaur posters` 4 → 27 and `dinosaur blanket` 10 → 27 (both now on the collection, lower). `irritator`
+moved off the tag page back to the article, but at 46. **Next step (agent):** the internal-linking briefs narrow to
+**purses, backpacks, posters, blankets**; the others no longer need one.
+
 ## 78. Two live `dinosaur-facts` posts are labeled with the wrong period 🟢 LOW — blog accuracy — added 2026-11-27
 
 Found during the Day 68 Shopify title search for Cretaceous posts:
