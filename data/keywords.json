@@ -2578,20 +2578,41 @@
    ],
    "live_url": "https://jurassicapparel.com/blogs/blog/spinosaurus-vs-giganotosaurus",
    "shopify_article_id": "gid://shopify/Article/635902165142"
-  }
- ],
- "next_up": [
+  },
   {
    "keyword": "giganotosaurus vs t rex",
    "volume": 8100,
    "sd": 31,
    "cpc": 0.11,
    "intent": "Informational",
-   "status": "next_up",
-   "verified": "2026-12-07",
+   "status": "published",
+   "verified": "2026-12-08",
    "source": "keyword_overview",
    "seasonality": "Oct 6,600, Nov 8,100, Dec-Feb 6,600, Mar 14,800 peak, Apr-May 8,100, Jun 5,400 low, Jul-Aug 6,600, Sep-Oct 8,100",
-   "note": "Day 79 (Tue 2026-12-08). SD 31 = stretch, but the T. rex side sells (T-Rex adult/kids tees, Sunset poster) and the T. rex matchup series links into it. Only live Giganotosaurus page is dinosaur-facts/giganotosaurus; no post owns the matchup (checked 2026-12-07). Runner-up: triceratops vs ankylosaurus 480/mo SD 30."
+   "note": "Day 79. Never met: ~99-97 Ma Patagonia vs ~68-66 Ma North America (~30 My apart); carcharodontosaurids extinct before T. rex. Slicer vs crusher; verdict T. rex more often than not. Dominion fight. Sells T-Rex adult/kids tees, Sunset T-Rex hoodie, T-Rex Sunset poster, Allosaurus hoodie + dinosaur-shirts, dinosaur-hoodie, kids-dinosaur-apparel, dinosaur-posters (all ACTIVE 2026-12-08).",
+   "date": "2026-12-08",
+   "slug": "giganotosaurus-vs-t-rex",
+   "secondary": [
+    {
+     "keyword": "t rex vs giganotosaurus",
+     "volume": 8100,
+     "sd": 32
+    }
+   ]
+  }
+ ],
+ "next_up": [
+  {
+   "keyword": "triceratops vs ankylosaurus",
+   "volume": 480,
+   "sd": 30,
+   "cpc": 0,
+   "intent": "Informational",
+   "status": "next_up",
+   "verified": "2026-12-08",
+   "source": "keyword_overview",
+   "seasonality": "Nov 390, Dec 320, Jan-Feb 390, Mar 720 peak, Apr 480, May 590, Jun 480, Jul-Aug 390, Sep 480, Oct 590, Nov 480",
+   "note": "Day 80 (Wed 2026-12-09). Both Hell Creek neighbors (did meet). Sells via Triceratops tees/hoodie/mug + Ankylosaurus pillow/high tops (re-verify ACTIVE). Completes the herbivore side of the matchup series."
   }
  ],
  "queued_seasonal": [

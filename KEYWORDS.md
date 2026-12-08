@@ -1056,16 +1056,28 @@ Ubersuggest figure that justified it.
   dinosaur-posters plus Allosaurus hoodie (Giganotosaurus's allosauroid cousin), Multicolor Skeleton kids tee and T-Rex
   Sunset poster, all ACTIVE 2026-12-07.
   **LIVE:** https://jurassicapparel.com/blogs/blog/spinosaurus-vs-giganotosaurus
+- ✅ Published (2026-12-08) **giganotosaurus vs t rex** — **8,100/mo** | Oct 6,600, Nov 8,100, Dec–Feb 6,600,
+  **Mar 14,800 peak**, Apr–May 8,100, Jun 5,400 low, Jul–Aug 6,600, Sep–Oct 8,100 | **SD 31** | $0.11 CPC | Informational
+  (`keyword_overview`, locId 2840, 2026-12-08; unchanged from 12-07). Secondary `t rex vs giganotosaurus` 8,100/mo,
+  SD 32, same curve (pulled 2026-12-08). SD 31 is a stretch; taken because it's the biggest matchup left and sells.
+  → `content/articles/2026-12-08-giganotosaurus-vs-t-rex.md` (slug `giganotosaurus-vs-t-rex`, ~2,110 words).
+  Angle: never met (~30 My and a hemisphere apart; carcharodontosaurids gone before T. rex), slicer vs crusher, at-a-glance
+  table with fossil-record caveat, verdict "T. rex more often than not", the *Dominion* fight, kids' ID guide, 7-question
+  FAQ. Links giganotosaurus + mapusaurus facts, spinosaurus-vs-giganotosaurus, t-rex-size, t-rex-teeth,
+  where-did-t-rex-live, triceratops-vs-t-rex, t-rex-vs-spinosaurus, allosaurus-vs-t-rex, cretaceous-period.
+  Sells T-Rex adult tee, T-Rex kids tee, Sunset T-Rex hoodie, T-Rex Sunset poster, Allosaurus hoodie + dinosaur-shirts,
+  dinosaur-hoodie, kids-dinosaur-apparel, dinosaur-posters, all ACTIVE 2026-12-08.
 
 ## 🎯 NEXT UP
 
-- 🎯 **Day 79 (Tue 2026-12-08): `giganotosaurus vs t rex`** — **8,100/mo** | **SD 31** | $0.11 CPC | Informational
-  (`keyword_overview`, locId 2840, 2026-12-07; Oct 6,600, Nov 8,100, Dec–Feb 6,600, **Mar 14,800 peak**, Apr–May 8,100,
-  Jun 5,400 low). Found today; not previously queued. SD 31 is a stretch, but it's the biggest matchup left, the T. rex
-  side sells (T-Rex adult/kids tees, Sunset poster, all ACTIVE) and the matchup series now links into it from four
-  pages. Only live Giganotosaurus page is `dinosaur-facts/giganotosaurus`; no post owns the matchup (checked 2026-12-07).
-  Angle: never met (~30 My and a hemisphere apart); the *Jurassic World Dominion* fight; slicing vs crushing bite.
-  Runner-up: `triceratops vs ankylosaurus` 480/mo, SD 30, Mar 720 peak (pulled 2026-12-06).
+- 🎯 **Day 80 (Wed 2026-12-09): `triceratops vs ankylosaurus`** — **480/mo** | **SD 30** | $0 CPC | Informational
+  (`keyword_overview`, locId 2840, 2026-12-08; Dec 320 low, **Mar 720 peak**, May/Oct 590). Small, but winnable and
+  ~14 weeks ahead of its peak. Unlike most of the series, these two really shared Hell Creek. Sells both sides
+  (Triceratops tees/hoodie/mug, Ankylosaurus pillow/high tops; re-verify ACTIVE). Links ankylosaurus-vs-t-rex,
+  triceratops-vs-t-rex, stegosaurus-vs-ankylosaurus.
+
+- ✅ **Day 79 (Tue 2026-12-08): `giganotosaurus vs t rex` published** (planned target held, see ✅ Published).
+  Socks rewrite still unapproved.
 
 - ✅ **Day 78 (Mon 2026-12-07): `spinosaurus vs giganotosaurus` published** (planned target held, see ✅ Published).
   Weekly rank routine ran. Socks rewrite still unapproved.
