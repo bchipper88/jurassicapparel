@@ -2,7 +2,10 @@
 title: "Giganotosaurus vs T. rex: Who Would Win, and Why They Never Met"
 slug: giganotosaurus-vs-t-rex
 date: 2026-12-08
-status: draft
+status: published
+live_url: https://jurassicapparel.com/blogs/blog/giganotosaurus-vs-t-rex
+shopify_article_id: "gid://shopify/Article/635949056150"
+published_at: 2026-12-08T11:05:26Z
 metrics_source: "Ubersuggest live, locId 2840, verified 2026-12-08"
 target_keyword: "giganotosaurus vs t rex"
 target_volume: 8100
@@ -14,7 +17,7 @@ secondary_keywords:
   - "t rex vs giganotosaurus"   # 8,100/mo, SD 32 (keyword_overview, locId 2840, 2026-12-08); same curve
   - "giganotosaurus vs t rex who would win"  # not pulled separately; answered by the verdict and FAQ
 shopify_blog: blog
-meta_description: "Giganotosaurus vs T. rex: size, bite, brains and the Jurassic World Dominion fight. Why they never met, and who would actually win."
+meta_description: "Giganotosaurus vs T. rex: size, bite, senses and the Jurassic World Dominion fight. Why they never met, and who would actually win."
 tags: giganotosaurus vs t rex, t rex vs giganotosaurus, giganotosaurus, t rex, tyrannosaurus rex, jurassic world dominion, dinosaur facts
 collections_linked:
   - handle: dinosaur-shirts
