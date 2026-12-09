@@ -1069,13 +1069,32 @@ Ubersuggest figure that justified it.
   dinosaur-hoodie, kids-dinosaur-apparel, dinosaur-posters, all ACTIVE 2026-12-08.
   **LIVE:** https://jurassicapparel.com/blogs/blog/giganotosaurus-vs-t-rex
 
+- ✅ **triceratops vs ankylosaurus** — published 2026-12-09 — **480/mo** | Nov 390, **Dec 320 low**, Jan–Feb 390,
+  **Mar 720 peak**, Apr 480, May 590, Jun 480, Jul–Aug 390, Sep 480, Oct 590, Nov 480 | **SD 30** | $0 CPC | Informational
+  (`keyword_overview`, locId 2840, 2026-12-09; unchanged from 12-08). Secondary `ankylosaurus vs triceratops` 480/mo,
+  SD 28, same curve (pulled 2026-12-09).
+  → `content/articles/2026-12-09-triceratops-vs-ankylosaurus.md` (slug `triceratops-vs-ankylosaurus`, ~2,180 words).
+  Angle: real Hell Creek neighbors (Triceratops ~40% of big-dino specimens, Ankylosaurus rare), probably split the menu
+  (tough vs soft plants), front-loaded weapons vs all-over armor, horn-locking (Farke 2004/2009) and club (Arbour 2009,
+  Zuul) evidence, verdict "narrow Ankylosaurus, likeliest a standoff", kids' ID guide, 7-question FAQ. Links
+  hell-creek-formation, triceratops-vs-t-rex, ankylosaurus-vs-t-rex, stegosaurus-vs-ankylosaurus, triceratops +
+  ankylosaurus facts. Sells Triceratops Head tee + hoodie, Triceratops kids tee, Triceratops + Ankylosaurus pillows,
+  Ankylosaurus high tops + dinosaur-shirts, dinosaur-hoodie, kids-dinosaur-apparel, dinosaur-throw-pillow,
+  dinosaur-high-tops, all ACTIVE 2026-12-09.
+
 ## 🎯 NEXT UP
 
-- 🎯 **Day 80 (Wed 2026-12-09): `triceratops vs ankylosaurus`** — **480/mo** | **SD 30** | $0 CPC | Informational
-  (`keyword_overview`, locId 2840, 2026-12-08; Dec 320 low, **Mar 720 peak**, May/Oct 590). Small, but winnable and
-  ~14 weeks ahead of its peak. Unlike most of the series, these two really shared Hell Creek. Sells both sides
-  (Triceratops tees/hoodie/mug, Ankylosaurus pillow/high tops; re-verify ACTIVE). Links ankylosaurus-vs-t-rex,
-  triceratops-vs-t-rex, stegosaurus-vs-ankylosaurus.
+- 🎯 **Day 81 (Thu 2026-12-10): `velociraptor vs t rex`** — **1,300/mo** | **SD 30** | $0.48 CPC | Informational
+  (`keyword_overview`, locId 2840, 2026-12-09; Nov 1,600, Dec 1,300, Jan 1,600, **Mar 1,900 peak**, floor 1,300).
+  Biggest winnable matchup left. No live post owns it (Shopify `articles` search 2026-12-09: only the velociraptor facts
+  profile and facts post). Same age and continent? No: Mongolia ~75 Ma vs North America ~68–66 Ma, and a turkey-sized
+  animal vs an 8-tonne one, so the angle is "the movie raptor vs the real one". Sells Raptor Art hoodie + raptor mugs
+  (re-verify ACTIVE; several raptor mugs/high tops show 0 inventory) and the T. rex side.
+  Also pulled 2026-12-09: `stegosaurus vs t rex` 590 SD 30 (Mar 880; next after this), `adult dinosaur shirt` now
+  1,000/mo SD 14 Transactional (still held for the collection rescue decision).
+
+- ✅ **Day 80 (Wed 2026-12-09): `triceratops vs ankylosaurus` published** (planned target held, see ✅ Published).
+  Socks rewrite still unapproved.
 
 - ✅ **Day 79 (Tue 2026-12-08): `giganotosaurus vs t rex` published** (planned target held, see ✅ Published).
   Socks rewrite still unapproved.

@@ -1,6 +1,6 @@
 {
  "_comment": "Machine-readable mirror of KEYWORDS.md. Figures Ubersuggest, locId 2840. KEYWORDS.md is the human source of truth; keep them in sync.",
- "pulled": "2026-12-07",
+ "pulled": "2026-12-09",
  "loc_id": 2840,
  "published": [
   {
@@ -2601,20 +2601,41 @@
    ],
    "live_url": "https://jurassicapparel.com/blogs/blog/giganotosaurus-vs-t-rex",
    "shopify_article_id": "gid://shopify/Article/635949056150"
-  }
- ],
- "next_up": [
+  },
   {
    "keyword": "triceratops vs ankylosaurus",
    "volume": 480,
    "sd": 30,
    "cpc": 0,
    "intent": "Informational",
-   "status": "next_up",
-   "verified": "2026-12-08",
+   "status": "published",
+   "verified": "2026-12-09",
    "source": "keyword_overview",
-   "seasonality": "Nov 390, Dec 320, Jan-Feb 390, Mar 720 peak, Apr 480, May 590, Jun 480, Jul-Aug 390, Sep 480, Oct 590, Nov 480",
-   "note": "Day 80 (Wed 2026-12-09). Both Hell Creek neighbors (did meet). Sells via Triceratops tees/hoodie/mug + Ankylosaurus pillow/high tops (re-verify ACTIVE). Completes the herbivore side of the matchup series."
+   "seasonality": "Nov 390, Dec 320 low, Jan-Feb 390, Mar 720 peak, Apr 480, May 590, Jun 480, Jul-Aug 390, Sep 480, Oct 590, Nov 480",
+   "note": "Day 80. Real Hell Creek neighbors. Horns vs armor; verdict narrow Ankylosaurus, likeliest standoff. Sells Triceratops Head tee/hoodie, Triceratops kids tee, Triceratops + Ankylosaurus pillows, Ankylosaurus high tops + dinosaur-shirts, dinosaur-hoodie, kids-dinosaur-apparel, dinosaur-throw-pillow, dinosaur-high-tops (ACTIVE 2026-12-09).",
+   "date": "2026-12-09",
+   "slug": "triceratops-vs-ankylosaurus",
+   "secondary": [
+    {
+     "keyword": "ankylosaurus vs triceratops",
+     "volume": 480,
+     "sd": 28
+    }
+   ]
+  }
+ ],
+ "next_up": [
+  {
+   "keyword": "velociraptor vs t rex",
+   "volume": 1300,
+   "sd": 30,
+   "cpc": 0.48,
+   "intent": "Informational",
+   "status": "next_up",
+   "verified": "2026-12-09",
+   "source": "keyword_overview",
+   "seasonality": "Nov 1,600, Dec 1,300, Jan 1,600, Feb 1,300, Mar 1,900 peak, Apr-May 1,600, Jun-Nov 1,300",
+   "note": "Day 81 (Thu 2026-12-10). No live post owns it. Never met (Mongolia ~75 Ma vs N. America ~68-66 Ma); movie raptor vs real raptor angle. Sells Raptor Art hoodie + raptor mugs (re-verify) and T. rex side."
   }
  ],
  "queued_seasonal": [
@@ -2727,11 +2748,12 @@
   },
   {
    "keyword": "adult dinosaur shirt",
-   "volume": 880,
-   "sd": 19,
+   "volume": 1000,
+   "sd": 14,
    "cpc": 0.64,
-   "intent": "Commercial",
-   "note": "Hold until the 'dinosaur shirt' rescue of /collections/adult-dinosaur-shirt is decided (cannibalisation risk)."
+   "intent": "Transactional",
+   "note": "Hold until the 'dinosaur shirt' rescue of /collections/adult-dinosaur-shirt is decided (cannibalisation risk).",
+   "verified": "2026-12-09"
   },
   {
    "keyword": "dinosaur shirt for women",
@@ -2846,7 +2868,7 @@
    "volume": 590,
    "sd": 30,
    "cpc": 0,
-   "verified": "2026-12-02",
+   "verified": "2026-12-09",
    "seasonality": "Mar 880, otherwise 480-590",
    "note": "Pulled 2026-12-02. They never met; a section, not a page."
   },
@@ -2871,15 +2893,6 @@
    "source": "keyword_overview",
    "seasonality": "Dec-Feb 880 low, Mar 2,400 peak, Apr-May 1,300, otherwise 880-1,000",
    "note": "Hell Creek matchup; they met. Next after spinosaurus. Published 2026-12-05 (see Published)."
-  },
-  {
-   "keyword": "triceratops vs ankylosaurus",
-   "volume": 480,
-   "sd": 30,
-   "cpc": 0,
-   "verified": "2026-12-06",
-   "seasonality": "Dec 320 low, Mar 720 peak, May 590, Oct 590, otherwise 390-480",
-   "note": "Pulled 2026-12-06. They shared Hell Creek. Runner-up matchup; sells Ankylosaurus pillow/high tops."
   }
  ],
  "rescue_queue": [
