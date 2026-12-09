@@ -2,7 +2,10 @@
 title: "Triceratops vs Ankylosaurus: Horns Against Armor in the Last Days of the Dinosaurs"
 slug: triceratops-vs-ankylosaurus
 date: 2026-12-09
-status: draft
+status: published
+live_url: https://jurassicapparel.com/blogs/blog/triceratops-vs-ankylosaurus
+shopify_article_id: "gid://shopify/Article/635957215382"
+published_at: 2026-12-09T11:05:44Z
 metrics_source: "Ubersuggest live, locId 2840, verified 2026-12-09"
 target_keyword: "triceratops vs ankylosaurus"
 target_volume: 480
