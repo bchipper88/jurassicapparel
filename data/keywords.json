@@ -1,6 +1,6 @@
 {
  "_comment": "Machine-readable mirror of KEYWORDS.md. Figures Ubersuggest, locId 2840. KEYWORDS.md is the human source of truth; keep them in sync.",
- "pulled": "2026-12-09",
+ "pulled": "2026-12-10",
  "loc_id": 2840,
  "published": [
   {
@@ -2624,20 +2624,46 @@
    ],
    "live_url": "https://jurassicapparel.com/blogs/blog/triceratops-vs-ankylosaurus",
    "shopify_article_id": "gid://shopify/Article/635957215382"
-  }
- ],
- "next_up": [
+  },
   {
    "keyword": "velociraptor vs t rex",
    "volume": 1300,
    "sd": 30,
    "cpc": 0.48,
    "intent": "Informational",
-   "status": "next_up",
-   "verified": "2026-12-09",
+   "status": "published",
+   "verified": "2026-12-10",
    "source": "keyword_overview",
    "seasonality": "Nov 1,600, Dec 1,300, Jan 1,600, Feb 1,300, Mar 1,900 peak, Apr-May 1,600, Jun-Nov 1,300",
-   "note": "Day 81 (Thu 2026-12-10). No live post owns it. Never met (Mongolia ~75 Ma vs N. America ~68-66 Ma); movie raptor vs real raptor angle. Sells Raptor Art hoodie + raptor mugs (re-verify) and T. rex side."
+   "note": "Day 81. Never met (Djadokhta ~75-71 Ma vs N. America ~68-66 Ma). Movie raptor vs real raptor; verdict T. rex; Acheroraptor as real neighbor. Sells Raptor Art hoodie, Raptor Skeleton hat, Velociraptor plate poster, Real Raptor mug, T. rex adult/kids shirts, T. rex sunset poster + dinosaur-shirts, dinosaur-hoodie, kids-dinosaur-apparel, dinosaur-mugs, dinosaur-posters (ACTIVE 2026-12-10).",
+   "date": "2026-12-10",
+   "slug": "velociraptor-vs-t-rex",
+   "secondary": [
+    {
+     "keyword": "t rex vs velociraptor",
+     "volume": 1300,
+     "sd": 28
+    },
+    {
+     "keyword": "raptor vs t rex",
+     "volume": 1300,
+     "sd": 30
+    }
+   ]
+  }
+ ],
+ "next_up": [
+  {
+   "keyword": "stegosaurus vs t rex",
+   "volume": 590,
+   "sd": 30,
+   "cpc": 0,
+   "verified": "2026-12-10",
+   "seasonality": "Nov 480, Dec 590, Jan 480, Feb 590, Mar 880 peak, Apr-May 590, Jun-Sep 480, Oct-Nov 590",
+   "note": "Pulled 2026-12-02. They never met; a section, not a page. Promoted to next_up 2026-12-10 for Day 82 (Fri 2026-12-11); re-verified 590, SD 30. No live post owns it.",
+   "status": "next_up",
+   "source": "keyword_overview",
+   "intent": "Informational"
   }
  ],
  "queued_seasonal": [
@@ -2864,15 +2890,6 @@
    "verified": "2026-11-29",
    "seasonality": "Nov-Dec 18,100 low; Jan and Mar-Jul 40,500",
    "note": "Stretch; NPS owns the SERP. Candidate after dinosaur ridge, ahead of the Jan/Mar ramp."
-  },
-  {
-   "keyword": "stegosaurus vs t rex",
-   "volume": 590,
-   "sd": 30,
-   "cpc": 0,
-   "verified": "2026-12-09",
-   "seasonality": "Mar 880, otherwise 480-590",
-   "note": "Pulled 2026-12-02. They never met; a section, not a page."
   },
   {
    "keyword": "stegosaurus vs ankylosaurus",

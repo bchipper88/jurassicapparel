@@ -1083,16 +1083,32 @@ Ubersuggest figure that justified it.
   dinosaur-high-tops, all ACTIVE 2026-12-09.
   **LIVE:** https://jurassicapparel.com/blogs/blog/triceratops-vs-ankylosaurus
 
+- ✅ **velociraptor vs t rex** — published 2026-12-10 — **1,300/mo** | Nov 1,600, Dec 1,300, Jan 1,600, Feb 1,300,
+  **Mar 1,900 peak**, Apr–May 1,600, Jun–Nov 1,300 | **SD 30** | $0.48 CPC | Informational (`keyword_overview`, locId
+  2840, 2026-12-10; unchanged from 12-09). Secondaries `t rex vs velociraptor` 1,300/mo SD 28 and `raptor vs t rex`
+  1,300/mo SD 30, both Mar 1,600 peak (pulled 2026-12-10). One page answers all three.
+  → `content/articles/2026-12-10-velociraptor-vs-t-rex.md` (slug `velociraptor-vs-t-rex`, ~2,110 words).
+  Angle: movie raptor vs real one. Turkey-sized feathered *Velociraptor* (Djadokhta, ~75–71 Ma) never met *T. rex*
+  (~68–66 Ma); why the film raptors are *Deinonychus*/*Utahraptor*-sized (Paul 1988 lumping); Fighting Dinosaurs,
+  prey-restraint claw (Fowler 2011), quill knobs (Turner 2007); verdict *T. rex* in every version; *Acheroraptor* as
+  T. rex's real Hell Creek raptor neighbor; kids' ID guide; 7-question FAQ. Links velociraptor facts post + profile,
+  t-rex-size, did-t-rex-have-feathers, hell-creek-formation, giganotosaurus-vs-t-rex. Sells Raptor Art hoodie, Raptor
+  Skeleton dad hat, Velociraptor Natural History Plate poster, Real Raptor mug, T. rex adult + kids shirts, T. rex
+  sunset poster + dinosaur-shirts, dinosaur-hoodie, kids-dinosaur-apparel, dinosaur-mugs, dinosaur-posters, all ACTIVE
+  2026-12-10.
+
 ## 🎯 NEXT UP
 
-- 🎯 **Day 81 (Thu 2026-12-10): `velociraptor vs t rex`** — **1,300/mo** | **SD 30** | $0.48 CPC | Informational
-  (`keyword_overview`, locId 2840, 2026-12-09; Nov 1,600, Dec 1,300, Jan 1,600, **Mar 1,900 peak**, floor 1,300).
-  Biggest winnable matchup left. No live post owns it (Shopify `articles` search 2026-12-09: only the velociraptor facts
-  profile and facts post). Same age and continent? No: Mongolia ~75 Ma vs North America ~68–66 Ma, and a turkey-sized
-  animal vs an 8-tonne one, so the angle is "the movie raptor vs the real one". Sells Raptor Art hoodie + raptor mugs
-  (re-verify ACTIVE; several raptor mugs/high tops show 0 inventory) and the T. rex side.
-  Also pulled 2026-12-09: `stegosaurus vs t rex` 590 SD 30 (Mar 880; next after this), `adult dinosaur shirt` now
-  1,000/mo SD 14 Transactional (still held for the collection rescue decision).
+- 🎯 **Day 82 (Fri 2026-12-11): `stegosaurus vs t rex`** — **590/mo** | **SD 30** | $0 CPC | Informational
+  (`keyword_overview`, locId 2840, 2026-12-10; Nov 480, Dec 590, Jan 480, Feb 590, **Mar 880 peak**, Jun–Sep 480 floor).
+  No live post owns it (Shopify `articles` title search 2026-12-10: Stegosaurus profile, two facts posts,
+  stegosaurus-vs-allosaurus, stegosaurus-vs-ankylosaurus). The 12-02 note called it "a section, not a page"; the
+  angle that earns a page is the time gap — *Stegosaurus* (~155–150 Ma) is further in time from *T. rex* than *T. rex*
+  is from us — linking stegosaurus-vs-allosaurus as the fight that really happened. Re-check secondaries
+  (`t rex vs stegosaurus`) and Stegosaurus inventory before writing.
+
+- ✅ **Day 81 (Thu 2026-12-10): `velociraptor vs t rex` published** (planned target held, see ✅ Published).
+  Socks rewrite still unapproved.
 
 - ✅ **Day 80 (Wed 2026-12-09): `triceratops vs ankylosaurus` published** (planned target held, see ✅ Published).
   Socks rewrite still unapproved.
