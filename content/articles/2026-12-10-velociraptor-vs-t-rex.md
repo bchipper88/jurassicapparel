@@ -2,7 +2,10 @@
 title: "Velociraptor vs T. rex: The Movie Fight, the Real Animals, and Who Would Win"
 slug: velociraptor-vs-t-rex
 date: 2026-12-10
-status: draft
+status: published
+live_url: https://jurassicapparel.com/blogs/blog/velociraptor-vs-t-rex
+shopify_article_id: "gid://shopify/Article/635965866134"
+published_at: 2026-12-10T11:05:41Z
 metrics_source: "Ubersuggest live, locId 2840, verified 2026-12-10"
 target_keyword: "velociraptor vs t rex"
 target_volume: 1300
