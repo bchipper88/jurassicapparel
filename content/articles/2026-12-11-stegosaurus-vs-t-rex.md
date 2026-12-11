@@ -2,7 +2,10 @@
 title: "Stegosaurus vs T. rex: The Fight That Missed by 80 Million Years"
 slug: stegosaurus-vs-t-rex
 date: 2026-12-11
-status: draft
+status: published
+live_url: https://jurassicapparel.com/blogs/blog/stegosaurus-vs-t-rex
+shopify_article_id: "gid://shopify/Article/635976515734"
+published_at: 2026-12-11T11:05:34Z
 metrics_source: "Ubersuggest live, locId 2840, verified 2026-12-11"
 target_keyword: "stegosaurus vs t rex"
 target_volume: 590
