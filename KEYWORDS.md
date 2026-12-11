@@ -1098,15 +1098,32 @@ Ubersuggest figure that justified it.
   2026-12-10.
   **LIVE:** https://jurassicapparel.com/blogs/blog/velociraptor-vs-t-rex
 
+- ✅ **stegosaurus vs t rex** — published 2026-12-11 — **590/mo** | Nov 480, Dec 590, Jan 480, Feb 590, **Mar 880
+  peak**, Apr–May 590, Jun–Sep 480, Oct–Nov 590 | **SD 30** | $0 CPC | Informational (`keyword_overview`, locId 2840,
+  2026-12-11; unchanged from 12-10). Secondary `t rex vs stegosaurus` 590/mo SD 31, identical curve (pulled 2026-12-11).
+  → `content/articles/2026-12-11-stegosaurus-vs-t-rex.md` (slug `stegosaurus-vs-t-rex`, ~2,000 words).
+  Angle: the 80-million-year gap (Stegosaurus ~155–150 Ma is further from T. rex than T. rex is from us); *Fantasia*
+  (1940) as the origin of the matchup; thagomizer (Far Side 1982) and the Allosaurus spike wound (Carpenter 2005),
+  Sophie's throat ossicles; verdict "T. rex more often than not, but a risky hunt"; the fights that really happened;
+  kids' ID guide; 7-question FAQ. Links stegosaurus-vs-allosaurus, morrison-formation, hell-creek-formation, t-rex-size,
+  triceratops-vs-t-rex, ankylosaurus-vs-t-rex and the Stegosaurus facts file. Sells Serene Pastel Stegosaurus tee +
+  hoodie, Pink Stegosaurus toddler tee, Serene Stegosaurus mug, T. rex adult + kids shirts + dinosaur-shirts,
+  dinosaur-hoodie, kids-dinosaur-apparel, dinosaur-mugs, all ACTIVE 2026-12-11.
+
 ## 🎯 NEXT UP
 
-- 🎯 **Day 82 (Fri 2026-12-11): `stegosaurus vs t rex`** — **590/mo** | **SD 30** | $0 CPC | Informational
-  (`keyword_overview`, locId 2840, 2026-12-10; Nov 480, Dec 590, Jan 480, Feb 590, **Mar 880 peak**, Jun–Sep 480 floor).
-  No live post owns it (Shopify `articles` title search 2026-12-10: Stegosaurus profile, two facts posts,
-  stegosaurus-vs-allosaurus, stegosaurus-vs-ankylosaurus). The 12-02 note called it "a section, not a page"; the
-  angle that earns a page is the time gap — *Stegosaurus* (~155–150 Ma) is further in time from *T. rex* than *T. rex*
-  is from us — linking stegosaurus-vs-allosaurus as the fight that really happened. Re-check secondaries
-  (`t rex vs stegosaurus`) and Stegosaurus inventory before writing.
+- 🎯 **Day 83 (Sat 2026-12-12): `brachiosaurus vs t rex`** — **390/mo** | **SD 31** (edge of stretch) | $0 CPC |
+  Informational (`keyword_overview`, locId 2840, 2026-12-11; Nov 320, Dec–Jan 390, Feb 320, **Mar–Apr 480 peak**, Aug
+  260 low). No live post owns it (Shopify `articles` 2026-12-11: only the Brachiosaurus facts file and one
+  `blog` facts guide). 3 ACTIVE Brachiosaurus products. Angle: another never-met pair (Late Jurassic Morrison vs Hell
+  Creek), the biggest animal vs the biggest predator, and *Alamosaurus* as the giant sauropod T. rex really did live
+  near. Re-check `t rex vs brachiosaurus` and the Brachiosaurus listings first. Fallback: `therizinosaurus vs t rex`
+  (320/mo, SD 29), but no Therizinosaurus product exists, so only the T. rex side sells.
+
+- ✅ **Day 82 (Fri 2026-12-11): `stegosaurus vs t rex` published** (planned target held, see ✅ Published).
+  Also pulled: `mosasaurus vs megalodon` **6,600/mo, SD 27** (Mar 9,900) — the best number in the matchup cluster, but
+  zero marine-reptile or shark products and neither animal is a dinosaur; held, owner ask in BACKLOG #83.
+  `carnotaurus vs t rex` 1,000 SD 45 ⏭️ (too hard at DA 17). Socks rewrite still unapproved.
 
 - ✅ **Day 81 (Thu 2026-12-10): `velociraptor vs t rex` published** (planned target held, see ✅ Published).
   Socks rewrite still unapproved.

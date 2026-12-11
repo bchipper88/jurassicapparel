@@ -1828,3 +1828,13 @@ to keep today's `t-rex-vs-spinosaurus` consistent with it. Its closing line link
 off-domain link passes no internal link equity, and if the `.shop` domain isn't ours or doesn't redirect, it's a dead
 link on a page we now link to. **Ask (gated: edits a live page):** change it to `/collections/dinosaur-apparel`. Worth a
 quick search for other posts written in the same batch (Jan 2026) that carry the same link.
+
+## 83. `mosasaurus vs megalodon` is 6,600/mo at SD 27, and we have nothing to sell into it 🟡 MEDIUM — merchandising — added 2026-12-11
+
+Found while choosing the next matchup (`keyword_overview`, locId 2840, 2026-12-11): **6,600/mo, SD 27, Mar 9,900
+peak** — more than ten times today's target and well inside the winnable band. But `products(query: "title:*mosasaurus*
+OR *megalodon* OR *plesiosaur* OR *shark*")` returns **zero ACTIVE products**, no live post covers either animal, and
+neither is a dinosaur, so a page now would be traffic with no product to land on. **Ask:** is a sea-monster print
+(Mosasaurus and/or Megalodon; adult tee, kids tee, mug) worth adding to the POD line? If it's live by late January, the
+article ships 6–8 weeks ahead of the March peak. Without it, I'll hold the keyword rather than write a page that sells
+only generic dinosaur shirts.
