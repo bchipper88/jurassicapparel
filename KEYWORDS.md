@@ -1111,15 +1111,35 @@ Ubersuggest figure that justified it.
   dinosaur-hoodie, kids-dinosaur-apparel, dinosaur-mugs, all ACTIVE 2026-12-11.
   **LIVE:** https://jurassicapparel.com/blogs/blog/stegosaurus-vs-t-rex
 
+- ✅ **brachiosaurus vs t rex** — published 2026-12-12 — **390/mo** | Nov 320, Dec–Jan 390, Feb 320, **Mar–Apr 480
+  peak**, May 390, Jun–Jul 320, Aug 260 low, Sep–Oct 320 | **SD 31** | $0 CPC | Informational (`keyword_overview`,
+  locId 2840, 2026-12-12; unchanged from 12-11). Secondary `t rex vs brachiosaurus` 390/mo SD 31, identical curve.
+  → `content/articles/2026-12-12-brachiosaurus-vs-t-rex.md` (slug `brachiosaurus-vs-t-rex`, ~1,950 words).
+  Angle: the 80-million-year gap; Jurassic Park (1993) and the Berlin mount that is now *Giraffatitan*; the debunked
+  aquatic-sauropod idea (Kermack 1951); size (30–50 t vs 8–9 t); verdict "adult Brachiosaurus wins by not losing, the
+  juveniles are the real prey"; *Alamosaurus* as the giant sauropod T. rex really did live alongside (North Horn
+  Formation, Utah; Sampson & Loewen 2005); kids' ID guide; 7-question FAQ. Links morrison-formation,
+  hell-creek-formation, t-rex-size, where-did-t-rex-live, triceratops-vs-t-rex, stegosaurus-vs-t-rex and the
+  Brachiosaurus + Alamosaurus facts files. Sells Galactic Brachiosaurus puzzle, Brontosaurus Fade adult tee,
+  Brontosaurus kids tee, T. rex adult + kids shirts + dinosaur-puzzles, dinosaur-shirts, kids-dinosaur-apparel, all
+  ACTIVE 2026-12-12.
+
 ## 🎯 NEXT UP
 
-- 🎯 **Day 83 (Sat 2026-12-12): `brachiosaurus vs t rex`** — **390/mo** | **SD 31** (edge of stretch) | $0 CPC |
-  Informational (`keyword_overview`, locId 2840, 2026-12-11; Nov 320, Dec–Jan 390, Feb 320, **Mar–Apr 480 peak**, Aug
-  260 low). No live post owns it (Shopify `articles` 2026-12-11: only the Brachiosaurus facts file and one
-  `blog` facts guide). 3 ACTIVE Brachiosaurus products. Angle: another never-met pair (Late Jurassic Morrison vs Hell
-  Creek), the biggest animal vs the biggest predator, and *Alamosaurus* as the giant sauropod T. rex really did live
-  near. Re-check `t rex vs brachiosaurus` and the Brachiosaurus listings first. Fallback: `therizinosaurus vs t rex`
-  (320/mo, SD 29), but no Therizinosaurus product exists, so only the T. rex side sells.
+- 🎯 **Day 84 (Sun 2026-12-13): `brachiosaurus vs brontosaurus`** — **14,800/mo** | **SD 18** | $0 CPC | intent not
+  returned (`keyword_overview`, locId 2840, 2026-12-12; Dec–Feb 12,100, **Mar 18,100 peak**, Apr 14,800, Jun 9,900 low,
+  Jul–Oct 12,100, **Nov 18,100**). The best volume-to-difficulty ratio in the whole matchup cluster, found today by
+  accident. No live post owns it (Shopify `articles` title search for Brontosaurus/sauropod 2026-12-12: only the
+  Alamosaurus and Amargasaurus facts files). Both Morrison neighbors; strong product side (Brontosaurus Fade adult tee,
+  Brontosaurus kids tee, Galactic Brachiosaurus puzzle, Brontosaurus dresses/skirts/leggings, all ACTIVE 2026-12-12).
+  Likely a "difference between" query more than a fight: lead with how to tell them apart (front legs vs back legs,
+  neck angle, tail), the Brontosaurus name saga (1879, sunk 1903, revived 2015), then the who-would-win. Re-check
+  secondaries (`brontosaurus vs brachiosaurus`, `difference between brachiosaurus and brontosaurus`) first.
+
+- ✅ **Day 83 (Sat 2026-12-12): `brachiosaurus vs t rex` published** (planned target held, see ✅ Published).
+  Also pulled: **`brachiosaurus vs brontosaurus` 14,800/mo SD 18** (tomorrow), **`alamosaurus` 9,900/mo SD 28** (we
+  have a live facts file ranking #15 for `alamosaurus dinosaur`, a rescue candidate; now linked from today's post),
+  `triceratops vs stegosaurus` 590/mo SD 28 (Mar 880; queued). Socks rewrite still unapproved.
 
 - ✅ **Day 82 (Fri 2026-12-11): `stegosaurus vs t rex` published** (planned target held, see ✅ Published).
   Also pulled: `mosasaurus vs megalodon` **6,600/mo, SD 27** (Mar 9,900) — the best number in the matchup cluster, but

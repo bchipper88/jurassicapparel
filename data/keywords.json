@@ -1,6 +1,6 @@
 {
  "_comment": "Machine-readable mirror of KEYWORDS.md. Figures Ubersuggest, locId 2840. KEYWORDS.md is the human source of truth; keep them in sync.",
- "pulled": "2026-12-10",
+ "pulled": "2026-12-12",
  "loc_id": 2840,
  "published": [
   {
@@ -2675,9 +2675,7 @@
    ],
    "live_url": "https://jurassicapparel.com/blogs/blog/stegosaurus-vs-t-rex",
    "shopify_article_id": "gid://shopify/Article/635976515734"
-  }
- ],
- "next_up": [
+  },
   {
    "keyword": "brachiosaurus vs t rex",
    "volume": 390,
@@ -2685,9 +2683,32 @@
    "cpc": 0,
    "intent": "Informational",
    "source": "keyword_overview",
-   "verified": "2026-12-11",
+   "verified": "2026-12-12",
    "seasonality": "Nov 320, Dec-Jan 390, Feb 320, Mar-Apr 480 peak, May 390, Jun-Jul 320, Aug 260, Sep-Oct 320, Nov 390",
-   "note": "Pulled 2026-12-11; next_up for Day 83 (Sat 2026-12-12). No live post owns it. 3 ACTIVE Brachiosaurus products. Fallback therizinosaurus vs t rex (320, SD 29; no products).",
+   "note": "Day 83. 80-million-year gap; Jurassic Park + Giraffatitan; aquatic myth (Kermack 1951); verdict adult Brachiosaurus wins, juveniles are the prey; Alamosaurus lived alongside T. rex (North Horn Fm, Utah). Sells Galactic Brachiosaurus puzzle, Brontosaurus Fade adult + kids tees, T. rex adult/kids shirts + dinosaur-puzzles, dinosaur-shirts, kids-dinosaur-apparel (ACTIVE 2026-12-12).",
+   "status": "published",
+   "date": "2026-12-12",
+   "slug": "brachiosaurus-vs-t-rex",
+   "secondary": [
+    {
+     "keyword": "t rex vs brachiosaurus",
+     "volume": 390,
+     "sd": 31
+    }
+   ]
+  }
+ ],
+ "next_up": [
+  {
+   "keyword": "brachiosaurus vs brontosaurus",
+   "volume": 14800,
+   "sd": 18,
+   "cpc": 0,
+   "intent": null,
+   "source": "keyword_overview",
+   "verified": "2026-12-12",
+   "seasonality": "Dec-Feb 12,100, Mar 18,100 peak, Apr 14,800, May 12,100, Jun 9,900, Jul-Oct 12,100, Nov 18,100",
+   "note": "Pulled 2026-12-12; next_up for Day 84 (Sun 2026-12-13). No live post owns it. Brontosaurus + Brachiosaurus products ACTIVE.",
    "status": "next_up"
   }
  ],
@@ -4009,5 +4030,30 @@
    "verified": "2026-10-29"
   }
  ],
- "last_repull": "2026-12-01"
+ "last_repull": "2026-12-01",
+ "pulled_2026_12_12": [
+  {
+   "keyword": "triceratops vs stegosaurus",
+   "volume": 590,
+   "sd": 28,
+   "cpc": 0,
+   "intent": "Informational",
+   "source": "keyword_overview",
+   "verified": "2026-12-12",
+   "seasonality": "flat 590, Mar 880 peak, Apr 720, Jul-Aug 480",
+   "status": "queued"
+  },
+  {
+   "keyword": "alamosaurus",
+   "volume": 9900,
+   "sd": 28,
+   "cpc": 0.01,
+   "intent": "Informational",
+   "source": "keyword_overview",
+   "verified": "2026-12-12",
+   "seasonality": "Oct 12,100, Mar 12,100 peaks; Sep 6,600 low",
+   "status": "rescue_candidate",
+   "note": "Live dinosaur-facts post alamosaurus-a-gentle-giant-of-the-cretaceous-era; ranks #15 for 'alamosaurus dinosaur' (Dec 1 scan). Rescue, gated."
+  }
+ ]
 }
