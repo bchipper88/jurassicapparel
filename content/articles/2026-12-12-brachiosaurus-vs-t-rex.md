@@ -2,7 +2,10 @@
 title: "Brachiosaurus vs T. rex: The Biggest Animal vs the Biggest Predator"
 slug: brachiosaurus-vs-t-rex
 date: 2026-12-12
-status: draft
+status: published
+live_url: https://jurassicapparel.com/blogs/blog/brachiosaurus-vs-t-rex
+shopify_article_id: "gid://shopify/Article/635981103254"
+published_at: 2026-12-12T11:06:04Z
 metrics_source: "Ubersuggest live, locId 2840, verified 2026-12-12"
 target_keyword: "brachiosaurus vs t rex"
 target_volume: 390
