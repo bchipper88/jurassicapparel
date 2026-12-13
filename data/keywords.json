@@ -1,6 +1,6 @@
 {
  "_comment": "Machine-readable mirror of KEYWORDS.md. Figures Ubersuggest, locId 2840. KEYWORDS.md is the human source of truth; keep them in sync.",
- "pulled": "2026-12-12",
+ "pulled": "2026-12-13",
  "loc_id": 2840,
  "published": [
   {
@@ -2698,9 +2698,7 @@
    ],
    "live_url": "https://jurassicapparel.com/blogs/blog/brachiosaurus-vs-t-rex",
    "shopify_article_id": "gid://shopify/Article/635981103254"
-  }
- ],
- "next_up": [
+  },
   {
    "keyword": "brachiosaurus vs brontosaurus",
    "volume": 14800,
@@ -2708,9 +2706,38 @@
    "cpc": 0,
    "intent": null,
    "source": "keyword_overview",
-   "verified": "2026-12-12",
-   "seasonality": "Dec-Feb 12,100, Mar 18,100 peak, Apr 14,800, May 12,100, Jun 9,900, Jul-Oct 12,100, Nov 18,100",
-   "note": "Pulled 2026-12-12; next_up for Day 84 (Sun 2026-12-13). No live post owns it. Brontosaurus + Brachiosaurus products ACTIVE.",
+   "verified": "2026-12-13",
+   "seasonality": "Dec 2025-Feb 12,100, Mar 18,100 peak, Apr 14,800, May 12,100, Jun 9,900, Jul-Oct 12,100, Nov 18,100, Dec 14,800",
+   "note": "Day 84. How-to-tell-apart page: shoulders vs hips, neck, tail, head/teeth, size; Morrison neighbors; Brontosaurus name saga 1877/1879/1903/2015; wrong-head problem; Littlefoot; verdict Brachiosaurus wins on size. Sells Brontosaurus Fade tee+hoodie, Brontosaurus kids tee, Blue Brontosaurus dress, Galactic Brachiosaurus puzzle+mug (ACTIVE 2026-12-13).",
+   "status": "published",
+   "date": "2026-12-13",
+   "slug": "brachiosaurus-vs-brontosaurus",
+   "secondary": [
+    {
+     "keyword": "brontosaurus vs brachiosaurus",
+     "volume": 12100,
+     "sd": 35,
+     "cpc": 0.37
+    },
+    {
+     "keyword": "difference between brachiosaurus and brontosaurus",
+     "volume": 720,
+     "sd": 34
+    }
+   ]
+  }
+ ],
+ "next_up": [
+  {
+   "keyword": "apatosaurus vs brontosaurus",
+   "volume": 2400,
+   "sd": 29,
+   "cpc": 0,
+   "intent": "Informational",
+   "source": "keyword_overview",
+   "verified": "2026-12-13",
+   "seasonality": "Oct 1,900, Nov 2,400, Dec 1,900, Jan-Feb 2,400, Mar 3,600, Apr 2,900, May 3,600, Jun 2,900, Jul-Oct 2,400",
+   "note": "next_up for Day 85 (Mon 2026-12-14). Check first whether the live dinosaur-facts Apatosaurus file ranks for it (if so, rescue). Fallback: diplodocus vs brachiosaurus.",
    "status": "next_up"
   }
  ],
@@ -2981,6 +3008,28 @@
    "intent": "Informational",
    "verified": "2026-12-11",
    "note": "Mar 480 peak. No Therizinosaurus product; T. rex side only."
+  },
+  {
+   "keyword": "diplodocus vs brachiosaurus",
+   "volume": 1000,
+   "sd": 26,
+   "cpc": 0,
+   "intent": "Informational",
+   "source": "keyword_overview",
+   "verified": "2026-12-13",
+   "seasonality": "880-1,300, Mar/Sep/Oct 1,300",
+   "status": "queued"
+  },
+  {
+   "keyword": "triceratops vs stegosaurus",
+   "volume": 590,
+   "sd": 28,
+   "cpc": 0,
+   "intent": "Informational",
+   "source": "keyword_overview",
+   "verified": "2026-12-13",
+   "seasonality": "Mar 880 peak",
+   "status": "queued"
   }
  ],
  "rescue_queue": [

@@ -1125,17 +1125,34 @@ Ubersuggest figure that justified it.
   ACTIVE 2026-12-12.
   **LIVE:** https://jurassicapparel.com/blogs/blog/brachiosaurus-vs-t-rex
 
+- ✅ **brachiosaurus vs brontosaurus** — published 2026-12-13 — **14,800/mo** | Dec 2025–Feb 12,100, **Mar 18,100
+  peak**, Apr 14,800, May 12,100, Jun 9,900 low, Jul–Oct 12,100, **Nov 18,100**, Dec 14,800 | **SD 18** | $0 CPC |
+  intent not returned (`keyword_overview`, locId 2840, 2026-12-13; unchanged from 12-12). Secondaries:
+  `brontosaurus vs brachiosaurus` 12,100/mo SD 35 Informational (Jul 2025 22,200 peak); `difference between
+  brachiosaurus and brontosaurus` 720/mo SD 34.
+  → `content/articles/2026-12-13-brachiosaurus-vs-brontosaurus.md` (slug `brachiosaurus-vs-brontosaurus`, ~1,850 words).
+  Angle: a "how to tell them apart" page first — at-a-glance table; five differences (shoulders vs hips, neck angle,
+  tail, head/teeth, size); both Morrison neighbors; the Brontosaurus name saga (Marsh 1877/1879, Riggs 1903, Tschopp et
+  al. 2015) and the wrong-head problem (McIntosh & Berman 1975); Littlefoot vs the Jurassic Park Brachiosaurus; verdict
+  "Brachiosaurus wins on size"; kids' ID guide; 7-question FAQ. Links morrison-formation, brachiosaurus-vs-t-rex and the
+  Brachiosaurus + Apatosaurus facts files. Sells Brontosaurus Fade tee + hoodie, Brontosaurus kids tee, Blue Brontosaurus
+  dress, Galactic Brachiosaurus puzzle + mug + womens-dinosaur-dresses-skirts, dinosaur-puzzles, kids-dinosaur-apparel,
+  dinosaur-shirts, all ACTIVE 2026-12-13.
+
 ## 🎯 NEXT UP
 
-- 🎯 **Day 84 (Sun 2026-12-13): `brachiosaurus vs brontosaurus`** — **14,800/mo** | **SD 18** | $0 CPC | intent not
-  returned (`keyword_overview`, locId 2840, 2026-12-12; Dec–Feb 12,100, **Mar 18,100 peak**, Apr 14,800, Jun 9,900 low,
-  Jul–Oct 12,100, **Nov 18,100**). The best volume-to-difficulty ratio in the whole matchup cluster, found today by
-  accident. No live post owns it (Shopify `articles` title search for Brontosaurus/sauropod 2026-12-12: only the
-  Alamosaurus and Amargasaurus facts files). Both Morrison neighbors; strong product side (Brontosaurus Fade adult tee,
-  Brontosaurus kids tee, Galactic Brachiosaurus puzzle, Brontosaurus dresses/skirts/leggings, all ACTIVE 2026-12-12).
-  Likely a "difference between" query more than a fight: lead with how to tell them apart (front legs vs back legs,
-  neck angle, tail), the Brontosaurus name saga (1879, sunk 1903, revived 2015), then the who-would-win. Re-check
-  secondaries (`brontosaurus vs brachiosaurus`, `difference between brachiosaurus and brontosaurus`) first.
+- 🎯 **Day 85 (Mon 2026-12-14): `apatosaurus vs brontosaurus`** — **2,400/mo** | **SD 29** | $0 CPC | Informational
+  (`keyword_overview`, locId 2840, 2026-12-13; Oct 1,900, Nov 2,400, Dec 1,900, Jan–Feb 2,400, **Mar 3,600**, Apr 2,900,
+  **May 3,600**, Jun 2,900, Jul–Oct 2,400). A "are they the same dinosaur?" query. Today's page answers it in one
+  section; tomorrow's needs to go deeper: the 2015 Tschopp/Mateus/Benson analysis (what features actually separate
+  them), the three Brontosaurus species, the dissenters, and how to tell the skeletons apart. **Before writing, check
+  whether the live `dinosaur-facts/apatosaurus-the-gentle-giant-of-the-jurassic-era` file ranks for it** — if it does,
+  this is a gated rescue, not a new post, and fall back to `diplodocus vs brachiosaurus` (1,000/mo, SD 26, pulled
+  2026-12-13). Monday: weekly rank routine too.
+
+- ✅ **Day 84 (Sun 2026-12-13): `brachiosaurus vs brontosaurus` published** (planned target held, see ✅ Published).
+  Also pulled: `apatosaurus vs brontosaurus` 2,400/mo SD 29 (tomorrow), `diplodocus vs brachiosaurus` 1,000/mo SD 26
+  (queued), `triceratops vs stegosaurus` 590/mo SD 28 (unchanged, queued). Socks rewrite still unapproved.
 
 - ✅ **Day 83 (Sat 2026-12-12): `brachiosaurus vs t rex` published** (planned target held, see ✅ Published).
   Also pulled: **`brachiosaurus vs brontosaurus` 14,800/mo SD 18** (tomorrow), **`alamosaurus` 9,900/mo SD 28** (we
