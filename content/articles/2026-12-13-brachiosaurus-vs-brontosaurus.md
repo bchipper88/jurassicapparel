@@ -2,7 +2,10 @@
 title: "Brachiosaurus vs Brontosaurus: How to Tell the Two Long-Necks Apart"
 slug: brachiosaurus-vs-brontosaurus
 date: 2026-12-13
-status: draft
+status: published
+live_url: https://jurassicapparel.com/blogs/blog/brachiosaurus-vs-brontosaurus
+shopify_article_id: "gid://shopify/Article/635983855766"
+published_at: 2026-12-13T11:05:50Z
 metrics_source: "Ubersuggest live, locId 2840, verified 2026-12-13"
 target_keyword: "brachiosaurus vs brontosaurus"
 target_volume: 14800
@@ -222,7 +225,7 @@ estimates about twice as heavy.
 
 **Is Brontosaurus the same as Apatosaurus?**
 They're close cousins. From 1903 to 2015 scientists treated them as the same animal. A 2015 study found enough
-differences to separate them again, and most researchers now accept *Brontosaurus* as its own genus.
+differences to separate them again, and many researchers now accept *Brontosaurus* as its own genus.
 
 **Did Brachiosaurus and Brontosaurus live at the same time?**
 Yes, roughly. Both lived in the Late Jurassic, about 150 million years ago, and both are found in the Morrison
