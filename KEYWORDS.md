@@ -1140,16 +1140,35 @@ Ubersuggest figure that justified it.
   dinosaur-shirts, all ACTIVE 2026-12-13.
   **LIVE:** https://jurassicapparel.com/blogs/blog/brachiosaurus-vs-brontosaurus
 
+- ✅ **apatosaurus vs brontosaurus** — published 2026-12-14 — **2,400/mo** | Oct 2025 1,900, Nov 2,400, Dec 1,900,
+  Jan–Feb 2,400, **Mar 3,600**, Apr 2,900, **May 3,600**, Jun 2,900, Jul–Oct 2,400 | **SD 29** | $0 CPC | Informational
+  (`keyword_overview`, locId 2840, 2026-12-14; unchanged from 12-13). Secondaries: `brontosaurus vs apatosaurus`
+  2,400/mo SD 30 (same curve); `is brontosaurus real` 1,300/mo **SD 55** (too hard alone, answered in a section + FAQ);
+  `apatosaurus vs diplodocus` 260/mo SD 31. Rescue check: the live Apatosaurus facts file ranks #2 for `dinosaur
+  apatosaurus` (33,100) but not for the matchup (`page_keywords`, 2026-12-14), so this is a new post, not a rescue.
+  → `content/articles/2026-12-14-apatosaurus-vs-brontosaurus.md` (slug `apatosaurus-vs-brontosaurus`, ~1,820 words).
+  Angle: "are they the same dinosaur?" — at-a-glance table; the 1877/1879/1903/2015 history; the wrong head (Holland,
+  McIntosh & Berman 1975, Carnegie swap 1979); what Tschopp, Mateus & Benson 2015 actually did (81 specimens, 477
+  features, genus-gap yardstick, 3 Brontosaurus + 2 Apatosaurus species); how to tell them apart (the neck); "is
+  Brontosaurus real" with the dissent noted; Diplodocus as the third look-alike; which name to use; 8-question FAQ.
+  Links brachiosaurus-vs-brontosaurus, morrison-formation, dinosaur-national-monument and the Apatosaurus facts file.
+  Sells Baby Brontosaurus bodysuit, Blue Brontosaurus leggings, Brontosaurus polo, Brontosaurus Mini dad hat,
+  Brontosaurus Friends mug + baby-dinosaur-bodysuits, dinosaur-leggings, dinosaur-polos, dinosaur-mugs, all ACTIVE
+  2026-12-14.
+
 ## 🎯 NEXT UP
 
-- 🎯 **Day 85 (Mon 2026-12-14): `apatosaurus vs brontosaurus`** — **2,400/mo** | **SD 29** | $0 CPC | Informational
-  (`keyword_overview`, locId 2840, 2026-12-13; Oct 1,900, Nov 2,400, Dec 1,900, Jan–Feb 2,400, **Mar 3,600**, Apr 2,900,
-  **May 3,600**, Jun 2,900, Jul–Oct 2,400). A "are they the same dinosaur?" query. Today's page answers it in one
-  section; tomorrow's needs to go deeper: the 2015 Tschopp/Mateus/Benson analysis (what features actually separate
-  them), the three Brontosaurus species, the dissenters, and how to tell the skeletons apart. **Before writing, check
-  whether the live `dinosaur-facts/apatosaurus-the-gentle-giant-of-the-jurassic-era` file ranks for it** — if it does,
-  this is a gated rescue, not a new post, and fall back to `diplodocus vs brachiosaurus` (1,000/mo, SD 26, pulled
-  2026-12-13). Monday: weekly rank routine too.
+- 🎯 **Day 86 (Tue 2026-12-15): `diplodocus vs brachiosaurus`** — **1,000/mo** | **SD 26** | $0 CPC | Informational
+  (`keyword_overview`, locId 2840, 2026-12-14; Nov 1,000, Dec–Jan 1,000, Feb 880, **Mar 1,300**, Apr 880, May–Jul
+  1,000, Aug 880, **Sep–Oct 1,300**). Near-evergreen. Only a short Diplodocus facts file exists
+  (`dinosaur-facts/diplodocus`, not a matchup page). Sells the Diplodocus poster, Galactic Brachiosaurus puzzle + mug,
+  and the **Let It Snow Brachiosaurus Christmas sweater** (in season), all ACTIVE 2026-12-14. Runner-up:
+  `triceratops vs stegosaurus` (590/mo, SD 28). Valentine's (`dinosaur valentines box`, 1,300/mo SD 27) is due in the
+  Dec 20 – Jan 5 window.
+
+- ✅ **Day 85 (Mon 2026-12-14): `apatosaurus vs brontosaurus` published** (planned target held, see ✅ Published).
+  Weekly rank routine ran: average position 9.96 → 9.27 (best on record); `dinosaur socks` 33 → 11 in its peak month.
+  Socks rewrite still unapproved.
 
 - ✅ **Day 84 (Sun 2026-12-13): `brachiosaurus vs brontosaurus` published** (planned target held, see ✅ Published).
   Also pulled: `apatosaurus vs brontosaurus` 2,400/mo SD 29 (tomorrow), `diplodocus vs brachiosaurus` 1,000/mo SD 26

@@ -579,6 +579,48 @@
       },
       "articles_published": 78,
       "notes": "Best average position on record: 12.90 -> 9.96. Top 3 recovered 11 -> 26. Most of the gain is collections winning back terms from their own product pages (#77 swap reversing): dinosaur hoodie 18->3, dinosaur hat 13->4, dinosaur swimsuits 11->2, dinosaur leggings 21->2, women's dinosaur dress 21->2, dinosaur polo 41->3, dinosaur throw pillow 59->3, dinosaur clothes for adults 35->2, dino christmas wrapping paper 26->7, dinosaur christmas sweater 28->9, dinosaur phone cases 39->14, dinosaur backpacks 26->14. Losses: dinosaur backpack 2->26 (old blog post replaced by a product page), dinosaur blanket 10->27, dinosaur posters 4->27, dinosaur purse 1->13, irritator 4 (11-26, tag page) -> 46 (now the article). New rankings: dino converse adults #3, mamasaurus cups #8, dadasaurus #15, dinosaur puzzle #34. Domain overview now has Nov 2026: 1,576 (Oct revised to 1,171), the highest month since Sep 2025; backlinks 2,692 -> 3,050, ref domains 1,341 -> 1,715."
+    },
+    {
+      "date": "2026-12-14",
+      "type": "weekly",
+      "source": "Ubersuggest project_position_info (locId 2840, en, desktop, 2026-12-03..2026-12-14, done=true; old = 2026-12-03 collection for 90 keywords, new = 2026-12-10 collection for 88; next_update 2026-12-17); domain_overview (locId 2840, 2026-12-14).",
+      "domain_authority": 15,
+      "organic_keywords": 4602,
+      "est_monthly_organic_traffic": 1523,
+      "traffic_month": "202611",
+      "backlinks": 3248,
+      "ref_domains": 1916,
+      "tracked_keywords": 91,
+      "rank_movement": {
+        "up": 20,
+        "down": 29,
+        "unchanged": 42,
+        "_basis": "2026-12-03 vs 2026-12-10 (true week-over-week)"
+      },
+      "tracked_bins": {
+        "top_3": {
+          "old": 26,
+          "new": 24
+        },
+        "top_10": {
+          "old": 30,
+          "new": 33
+        },
+        "top_100": {
+          "old": 28,
+          "new": 27
+        },
+        "not_ranking": {
+          "old": 7,
+          "new": 7
+        }
+      },
+      "average_position": {
+        "2026-12-03": 9.96,
+        "2026-12-10": 9.27
+      },
+      "articles_published": 85,
+      "notes": "Best average position on record again: 9.96 -> 9.27. More keywords slipped than rose (29 vs 20), but mostly by small amounts; the big moves were gains. >5-position moves: dinosaur socks 33->11 (now the women's socks collection; Dec is its peak), dinosaur blanket 27->13, dinosaur stickers 43->24, dinosaur backpack 26->20 (collection back over the product page, #77), irritator 46->31; down: dinosaur mugs 4->10, jaxartosaurus 29->35. November traffic revised 1,576 -> 1,523."
     }
   ],
   "traffic_history": {
@@ -599,7 +641,8 @@
     "202609": 1050,
     "202610": 1095,
     "202611": 1576,
-    "202610_revised_2026-12-07": 1171
+    "202610_revised_2026-12-07": 1171,
+    "202611_revised_2026-12-14": 1523
   },
   "leading_indicator": {
     "_comment": "Tracked keywords in positions 4-10. Moves before traffic does. Populate on the first Monday rank pull.",
@@ -666,6 +709,14 @@
         "previous_date": "2026-11-30",
         "top_3": 26,
         "note": "Counted from the 2026-12-03 collection (89 keywords). top_3 11 -> 26: collections reclaimed terms from product pages."
+      },
+      {
+        "date": "2026-12-14",
+        "positions_4_10": 33,
+        "previous": 30,
+        "previous_date": "2026-12-07",
+        "top_3": 24,
+        "note": "Counted from the 2026-12-10 collection (88 keywords). top_3 26 -> 24, 4-10 30 -> 33: a couple of top-3 terms slipped into 4-10 (dinosaur mugs 4->10, dinosaur sneakers 1->2 stays top 3)."
       }
     ]
   },

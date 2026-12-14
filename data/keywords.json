@@ -1,6 +1,6 @@
 {
  "_comment": "Machine-readable mirror of KEYWORDS.md. Figures Ubersuggest, locId 2840. KEYWORDS.md is the human source of truth; keep them in sync.",
- "pulled": "2026-12-13",
+ "pulled": "2026-12-14",
  "loc_id": 2840,
  "published": [
   {
@@ -2727,9 +2727,7 @@
    ],
    "live_url": "https://jurassicapparel.com/blogs/blog/brachiosaurus-vs-brontosaurus",
    "shopify_article_id": "gid://shopify/Article/635983855766"
-  }
- ],
- "next_up": [
+  },
   {
    "keyword": "apatosaurus vs brontosaurus",
    "volume": 2400,
@@ -2737,10 +2735,46 @@
    "cpc": 0,
    "intent": "Informational",
    "source": "keyword_overview",
-   "verified": "2026-12-13",
+   "verified": "2026-12-14",
    "seasonality": "Oct 1,900, Nov 2,400, Dec 1,900, Jan-Feb 2,400, Mar 3,600, Apr 2,900, May 3,600, Jun 2,900, Jul-Oct 2,400",
-   "note": "next_up for Day 85 (Mon 2026-12-14). Check first whether the live dinosaur-facts Apatosaurus file ranks for it (if so, rescue). Fallback: diplodocus vs brachiosaurus.",
-   "status": "next_up"
+   "note": "Day 85. Are-they-the-same page: 1877/1879/1903/2015 history, wrong head, Tschopp et al. 2015 method and species, neck as the tell, is-Brontosaurus-real with dissent, Diplodocus look-alike, 8-question FAQ. Live Apatosaurus facts file ranks #2 for 'dinosaur apatosaurus' but not this term (page_keywords 2026-12-14). Sells Baby Brontosaurus bodysuit, Blue Brontosaurus leggings, Brontosaurus polo, dad hat, Friends mug (ACTIVE 2026-12-14).",
+   "status": "published",
+   "date": "2026-12-14",
+   "slug": "apatosaurus-vs-brontosaurus",
+   "secondary": [
+    {
+     "keyword": "brontosaurus vs apatosaurus",
+     "volume": 2400,
+     "sd": 30,
+     "cpc": 0
+    },
+    {
+     "keyword": "is brontosaurus real",
+     "volume": 1300,
+     "sd": 55,
+     "cpc": 0
+    },
+    {
+     "keyword": "apatosaurus vs diplodocus",
+     "volume": 260,
+     "sd": 31,
+     "cpc": 0
+    }
+   ]
+  }
+ ],
+ "next_up": [
+  {
+   "keyword": "diplodocus vs brachiosaurus",
+   "volume": 1000,
+   "sd": 26,
+   "cpc": 0,
+   "intent": "Informational",
+   "source": "keyword_overview",
+   "verified": "2026-12-14",
+   "seasonality": "Nov-Jan 1,000, Feb 880, Mar 1,300, Apr 880, May-Jul 1,000, Aug 880, Sep-Oct 1,300",
+   "status": "next_up",
+   "note": "next_up for Day 86 (Tue 2026-12-15). Only a short dinosaur-facts/diplodocus file exists. Sells Diplodocus poster, Galactic Brachiosaurus puzzle+mug, Let It Snow Brachiosaurus Christmas sweater."
   }
  ],
  "queued_seasonal": [
@@ -3010,17 +3044,6 @@
    "intent": "Informational",
    "verified": "2026-12-11",
    "note": "Mar 480 peak. No Therizinosaurus product; T. rex side only."
-  },
-  {
-   "keyword": "diplodocus vs brachiosaurus",
-   "volume": 1000,
-   "sd": 26,
-   "cpc": 0,
-   "intent": "Informational",
-   "source": "keyword_overview",
-   "verified": "2026-12-13",
-   "seasonality": "880-1,300, Mar/Sep/Oct 1,300",
-   "status": "queued"
   },
   {
    "keyword": "triceratops vs stegosaurus",

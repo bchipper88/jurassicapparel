@@ -1838,3 +1838,18 @@ neither is a dinosaur, so a page now would be traffic with no product to land on
 (Mosasaurus and/or Megalodon; adult tee, kids tee, mug) worth adding to the POD line? If it's live by late January, the
 article ships 6–8 weeks ahead of the March peak. Without it, I'll hold the keyword rather than write a page that sells
 only generic dinosaur shirts.
+
+## 84. Live product pages showing sold out: Brontosaurus Vibes girls' shoes and the Dino Adventure coloring book 🟢 LOW — merchandising — added 2026-12-14
+
+Found while picking products for the Apatosaurus vs Brontosaurus article (products query, 2026-12-14):
+
+| Product | Status | Inventory | Policy | Buyable? |
+|---|---|---|---|---|
+| `brontosaurus-vibes` (Brontosaurus Vibes – Girls Dinosaur Shoes) | ACTIVE | 0, tracked | DENY | **No** (first 3 variants `availableForSale: false`) |
+| `dino-adventure-kids-dinosaur-coloring-book` | ACTIVE | 0, tracked | DENY | **No** |
+| `purple-dinos-girls-dinosaur-sneaker` (Purple Brontosaurus – Girls Dinosaur Sneaker) | ACTIVE | 0, tracked | DENY | Yes, oddly (first 3 variants `availableForSale: true`) |
+
+The first two are live, indexed pages a shopper can land on and not buy. If they're print-on-demand, the fix is
+probably the same as the rest of the catalog's POD lines (inventory not tracked, or stock set like the 9,999-per-variant
+items). If they're discontinued, draft them. The third looks fine to shoppers but its inventory record disagrees with
+itself, so it's worth a look at the same time. **Owner action** (product edits are gated). Not linked from any article.
