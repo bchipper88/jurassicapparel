@@ -2,7 +2,10 @@
 title: "Apatosaurus vs Brontosaurus: Are They the Same Dinosaur?"
 slug: apatosaurus-vs-brontosaurus
 date: 2026-12-14
-status: draft
+status: published
+live_url: https://jurassicapparel.com/blogs/blog/apatosaurus-vs-brontosaurus
+shopify_article_id: "gid://shopify/Article/635993292950"
+published_at: 2026-12-14T11:07:19Z
 metrics_source: "Ubersuggest live, locId 2840, verified 2026-12-14"
 target_keyword: "apatosaurus vs brontosaurus"
 target_volume: 2400
