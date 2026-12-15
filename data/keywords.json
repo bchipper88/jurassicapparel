@@ -2763,9 +2763,7 @@
    ],
    "live_url": "https://jurassicapparel.com/blogs/blog/apatosaurus-vs-brontosaurus",
    "shopify_article_id": "gid://shopify/Article/635993292950"
-  }
- ],
- "next_up": [
+  },
   {
    "keyword": "diplodocus vs brachiosaurus",
    "volume": 1000,
@@ -2773,10 +2771,34 @@
    "cpc": 0,
    "intent": "Informational",
    "source": "keyword_overview",
-   "verified": "2026-12-14",
-   "seasonality": "Nov-Jan 1,000, Feb 880, Mar 1,300, Apr 880, May-Jul 1,000, Aug 880, Sep-Oct 1,300",
+   "verified": "2026-12-15",
+   "seasonality": "Nov-Jan 1,000, Feb 880, Mar 1,300, Apr 880, May-Jul 1,000, Aug 880, Sep-Oct 1,300, Nov 1,000",
+   "note": "Day 86. Long-and-low vs tall-and-heavy: four ID tells, size by length/height/weight with Giraffatitan caveat, Morrison niche partitioning, tail-whip who-would-win (Conti et al. 2022), kids' section, 7-question FAQ. Sells Diplodocus poster, Galactic Brachiosaurus puzzle + mug, Let It Snow Brachiosaurus sweater (ACTIVE 2026-12-15). Diplodocus hat DRAFT, not linked.",
+   "status": "published",
+   "date": "2026-12-15",
+   "slug": "diplodocus-vs-brachiosaurus",
+   "secondary": [
+    {
+     "keyword": "brachiosaurus vs diplodocus",
+     "volume": 1000,
+     "sd": 29,
+     "cpc": 0
+    }
+   ]
+  }
+ ],
+ "next_up": [
+  {
+   "keyword": "triceratops vs stegosaurus",
+   "volume": 590,
+   "sd": 28,
+   "cpc": 0,
+   "intent": "Informational",
+   "source": "keyword_overview",
+   "verified": "2026-12-15",
+   "seasonality": "Oct-Feb 590, Mar 880, Apr 720, May-Jun 590, Jul-Aug 480, Sep-Oct 590",
    "status": "next_up",
-   "note": "next_up for Day 86 (Tue 2026-12-15). Only a short dinosaur-facts/diplodocus file exists. Sells Diplodocus poster, Galactic Brachiosaurus puzzle+mug, Let It Snow Brachiosaurus Christmas sweater."
+   "note": "next_up for Day 87 (Wed 2026-12-16). Check Triceratops/Stegosaurus inventory before writing. dinosaur valentines box (1,300/mo, SD 27, Jan 2,900, Feb 12,100; re-pulled 2026-12-15) due Dec 20-22."
   }
  ],
  "queued_seasonal": [

@@ -1157,15 +1157,30 @@ Ubersuggest figure that justified it.
   2026-12-14.
   **LIVE:** https://jurassicapparel.com/blogs/blog/apatosaurus-vs-brontosaurus
 
+- ✅ **diplodocus vs brachiosaurus** — published 2026-12-15 — **1,000/mo** | Nov 2025–Jan 1,000, Feb 880, **Mar 1,300**,
+  Apr 880, May–Jul 1,000, Aug 880, **Sep–Oct 1,300**, Nov 1,000 | **SD 26** | $0 CPC | Informational
+  (`keyword_overview`, locId 2840, 2026-12-15; unchanged from 12-14). Secondary: `brachiosaurus vs diplodocus`
+  1,000/mo SD 29, same curve. No live post owns the handle; only the short `dinosaur-facts/diplodocus` file exists.
+  → `content/articles/2026-12-15-diplodocus-vs-brachiosaurus.md` (slug `diplodocus-vs-brachiosaurus`, ~1,755 words).
+  Angle: "long and low vs tall and heavy" — at-a-glance table; four ID tells (which end is higher, tail, head, neck
+  posture); which was bigger by length/height/weight, with the Giraffatitan caveat; niche partitioning in the Morrison
+  (low vs high browsing, 35-day tooth replacement); who would win (tail whip, Conti et al. 2022 not supersonic); kids'
+  section with Dippy; 7-question FAQ. Links brachiosaurus-vs-brontosaurus, morrison-formation and both facts files.
+  Sells Diplodocus poster, Galactic Brachiosaurus puzzle + mug, Let It Snow Brachiosaurus Christmas sweater +
+  dinosaur-posters, dinosaur-puzzles, dinosaur-mugs, dinosaur-christmas-sweaters, all ACTIVE 2026-12-15. Diplodocus
+  baseball hat is DRAFT, not linked.
+
 ## 🎯 NEXT UP
 
-- 🎯 **Day 86 (Tue 2026-12-15): `diplodocus vs brachiosaurus`** — **1,000/mo** | **SD 26** | $0 CPC | Informational
-  (`keyword_overview`, locId 2840, 2026-12-14; Nov 1,000, Dec–Jan 1,000, Feb 880, **Mar 1,300**, Apr 880, May–Jul
-  1,000, Aug 880, **Sep–Oct 1,300**). Near-evergreen. Only a short Diplodocus facts file exists
-  (`dinosaur-facts/diplodocus`, not a matchup page). Sells the Diplodocus poster, Galactic Brachiosaurus puzzle + mug,
-  and the **Let It Snow Brachiosaurus Christmas sweater** (in season), all ACTIVE 2026-12-14. Runner-up:
-  `triceratops vs stegosaurus` (590/mo, SD 28). Valentine's (`dinosaur valentines box`, 1,300/mo SD 27) is due in the
-  Dec 20 – Jan 5 window.
+- 🎯 **Day 87 (Wed 2026-12-16): `triceratops vs stegosaurus`** — **590/mo** | **SD 28** | $0 CPC | Informational
+  (`keyword_overview`, locId 2840, 2026-12-15; Oct 2025–Feb 590, **Mar 880**, Apr 720, May–Jun 590, Jul–Aug 480,
+  Sep–Oct 590). Near-evergreen, ~12 weeks ahead of March. Last of the matchup set worth doing at this size. Check
+  Triceratops and Stegosaurus inventory before writing. **Valentine's window opens Dec 20:** `dinosaur valentines box`
+  re-pulled 2026-12-15 at **1,300/mo, SD 27, Jan 2,900, Feb 12,100** — schedule it for Dec 20–22 at the latest.
+
+- ✅ **Day 86 (Tue 2026-12-15): `diplodocus vs brachiosaurus` published** (planned target held, see ✅ Published).
+  Also pulled: `brachiosaurus vs diplodocus` 1,000/mo SD 29 (secondary), `triceratops vs stegosaurus` 590/mo SD 28
+  (tomorrow), `dinosaur valentines box` 1,300/mo SD 27 (Feb 12,100). Socks rewrite still unapproved.
 
 - ✅ **Day 85 (Mon 2026-12-14): `apatosaurus vs brontosaurus` published** (planned target held, see ✅ Published).
   Weekly rank routine ran: average position 9.96 → 9.27 (best on record); `dinosaur socks` 33 → 11 in its peak month.
