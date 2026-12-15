@@ -2,7 +2,10 @@
 title: "Diplodocus vs Brachiosaurus: Long and Low vs Tall and Heavy"
 slug: diplodocus-vs-brachiosaurus
 date: 2026-12-15
-status: draft
+status: published
+live_url: https://jurassicapparel.com/blogs/blog/diplodocus-vs-brachiosaurus
+shopify_article_id: "gid://shopify/Article/636003745942"
+published_at: 2026-12-15T11:05:11Z
 metrics_source: "Ubersuggest live, locId 2840, verified 2026-12-15"
 target_keyword: "diplodocus vs brachiosaurus"
 target_volume: 1000

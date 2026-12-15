@@ -1169,6 +1169,7 @@ Ubersuggest figure that justified it.
   Sells Diplodocus poster, Galactic Brachiosaurus puzzle + mug, Let It Snow Brachiosaurus Christmas sweater +
   dinosaur-posters, dinosaur-puzzles, dinosaur-mugs, dinosaur-christmas-sweaters, all ACTIVE 2026-12-15. Diplodocus
   baseball hat is DRAFT, not linked.
+  **LIVE:** https://jurassicapparel.com/blogs/blog/diplodocus-vs-brachiosaurus
 
 ## 🎯 NEXT UP
 
