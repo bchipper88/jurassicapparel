@@ -2,7 +2,10 @@
 title: "Triceratops vs Stegosaurus: Two Plant-Eaters 80 Million Years Apart"
 slug: triceratops-vs-stegosaurus
 date: 2026-12-16
-status: draft
+status: published
+live_url: https://jurassicapparel.com/blogs/blog/triceratops-vs-stegosaurus
+shopify_article_id: "gid://shopify/Article/636011774102"
+published_at: 2026-12-16T11:05:45Z
 metrics_source: "Ubersuggest live, locId 2840, verified 2026-12-16"
 target_keyword: "triceratops vs stegosaurus"
 target_volume: 590

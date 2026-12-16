@@ -1182,6 +1182,7 @@ Ubersuggest figure that justified it.
   Stegosaurus tee, Triceratops kids shirt, Pink Stegosaurus toddler shirt, Serene Stegosaurus puzzle + dinosaur-posters,
   dinosaur-shirts, kids-dinosaur-apparel, dinosaur-puzzles, all ACTIVE 2026-12-16. Triceratops corduroy hat DRAFT, not
   linked.
+  **LIVE:** https://jurassicapparel.com/blogs/blog/triceratops-vs-stegosaurus
 
 ## 🎯 NEXT UP
 
