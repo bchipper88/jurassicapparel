@@ -2787,9 +2787,7 @@
    ],
    "live_url": "https://jurassicapparel.com/blogs/blog/diplodocus-vs-brachiosaurus",
    "shopify_article_id": "gid://shopify/Article/636003745942"
-  }
- ],
- "next_up": [
+  },
   {
    "keyword": "triceratops vs stegosaurus",
    "volume": 590,
@@ -2797,10 +2795,35 @@
    "cpc": 0,
    "intent": "Informational",
    "source": "keyword_overview",
-   "verified": "2026-12-15",
+   "verified": "2026-12-16",
    "seasonality": "Oct-Feb 590, Mar 880, Apr 720, May-Jun 590, Jul-Aug 480, Sep-Oct 590",
+   "status": "published",
+   "note": "Day 87. 80-million-year gap, ornithischian cousins (thyreophoran vs marginocephalian), ID tells, size by length/height/weight (Sophie 1.6 t), feeding (dental batteries vs weak bite), fossil evidence for both weapons, who-would-win (Triceratops), kids' section, 7-question FAQ. Sells Stegosaurus & Triceratops poster, Triceratops in the Ferns poster, Triceratops Head shirt, Serene Pastel Stegosaurus tee, Triceratops kids shirt, Pink Stegosaurus toddler shirt, Serene Stegosaurus puzzle (all ACTIVE 2026-12-16). Triceratops corduroy hat DRAFT, not linked.",
+   "date": "2026-12-16",
+   "slug": "triceratops-vs-stegosaurus",
+   "secondary": [
+    {
+     "keyword": "stegosaurus vs triceratops",
+     "volume": 590,
+     "sd": 32,
+     "cpc": 0.28
+    }
+   ]
+  }
+ ],
+ "next_up": [
+  {
+   "keyword": "dinosaur valentines box",
+   "volume": 1300,
+   "sd": 27,
+   "cpc": 0.0,
+   "intent": "Informational",
+   "verified": "2026-12-15",
    "status": "next_up",
-   "note": "next_up for Day 87 (Wed 2026-12-16). Check Triceratops/Stegosaurus inventory before writing. dinosaur valentines box (1,300/mo, SD 27, Jan 2,900, Feb 12,100; re-pulled 2026-12-15) due Dec 20-22."
+   "note": "next_up for Day 88 (Thu 2026-12-17). Moved up from Dec 20-22: Jan 2,900 / Feb 12,100 ramp, ~8 weeks ahead of Feb 14. No Valentine product (BACKLOG #72): DIY classroom-box guide selling into gift/mug lines. Re-verify before writing.",
+   "peak_volume": 12100,
+   "peak_month": "202602",
+   "seasonality": "Jan 2,900, Feb 12,100"
   }
  ],
  "queued_seasonal": [
@@ -3080,7 +3103,8 @@
    "source": "keyword_overview",
    "verified": "2026-12-13",
    "seasonality": "Mar 880 peak",
-   "status": "queued"
+   "status": "published",
+   "date": "2026-12-16"
   }
  ],
  "rescue_queue": [

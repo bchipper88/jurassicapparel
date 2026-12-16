@@ -1171,13 +1171,28 @@ Ubersuggest figure that justified it.
   baseball hat is DRAFT, not linked.
   **LIVE:** https://jurassicapparel.com/blogs/blog/diplodocus-vs-brachiosaurus
 
+- ✅ **triceratops vs stegosaurus** — published 2026-12-16 — **590/mo** | Oct 2025–Feb 590, **Mar 880**, Apr 720,
+  May–Jun 590, Jul–Aug 480, Sep–Oct 590 | **SD 28** | $0 CPC | Informational (`keyword_overview`, locId 2840,
+  2026-12-16; unchanged from 12-15). Secondary: `stegosaurus vs triceratops` 590/mo SD 32, $0.28 CPC, Mar and Oct 880.
+  → `content/articles/2026-12-16-triceratops-vs-stegosaurus.md` (slug `triceratops-vs-stegosaurus`, ~1,950 words).
+  Angle: "two plant-eaters 80 million years apart" — at-a-glance table; the 82-million-year gap; ornithischian cousins
+  (thyreophoran vs marginocephalian); ID tells; size by length/height/weight (Sophie ~1.6 t); feeding (dental
+  batteries vs weak bite); fossil evidence for both weapons; who would win (Triceratops); kids' section; 7-question FAQ.
+  Sells Stegosaurus & Triceratops poster, Triceratops in the Ferns poster, Triceratops Head shirt, Serene Pastel
+  Stegosaurus tee, Triceratops kids shirt, Pink Stegosaurus toddler shirt, Serene Stegosaurus puzzle + dinosaur-posters,
+  dinosaur-shirts, kids-dinosaur-apparel, dinosaur-puzzles, all ACTIVE 2026-12-16. Triceratops corduroy hat DRAFT, not
+  linked.
+
 ## 🎯 NEXT UP
 
-- 🎯 **Day 87 (Wed 2026-12-16): `triceratops vs stegosaurus`** — **590/mo** | **SD 28** | $0 CPC | Informational
-  (`keyword_overview`, locId 2840, 2026-12-15; Oct 2025–Feb 590, **Mar 880**, Apr 720, May–Jun 590, Jul–Aug 480,
-  Sep–Oct 590). Near-evergreen, ~12 weeks ahead of March. Last of the matchup set worth doing at this size. Check
-  Triceratops and Stegosaurus inventory before writing. **Valentine's window opens Dec 20:** `dinosaur valentines box`
-  re-pulled 2026-12-15 at **1,300/mo, SD 27, Jan 2,900, Feb 12,100** — schedule it for Dec 20–22 at the latest.
+- 🎯 **Day 88 (Thu 2026-12-17): `dinosaur valentines box`** — **1,300/mo** | **SD 27** | $0 CPC | Informational
+  (`keyword_overview`, locId 2840, 2026-12-15; **Jan 2,900, Feb 12,100**). Moved up from Dec 20–22: publishing now is
+  ~8 weeks ahead of Feb 14 and indexes before the January ramp. We sell no Valentine product (BACKLOG #72), so it's a
+  DIY classroom-box guide selling into gift and mug lines. Check the live 2026-02 Valentine's gifts post so the two
+  don't cannibalize; link to it. Re-verify before writing.
+
+- ✅ **Day 87 (Wed 2026-12-16): `triceratops vs stegosaurus` published** (planned target held, see ✅ Published).
+  Also pulled: `stegosaurus vs triceratops` 590/mo SD 32 (secondary). Socks rewrite still unapproved.
 
 - ✅ **Day 86 (Tue 2026-12-15): `diplodocus vs brachiosaurus` published** (planned target held, see ✅ Published).
   Also pulled: `brachiosaurus vs diplodocus` 1,000/mo SD 29 (secondary), `triceratops vs stegosaurus` 590/mo SD 28
