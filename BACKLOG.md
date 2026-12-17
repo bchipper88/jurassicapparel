@@ -1661,6 +1661,11 @@ the coloring pages already there, and it would give the queued `dinosaur valenti
 to sell. Lunch boxes and bottles would need a POD partner that makes them. **Ask (owner, gated):** say whether any of
 these are worth adding before February.
 
+*2026-12-17:* the `dinosaur valentines box` post is live-bound (Day 88). It sells stickers, coloring printables and the
+three "love" kids/baby shirts, which works, but a **printable dinosaur Valentine card pack** would now have a page
+pointing straight at it (and `dinosaur valentines card` is 720/mo SD 30). It would need to be listed by mid-January to
+catch the Feb 12,100 peak. Still gated (new product).
+
 ## 73. The Day 36 `dinosaur-hats` post is unpublished — taken down 2026-10-30, three days after it went live 🟡 MEDIUM — blog / SEO — added 2026-11-14
 
 Found 2026-11-14 while checking for existing posts. `gid://shopify/Article/635087224982`

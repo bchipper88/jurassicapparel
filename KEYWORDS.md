@@ -1183,14 +1183,29 @@ Ubersuggest figure that justified it.
   dinosaur-shirts, kids-dinosaur-apparel, dinosaur-puzzles, all ACTIVE 2026-12-16. Triceratops corduroy hat DRAFT, not
   linked.
   **LIVE:** https://jurassicapparel.com/blogs/blog/triceratops-vs-stegosaurus
+- ✅ **dinosaur valentines box** — published 2026-12-17 — **1,300/mo** | Oct–Nov 2025 20, Dec 70, **Jan 2,900, Feb 12,100**,
+  Mar–Sep 10–40 | **SD 27** | $0 CPC | Transactional (`keyword_overview`, locId 2840, 2026-12-17; unchanged from 12-15).
+  Secondaries: `dinosaur valentine box` 1,300 SD 28 (same curve), `t rex valentine box` 170 SD 29 (Feb 1,600),
+  `dinosaur valentine box ideas` 110 SD 30 (Feb 1,000). ~8 weeks ahead of Feb 14.
+  → `content/articles/2026-12-17-dinosaur-valentines-box.md` (slug `dinosaur-valentines-box`, ~2,150 words).
+  Angle: 8 DIY classroom boxes by effort (card-eating T. rex tissue box, heart-plate Stegosaurus, heart-frill
+  Triceratops, hatching egg, Brachiosaurus, volcano, fossil dig, sticker mailbox) with a quick-picks table, slot size
+  (1×6 in), box-survives-the-bus tips, pun lines for the box, party-outfit section, 6-question FAQ. Sells dinosaur
+  stickers (Neon Bambiraptor), Hatching Dino Eggs + T-Rex Volcano coloring printables, T-Rex Love and Neon Dino Love
+  girls shirts, Rawr Means I Love You baby tee + dinosaur-stickers, dinosaur-printables, girls-dinosaur-apparel,
+  kids-dinosaur-apparel, all ACTIVE 2026-12-17. Links dinosaur-crafts, dinosaur-puns and the Feb 2026 Valentine's gifts
+  post (gifts for grown-ups; different intent, no cannibalization).
 
 ## 🎯 NEXT UP
 
-- 🎯 **Day 88 (Thu 2026-12-17): `dinosaur valentines box`** — **1,300/mo** | **SD 27** | $0 CPC | Informational
-  (`keyword_overview`, locId 2840, 2026-12-15; **Jan 2,900, Feb 12,100**). Moved up from Dec 20–22: publishing now is
-  ~8 weeks ahead of Feb 14 and indexes before the January ramp. We sell no Valentine product (BACKLOG #72), so it's a
-  DIY classroom-box guide selling into gift and mug lines. Check the live 2026-02 Valentine's gifts post so the two
-  don't cannibalize; link to it. Re-verify before writing.
+- 🎯 **Day 89 (Fri 2026-12-18): `therizinosaurus vs t rex`** — **320/mo** | **SD 29** | $0 CPC | Informational
+  (`keyword_overview`, locId 2840, 2026-12-11; Mar 480 peak). Next in the matchup cluster, ~11 weeks ahead of March.
+  No Therizinosaurus product, so it sells the T. rex side only. Re-verify before writing; if it no longer holds,
+  fall back to `dinosaur valentines card` (720/mo SD 30, 2026-11-14; February) as a companion to today's box post.
+
+- ✅ **Day 88 (Thu 2026-12-17): `dinosaur valentines box` published** (planned target held, see ✅ Published).
+  Also pulled: `dinosaur valentine box` 1,300 SD 28, `t rex valentine box` 170 SD 29, `dinosaur valentine box ideas`
+  110 SD 30 (all secondaries). Socks rewrite still unapproved.
 
 - ✅ **Day 87 (Wed 2026-12-16): `triceratops vs stegosaurus` published** (planned target held, see ✅ Published).
   Also pulled: `stegosaurus vs triceratops` 590/mo SD 32 (secondary). Socks rewrite still unapproved.
@@ -1734,7 +1749,7 @@ with little traffic. Re-check them with `page_keywords` before writing any brief
   `dinosaur polo shirt` 110 SD 12, `dinosaur apron` 90, `dinosaur bib` 90, `dinosaur bandana` 90, `dinosaur sweatpants`
   70, `dinosaur crewneck` 70, `dinosaur gifts for men` 30; `dinosaur gifts for boyfriend`/`for mom` 0.
   `dinosaur memes` 12,100/mo SD 38 (`funny dinosaur memes` 1,300 SD 28): image-led, we'd need rights to the memes.
-- 📋 **dinosaur valentines box** — 1,300/mo | SD 27 | $0 CPC | Informational (DIY classroom box) — found 2026-11-14.
+- ✅ **dinosaur valentines box** — published 2026-12-17 (Day 88, see ✅ Published). *Original note:* 1,300/mo | SD 27 | $0 CPC | Informational (DIY classroom box) — found 2026-11-14.
   February keyword: schedule for **~Dec 20 – Jan 5** (4–8 weeks ahead). Also `dinosaur valentines` 2,400/mo SD 28 —
   but the live 2026-02 *Dinosaur Valentines Day Gifts* post is the natural owner, so that's a rescue check, not a new
   page. `dinosaur valentines card` 720 SD 30, `dinosaur valentines puns` 390 SD 15 (puns post has the section). We

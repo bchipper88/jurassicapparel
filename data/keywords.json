@@ -2811,21 +2811,54 @@
    ],
    "live_url": "https://jurassicapparel.com/blogs/blog/triceratops-vs-stegosaurus",
    "shopify_article_id": "gid://shopify/Article/636011774102"
-  }
- ],
- "next_up": [
+  },
   {
    "keyword": "dinosaur valentines box",
    "volume": 1300,
    "sd": 27,
-   "cpc": 0.0,
-   "intent": "Informational",
-   "verified": "2026-12-15",
-   "status": "next_up",
-   "note": "next_up for Day 88 (Thu 2026-12-17). Moved up from Dec 20-22: Jan 2,900 / Feb 12,100 ramp, ~8 weeks ahead of Feb 14. No Valentine product (BACKLOG #72): DIY classroom-box guide selling into gift/mug lines. Re-verify before writing.",
+   "cpc": 0,
+   "intent": "Transactional",
+   "source": "keyword_overview",
+   "verified": "2026-12-17",
+   "seasonality": "Oct-Nov 20, Dec 70, Jan 2,900, Feb 12,100, Mar-Sep 10-40",
    "peak_volume": 12100,
    "peak_month": "202602",
-   "seasonality": "Jan 2,900, Feb 12,100"
+   "status": "published",
+   "date": "2026-12-17",
+   "slug": "dinosaur-valentines-box",
+   "note": "Day 88. 8 DIY classroom valentine boxes by effort (T. rex tissue box, heart-plate Stegosaurus, heart-frill Triceratops, hatching egg, Brachiosaurus, volcano, fossil dig, sticker mailbox), quick-picks table, slot size, box puns, party outfit section, 6-question FAQ. Sells stickers, coloring printables, T-Rex Love / Neon Dino Love girls shirts, Rawr Means I Love You baby tee (all ACTIVE 2026-12-17).",
+   "secondary": [
+    {
+     "keyword": "dinosaur valentine box",
+     "volume": 1300,
+     "sd": 28,
+     "cpc": 0
+    },
+    {
+     "keyword": "t rex valentine box",
+     "volume": 170,
+     "sd": 29,
+     "cpc": 0
+    },
+    {
+     "keyword": "dinosaur valentine box ideas",
+     "volume": 110,
+     "sd": 30,
+     "cpc": 0
+    }
+   ]
+  }
+ ],
+ "next_up": [
+  {
+   "keyword": "therizinosaurus vs t rex",
+   "volume": 320,
+   "sd": 29,
+   "cpc": 0,
+   "intent": "Informational",
+   "verified": "2026-12-11",
+   "status": "next_up",
+   "note": "next_up for Day 89 (Fri 2026-12-18). Mar 480 peak; matchup cluster. No Therizinosaurus product, T. rex side only. Fallback: dinosaur valentines card (720, SD 30). Re-verify before writing."
   }
  ],
  "queued_seasonal": [
@@ -2885,8 +2918,9 @@
    "cpc": 0.0,
    "intent": "Informational",
    "verified": "2026-11-14",
-   "status": "queued",
-   "note": "February term; schedule ~Dec 20 - Jan 5. 'dinosaur valentines' 2,400 SD 28 is a rescue check of the live 2026-02 Valentine's gifts post."
+   "status": "published",
+   "note": "February term; schedule ~Dec 20 - Jan 5. 'dinosaur valentines' 2,400 SD 28 is a rescue check of the live 2026-02 Valentine's gifts post.",
+   "date": "2026-12-17"
   }
  ],
  "queued_evergreen": [
