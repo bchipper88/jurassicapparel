@@ -2,7 +2,10 @@
 title: "Dinosaur Valentines Box: 8 DIY Ideas Kids Can Actually Make"
 slug: dinosaur-valentines-box
 date: 2026-12-17
-status: draft
+status: published
+live_url: https://jurassicapparel.com/blogs/blog/dinosaur-valentines-box
+shopify_article_id: "gid://shopify/Article/636018753686"
+published_at: 2026-12-17T11:05:24Z
 metrics_source: "Ubersuggest live, locId 2840, verified 2026-12-17"
 target_keyword: "dinosaur valentines box"
 target_volume: 1300
