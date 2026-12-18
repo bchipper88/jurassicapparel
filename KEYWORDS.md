@@ -1196,13 +1196,30 @@ Ubersuggest figure that justified it.
   kids-dinosaur-apparel, all ACTIVE 2026-12-17. Links dinosaur-crafts, dinosaur-puns and the Feb 2026 Valentine's gifts
   post (gifts for grown-ups; different intent, no cannibalization).
   **LIVE:** https://jurassicapparel.com/blogs/blog/dinosaur-valentines-box
+- ✅ **therizinosaurus vs t rex** — published 2026-12-18 — **320/mo** | Nov 2025 320, Dec 390, Jan–Feb 320, **Mar 480**,
+  Apr 390, May–Jul 320, Aug–Sep 260, Oct–Nov 320 | **SD 29** | $0 CPC | Informational (`keyword_overview`, locId 2840,
+  2026-12-18; unchanged from 12-11). Secondary: `t rex vs therizinosaurus` 320/mo SD 31, identical curve. ~11 weeks
+  ahead of the March peak.
+  → `content/articles/2026-12-18-therizinosaurus-vs-t-rex.md` (slug `therizinosaurus-vs-t-rex`, ~2,050 words).
+  Angle: "giant claws vs the biggest bite" — at-a-glance table; different continents (Nemegt ~70 Ma vs Hell Creek);
+  Tarbosaurus as the real-world rival; Nothronychus as North America's earlier therizinosaur; turtle-misidentification
+  history; claw-function evidence (Lautenschlager 2014, Qin et al. 2023: hooking tool, possibly display, poor weapon);
+  who would win (T. rex); Jurassic World Dominion reality check; ID tells; 6-question FAQ. Sells the T. rex side only
+  (no Therizinosaurus product): T-Rex adult shirt, T-Rex kids shirt, T-Rex Skeleton hoodie + dinosaur-shirts,
+  dinosaur-hoodie, kids-dinosaur-apparel, all ACTIVE 2026-12-18. Links facts pages therizinosaurus, tarbosaurus,
+  deinocheirus, nothronychus.
 
 ## 🎯 NEXT UP
 
-- 🎯 **Day 89 (Fri 2026-12-18): `therizinosaurus vs t rex`** — **320/mo** | **SD 29** | $0 CPC | Informational
-  (`keyword_overview`, locId 2840, 2026-12-11; Mar 480 peak). Next in the matchup cluster, ~11 weeks ahead of March.
-  No Therizinosaurus product, so it sells the T. rex side only. Re-verify before writing; if it no longer holds,
-  fall back to `dinosaur valentines card` (720/mo SD 30, 2026-11-14; February) as a companion to today's box post.
+- 🎯 **Day 90 (Sat 2026-12-19): `dinosaur valentines card`** — **720/mo** | **SD 25** | $0.10 CPC | Transactional
+  (`keyword_overview`, locId 2840, 2026-12-18; was SD 30 on 2026-11-14). Curve: Oct–Nov 20–30, Dec 140, **Jan 2,400,
+  Feb 5,400**, Mar–Sep 20–90. Companion to the Day 88 box post; publishing ~2 weeks ahead of the January ramp.
+  No Valentine card product exists (BACKLOG #72): angle is DIY/printable card ideas + pun lines, selling stickers and
+  coloring printables. Re-verify before writing.
+
+- ✅ **Day 89 (Fri 2026-12-18): `therizinosaurus vs t rex` published** (planned target held, see ✅ Published).
+  Also pulled: `t rex vs therizinosaurus` 320/mo SD 31 (secondary), `dinosaur valentines card` 720/mo SD 25 (tomorrow).
+  Socks rewrite still unapproved.
 
 - ✅ **Day 88 (Thu 2026-12-17): `dinosaur valentines box` published** (planned target held, see ✅ Published).
   Also pulled: `dinosaur valentine box` 1,300 SD 28, `t rex valentine box` 170 SD 29, `dinosaur valentine box ideas`
