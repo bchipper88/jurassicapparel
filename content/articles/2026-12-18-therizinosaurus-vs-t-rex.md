@@ -200,7 +200,7 @@ For younger dinosaur fans, the quick version:
 If *Therizinosaurus* is your kind of dinosaur, its Mongolian neighbors are worth a look. The same rocks hold
 [*Deinocheirus*](/blogs/dinosaur-facts/deinocheirus), another theropod known for decades only from a pair of giant
 arms, which turned out to be a humpbacked, duck-billed omnivore. Add *Tarbosaurus* and you have one of the strangest
-dinosaur communities ever found: a tyrannosaur sharing a floodplain with two different giant-armed plant-eaters. For
+dinosaur communities ever found: a tyrannosaur sharing a floodplain with two different giant-armed oddballs. For
 another *T. rex* matchup with a smaller, sharper-clawed rival, see [Velociraptor vs T. rex](/blogs/blog/velociraptor-vs-t-rex).
 
 ## Team T. rex
