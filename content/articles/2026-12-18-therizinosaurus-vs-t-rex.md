@@ -2,7 +2,10 @@
 title: "Therizinosaurus vs T. rex: Giant Claws Against the Biggest Bite"
 slug: therizinosaurus-vs-t-rex
 date: 2026-12-18
-status: draft
+status: published
+live_url: https://jurassicapparel.com/blogs/blog/therizinosaurus-vs-t-rex
+shopify_article_id: "gid://shopify/Article/636030025878"
+published_at: 2026-12-18T11:05:30Z
 metrics_source: "Ubersuggest live, locId 2840, verified 2026-12-18"
 target_keyword: "therizinosaurus vs t rex"
 target_volume: 320
