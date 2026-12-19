@@ -1220,6 +1220,7 @@ Ubersuggest figure that justified it.
   stickers (Neon Bambiraptor), coloring pages 3-pack + Hatching Dino Eggs printable (family & classroom license read
   from the listing), T-Rex Love girls shirt, Rawr Means I Love You baby tee + dinosaur-stickers, dinosaur-printables,
   kids-dinosaur-apparel, all ACTIVE 2026-12-19. Links the Day 88 box post and dinosaur-puns.
+  **LIVE:** https://jurassicapparel.com/blogs/blog/dinosaur-valentines-cards
 
 ## 🎯 NEXT UP
 

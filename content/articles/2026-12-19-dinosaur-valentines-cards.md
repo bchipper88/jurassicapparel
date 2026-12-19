@@ -2,7 +2,10 @@
 title: "Dinosaur Valentines Cards: 12 DIY Ideas and 40 Lines Kids Can Write"
 slug: dinosaur-valentines-cards
 date: 2026-12-19
-status: draft
+status: published
+live_url: https://jurassicapparel.com/blogs/blog/dinosaur-valentines-cards
+shopify_article_id: "gid://shopify/Article/636054306966"
+published_at: 2026-12-19T11:05:33Z
 metrics_source: "Ubersuggest live, locId 2840, verified 2026-12-19"
 target_keyword: "dinosaur valentines card"
 target_volume: 720
@@ -33,7 +36,7 @@ products_linked:   # all ACTIVE, checked 2026-12-19 (products query)
 articles_linked:
   - /blogs/blog/dinosaur-valentines-box
   - /blogs/blog/dinosaur-puns
-word_count: 2050
+word_count: 2060
 ---
 
 # Dinosaur Valentines Cards: 12 DIY Ideas and 40 Lines Kids Can Write
