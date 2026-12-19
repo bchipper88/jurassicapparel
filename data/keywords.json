@@ -1,6 +1,6 @@
 {
  "_comment": "Machine-readable mirror of KEYWORDS.md. Figures Ubersuggest, locId 2840. KEYWORDS.md is the human source of truth; keep them in sync.",
- "pulled": "2026-12-14",
+ "pulled": "2026-12-19",
  "loc_id": 2840,
  "published": [
   {
@@ -2875,21 +2875,53 @@
    ],
    "live_url": "https://jurassicapparel.com/blogs/blog/therizinosaurus-vs-t-rex",
    "shopify_article_id": "gid://shopify/Article/636030025878"
-  }
- ],
- "next_up": [
+  },
   {
    "keyword": "dinosaur valentines card",
    "volume": 720,
    "sd": 25,
    "cpc": 0.1,
    "intent": "Transactional",
-   "verified": "2026-12-18",
-   "status": "next_up",
-   "seasonality": "Oct-Nov 20-30, Dec 140, Jan 2,400, Feb 5,400, Mar-Sep 20-90",
+   "verified": "2026-12-19",
+   "status": "published",
+   "seasonality": "Oct-Nov 2025 20-30, Dec 140, Jan 2,400, Feb 5,400, Mar-Sep 20-90, Oct 2026 720",
    "peak_volume": 5400,
    "peak_month": "202602",
-   "note": "next_up for Day 90 (Sat 2026-12-19). Companion to dinosaur-valentines-box. No Valentine card product (BACKLOG #72); DIY/printable ideas, sells stickers and coloring printables. Re-verify before writing."
+   "note": "Day 90. Companion to dinosaur-valentines-box. 12 DIY class-set card designs with time table, 40 lines by age/use, FAQ. Sells stickers, coloring 3-pack + Hatching Dino Eggs printables, T-Rex Love girls shirt, Rawr baby tee (ACTIVE 2026-12-19).",
+   "source": "keyword_overview",
+   "date": "2026-12-19",
+   "slug": "dinosaur-valentines-cards",
+   "secondary": [
+    {
+     "keyword": "dinosaur valentine cards",
+     "volume": 720,
+     "sd": 24,
+     "cpc": 0.17
+    }
+   ]
+  }
+ ],
+ "next_up": [
+  {
+   "keyword": "velociraptor vs utahraptor",
+   "volume": 1000,
+   "sd": 31,
+   "cpc": 0,
+   "intent": "Informational",
+   "verified": "2026-12-19",
+   "status": "next_up",
+   "seasonality": "Nov-Feb 880-1,000, Mar 1,600, Apr-Jun 1,300, Jul-Nov 1,000",
+   "peak_volume": 1600,
+   "peak_month": "202603",
+   "note": "next_up for Day 91 (Sun 2026-12-20). Stretch at SD 31; reverse 'utahraptor vs velociraptor' 1,000 SD 32. Matchup cluster. Velociraptor side sells. Re-verify before writing.",
+   "secondary": [
+    {
+     "keyword": "utahraptor vs velociraptor",
+     "volume": 1000,
+     "sd": 32,
+     "cpc": 0
+    }
+   ]
   }
  ],
  "queued_seasonal": [
@@ -4105,6 +4137,15 @@
    "verified": "2026-12-11",
    "source": "keyword_overview",
    "note": "SD 45 > 40 at DA 17. Mar 1,300 peak."
+  },
+  {
+   "keyword": "carnotaurus vs t rex",
+   "volume": 1000,
+   "sd": 45,
+   "cpc": 0,
+   "verified": "2026-12-19",
+   "status": "skipped",
+   "note": "SD 45 > 40 at DA 17; no unfair advantage."
   }
  ],
  "rescue_content": [

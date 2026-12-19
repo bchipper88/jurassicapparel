@@ -1209,14 +1209,31 @@ Ubersuggest figure that justified it.
   dinosaur-hoodie, kids-dinosaur-apparel, all ACTIVE 2026-12-18. Links facts pages therizinosaurus, tarbosaurus,
   deinocheirus, nothronychus.
   **LIVE:** https://jurassicapparel.com/blogs/blog/therizinosaurus-vs-t-rex
+- ✅ **dinosaur valentines card** — published 2026-12-19 — **720/mo** | Oct–Nov 2025 20–30, Dec 140, **Jan 2,400,
+  Feb 5,400**, Mar–Sep 20–90, Oct 2026 720 | **SD 25** | $0.10 CPC | Transactional (`keyword_overview`, locId 2840,
+  2026-12-19; unchanged from 12-18). Secondary: `dinosaur valentine cards` 720/mo SD 24 $0.17, identical curve.
+  ~2 weeks ahead of the January ramp.
+  → `content/articles/2026-12-19-dinosaur-valentines-cards.md` (slug `dinosaur-valentines-cards`, ~2,050 words).
+  Angle: class-set planning — 12 DIY card designs with a time-for-25-cards table (thumbprint, heart-plate Stegosaurus,
+  sticker card, fossil, hatching egg, heart-frill Triceratops, T. rex "can't hug", pop-up mouth, footprints, toy, color-it,
+  pencil "dino-mite"), batch tips, 40 lines grouped by age/use (incl. teacher-to-class), 6-question FAQ. Sells dinosaur
+  stickers (Neon Bambiraptor), coloring pages 3-pack + Hatching Dino Eggs printable (family & classroom license read
+  from the listing), T-Rex Love girls shirt, Rawr Means I Love You baby tee + dinosaur-stickers, dinosaur-printables,
+  kids-dinosaur-apparel, all ACTIVE 2026-12-19. Links the Day 88 box post and dinosaur-puns.
 
 ## 🎯 NEXT UP
 
-- 🎯 **Day 90 (Sat 2026-12-19): `dinosaur valentines card`** — **720/mo** | **SD 25** | $0.10 CPC | Transactional
-  (`keyword_overview`, locId 2840, 2026-12-18; was SD 30 on 2026-11-14). Curve: Oct–Nov 20–30, Dec 140, **Jan 2,400,
-  Feb 5,400**, Mar–Sep 20–90. Companion to the Day 88 box post; publishing ~2 weeks ahead of the January ramp.
-  No Valentine card product exists (BACKLOG #72): angle is DIY/printable card ideas + pun lines, selling stickers and
-  coloring printables. Re-verify before writing.
+- 🎯 **Day 91 (Sun 2026-12-20): `velociraptor vs utahraptor`** — **1,000/mo** | **SD 31** (stretch) | $0 CPC |
+  Informational (`keyword_overview`, locId 2840, 2026-12-19). Curve: Nov–Feb 880–1,000, **Mar 1,600**, Apr–Jun 1,300,
+  Jul–Nov 1,000. ~10 weeks ahead of March. Reverse `utahraptor vs velociraptor` 1,000 SD 32, identical curve (one page
+  serves both). Stretch at SD 31: needs the better page — the size gap (turkey vs grizzly), the Jurassic Park
+  "Velociraptor" being Deinonychus/Utahraptor-sized, Utahraptor being ~50 Myr older and in a different continent.
+  Sells the Velociraptor side; re-verify products and numbers before writing.
+  Also pulled 2026-12-19: `carnotaurus vs t rex` 1,000/mo **SD 45** (skip at DA 17), `dilophosaurus vs velociraptor`
+  170/mo SD 31 (too small).
+
+- ✅ **Day 90 (Sat 2026-12-19): `dinosaur valentines card` published** (planned target held, see ✅ Published).
+  Also pulled: `dinosaur valentine cards` 720/mo SD 24 (secondary). Socks rewrite still unapproved.
 
 - ✅ **Day 89 (Fri 2026-12-18): `therizinosaurus vs t rex` published** (planned target held, see ✅ Published).
   Also pulled: `t rex vs therizinosaurus` 320/mo SD 31 (secondary), `dinosaur valentines card` 720/mo SD 25 (tomorrow).
@@ -1619,6 +1636,8 @@ with little traffic. Re-check them with `page_keywords` before writing any brief
 
 ## ⏭️ SKIPPED
 
+- ⏭️ **carnotaurus vs t rex** — 1,000/mo | **SD 45** | $0 CPC | Mar 1,300 (2026-12-19) — above the >40 skip line at DA 17,
+  no unfair advantage. Matchup cluster continues with `velociraptor vs utahraptor` instead.
 - ⏭️ **mesozoic era** — 22,200/mo | **SD 58** | $0 CPC | Mar 33,100 (2026-11-27) — far above the DA-17 threshold.
   The three period pages (Cretaceous live, Jurassic next) are the way into it.
 - ⏭️ **triassic period** — 12,100/mo | **SD 52** | $0 CPC | Nov 2025 18,100 (2026-11-27) — too hard at DA 17.
