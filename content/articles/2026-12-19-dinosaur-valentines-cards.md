@@ -161,60 +161,66 @@ Valentine's Day!" Pencils are useful, candy-free, and the pun does the decoratin
 
 ## 40 lines to write on a dinosaur valentine
 
-Grouped by who they suit. The full set of dinosaur Valentine puns, plus a few hundred more, is in our
+Grouped by who they suit. More Valentine puns, and 100-plus for every other occasion, are in our
 [dinosaur puns list](/blogs/blog/dinosaur-puns).
 
 **Easiest for little kids (short and sweet)**
-1. You're roar-some!
-2. Rawr means I love you in dinosaur.
-3. You're dino-mite!
-4. I like you a ton!
-5. Happy Valentine's Day, dino friend!
-6. You make my heart roar.
-7. Stomp, stomp, happy Valentine's Day!
-8. Dino-hugs!
+
+- You're roar-some!
+- Rawr means I love you in dinosaur.
+- You're dino-mite!
+- I like you a ton!
+- Happy Valentine's Day, dino friend!
+- You make my heart roar.
+- Stomp, stomp, happy Valentine's Day!
+- Dino-hugs!
 
 **Classic dinosaur puns**
-9. You're Tri-riffic!
-10. Have a Stego-tastic Valentine's Day.
-11. Have a dino-mite Valentine's Day.
-12. I dig you.
-13. You're dino-sweet.
-14. You're my fav-raptor-ite.
-15. Valentine, you're one in a mil-lion years.
-16. I'm so egg-cited you're my Valentine.
-17. I'd never leave you extinct.
-18. You rock (and so do fossils).
+
+- You're Tri-riffic!
+- Have a Stego-tastic Valentine's Day.
+- Have a dino-mite Valentine's Day.
+- I dig you.
+- You're dino-sweet.
+- You're my fav-raptor-ite.
+- Valentine, you're one in a mil-lion years.
+- I'm so egg-cited you're my Valentine.
+- I'd never leave you extinct.
+- You rock (and so do fossils).
 
 **T. rex jokes**
-19. I'd hug you, but my arms are too short.
-20. I'd give you a hand, but mine are tiny.
-21. You're T-riffic!
-22. You're my favorite T. rex-tra special friend.
-23. I'm a T. rex. I can't clap, but I'm cheering for you.
-24. My arms are short but my heart is huge.
+
+- I'd hug you, but my arms are too short.
+- I'd give you a hand, but mine are tiny.
+- You're T-riffic!
+- You're my favorite T. rex-tra special friend.
+- I'm a T. rex. I can't clap, but I'm cheering for you.
+- My arms are short but my heart is huge.
 
 **Species-specific (for the kid who knows their dinosaurs)**
-25. You're Tri-ceratops of my list. (Triceratops)
-26. I'm Stego-in love with our friendship. (Stegosaurus)
-27. You're Brachio-so-sweet. (Brachiosaurus)
-28. Hope your day is Ptero-ific. (Pteranodon, which was a flying reptile, not a dinosaur, for the purists)
-29. Clever-raptor, cute-raptor, Valentine-raptor. (Velociraptor)
-30. You're a dino-saur-prise! (any)
+
+- You're the 'Tops of my list. (Triceratops)
+- I'm Stego-in love with our friendship. (Stegosaurus)
+- You're Brachio-so-sweet. (Brachiosaurus)
+- Hope your day is Ptero-ific. (Pteranodon, which was a flying reptile, not a dinosaur, for the purists)
+- Clever-raptor, cute-raptor, Valentine-raptor. (Velociraptor)
+- You're a dino-saur-prise! (any)
 
 **For best friends**
-31. Friends till we're fossils.
-32. You and me: best fossils forever.
-33. We go together like dinosaurs and dirt.
-34. I'd share my last fern with you.
-35. Our friendship is pre-hysterically good.
+
+- Friends till we're fossils.
+- You and me: best fossils forever.
+- We go together like dinosaurs and dirt.
+- I'd share my last fern with you.
+- Our friendship is pre-hysterically good.
 
 **From a teacher, to the class**
-36. You're the best herd a teacher could ask for.
-37. I'm roarsome-ly proud of you.
-38. You've learned a ton(osaurus) this year.
-39. Have a dino-mite day, Class!
-40. Every one of you is one of a kind, like a fossil.
+
+- You're the best herd a teacher could ask for.
+- I'm roarsome-ly proud of you.
+- You've learned a ton(osaurus) this year.
+- Have a dino-mite day, Class!
+- Every one of you is one of a kind, like a fossil.
 
 **Spelling tip for small writers:** have them write only the name and "From [their name]." Print or write the pun ahead of
 time, or pick one line for the whole set so it can be copied.
@@ -249,8 +255,8 @@ of those.
 A sticker on a folded card, or thumbprint dinosaurs. Both let the child make every card themselves.
 
 **What do you write on a dinosaur valentine?**
-A pun and the child's name. "You're roar-some," "I dig you" and "I'd hug you, but my arms are too short" are the three
-most kids pick. There are 40 above.
+A pun and the child's name. "You're roar-some," "I dig you" and "I'd hug you, but my arms are too short" are three that
+work for any age. There are 40 above.
 
 **When should we start making them?**
 Early February at the latest. Five a night for a week keeps it fun instead of a Sunday-night scramble.
