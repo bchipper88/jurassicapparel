@@ -2,7 +2,10 @@
 title: "Velociraptor vs Utahraptor: The Turkey-Sized Raptor and the Giant One"
 slug: velociraptor-vs-utahraptor
 date: 2026-12-20
-status: draft
+status: published
+live_url: https://jurassicapparel.com/blogs/blog/velociraptor-vs-utahraptor
+shopify_article_id: "gid://shopify/Article/636057845910"
+published_at: 2026-12-20T11:06:28Z
 metrics_source: "Ubersuggest live, locId 2840, verified 2026-12-20"
 target_keyword: "velociraptor vs utahraptor"
 target_volume: 1000
@@ -112,7 +115,7 @@ World*. Paul had moved the larger American raptor *Deinonychus* into the genus *
 The 1993 film made them bigger again, roughly human-sized, because a turkey-sized monster isn't frightening. That
 same year, Kirkland and his colleagues named *Utahraptor*, a real raptor even bigger than the ones on screen. The
 timing is the reason the story is still told: the movie invented a giant raptor, and the rocks of Utah handed one
-over a few months later. Kirkland has said he briefly considered naming it after the film's producer, Steven
+over a few months later. Kirkland has said he briefly considered naming it after the film's director, Steven
 Spielberg, in the hope of funding for the dig.
 
 So if you picture the movie raptor, here's the honest ranking by size:
