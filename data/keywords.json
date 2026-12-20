@@ -2901,29 +2901,46 @@
    ],
    "live_url": "https://jurassicapparel.com/blogs/blog/dinosaur-valentines-cards",
    "shopify_article_id": "gid://shopify/Article/636054306966"
-  }
- ],
- "next_up": [
+  },
   {
    "keyword": "velociraptor vs utahraptor",
    "volume": 1000,
    "sd": 31,
    "cpc": 0,
    "intent": "Informational",
-   "verified": "2026-12-19",
-   "status": "next_up",
+   "verified": "2026-12-20",
+   "status": "published",
    "seasonality": "Nov-Feb 880-1,000, Mar 1,600, Apr-Jun 1,300, Jul-Nov 1,000",
    "peak_volume": 1600,
    "peak_month": "202603",
-   "note": "next_up for Day 91 (Sun 2026-12-20). Stretch at SD 31; reverse 'utahraptor vs velociraptor' 1,000 SD 32. Matchup cluster. Velociraptor side sells. Re-verify before writing.",
+   "note": "Day 91. Size gap (15-20 kg vs 300-500 kg), ~60 Myr and continent gap, Jurassic Park raptor = Deinonychus via Paul 1988, feathers, hunting, verdict, ID guide, FAQ. Sells Velociraptor poster, Raptor Art hoodie, Raptor Skeleton dad hat, Blue and White Raptors men's tee (ACTIVE 2026-12-20).",
    "secondary": [
     {
      "keyword": "utahraptor vs velociraptor",
      "volume": 1000,
      "sd": 32,
-     "cpc": 0
+     "cpc": 0,
+     "note": "re-verified 2026-12-20"
     }
-   ]
+   ],
+   "source": "keyword_overview",
+   "date": "2026-12-20",
+   "slug": "velociraptor-vs-utahraptor"
+  }
+ ],
+ "next_up": [
+  {
+   "keyword": "indominus rex vs t rex",
+   "volume": 2400,
+   "sd": 32,
+   "cpc": 0,
+   "intent": "Informational",
+   "verified": "2026-12-20",
+   "status": "next_up",
+   "seasonality": "Oct-Dec 2025 2,400, Jan-Feb 2026 1,900, Mar 3,600, Apr 2,900, May 2,400, Jun-Sep 1,900, Oct 2,400",
+   "peak_volume": 3600,
+   "peak_month": "202603",
+   "note": "next_up for Day 92 (Mon 2026-12-21). Stretch at SD 32. Fictional Jurassic World hybrid vs the real T. rex; no live post (checked 2026-12-20). Sells T. rex range. Re-verify before writing."
   }
  ],
  "queued_seasonal": [
@@ -4291,6 +4308,62 @@
    "seasonality": "Oct 12,100, Mar 12,100 peaks; Sep 6,600 low",
    "status": "rescue_candidate",
    "note": "Live dinosaur-facts post alamosaurus-a-gentle-giant-of-the-cretaceous-era; ranks #15 for 'alamosaurus dinosaur' (Dec 1 scan). Rescue, gated."
+  }
+ ],
+ "pulled_2026_12_20": [
+  {
+   "keyword": "velociraptor vs utahraptor",
+   "volume": 1000,
+   "sd": 31,
+   "cpc": 0
+  },
+  {
+   "keyword": "utahraptor vs velociraptor",
+   "volume": 1000,
+   "sd": 32,
+   "cpc": 0
+  },
+  {
+   "keyword": "deinonychus vs velociraptor",
+   "volume": 720,
+   "sd": 35,
+   "cpc": 0,
+   "note": "Mar-Aug 720-880; SD 35 stretch, overlaps today's page"
+  },
+  {
+   "keyword": "mosasaurus vs megalodon",
+   "volume": 6600,
+   "sd": 27,
+   "cpc": 0.08,
+   "note": "Mar 9,900; still zero ACTIVE products (BACKLOG #83)"
+  },
+  {
+   "keyword": "dinosaur valentines shirt",
+   "volume": 50,
+   "sd": 27,
+   "cpc": 0.27,
+   "note": "Jan-Feb 260; too small"
+  },
+  {
+   "keyword": "indominus rex vs t rex",
+   "volume": 2400,
+   "sd": 32,
+   "cpc": 0,
+   "note": "next up"
+  },
+  {
+   "keyword": "allosaurus vs velociraptor",
+   "volume": 140,
+   "sd": 32,
+   "cpc": 0,
+   "note": "too small"
+  },
+  {
+   "keyword": "pachycephalosaurus vs triceratops",
+   "volume": 10,
+   "sd": 13,
+   "cpc": 0,
+   "note": "no volume"
   }
  ]
 }

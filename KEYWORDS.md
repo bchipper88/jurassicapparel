@@ -1222,16 +1222,31 @@ Ubersuggest figure that justified it.
   kids-dinosaur-apparel, all ACTIVE 2026-12-19. Links the Day 88 box post and dinosaur-puns.
   **LIVE:** https://jurassicapparel.com/blogs/blog/dinosaur-valentines-cards
 
+- ✅ **velociraptor vs utahraptor** — published 2026-12-20 — **1,000/mo** | **SD 31** (stretch) | $0 CPC | Informational
+  (`keyword_overview`, locId 2840, 2026-12-20). Curve: Nov 2025 1,000, Dec 880, Jan 1,000, Feb 880, **Mar 1,600**,
+  Apr–Jun 1,300, Jul–Nov 1,000; ~10 weeks ahead of March. Secondary `utahraptor vs velociraptor` 1,000/mo SD 32, same curve.
+  → `content/articles/2026-12-20-velociraptor-vs-utahraptor.md` (slug `velociraptor-vs-utahraptor`, ~1,960 words).
+  Angle: the real turkey-sized raptor vs the bear-sized one, and why the Jurassic Park raptor is closer to Utahraptor
+  (Crichton used Paul's 1988 *Velociraptor antirrhopus* = Deinonychus; Utahraptor named 1993). At-a-glance table, size,
+  ~60 Myr / continent gap, relatedness, feathers (quill knobs vs none found yet), hunting (Fighting Dinosaurs, megablock),
+  verdict, ID guide, 6-question FAQ. Sells Velociraptor Natural History Plate poster, Raptor Art hoodie, Raptor Skeleton
+  dad hat, Blue and White Raptors men's tee + dinosaur-shirts, dinosaur-hoodie, dinosaur-posters, all ACTIVE 2026-12-20.
+  Links Utahraptor fact file, Velociraptor facts, Velociraptor vs T. rex.
+
 ## 🎯 NEXT UP
 
-- 🎯 **Day 91 (Sun 2026-12-20): `velociraptor vs utahraptor`** — **1,000/mo** | **SD 31** (stretch) | $0 CPC |
-  Informational (`keyword_overview`, locId 2840, 2026-12-19). Curve: Nov–Feb 880–1,000, **Mar 1,600**, Apr–Jun 1,300,
-  Jul–Nov 1,000. ~10 weeks ahead of March. Reverse `utahraptor vs velociraptor` 1,000 SD 32, identical curve (one page
-  serves both). Stretch at SD 31: needs the better page — the size gap (turkey vs grizzly), the Jurassic Park
-  "Velociraptor" being Deinonychus/Utahraptor-sized, Utahraptor being ~50 Myr older and in a different continent.
-  Sells the Velociraptor side; re-verify products and numbers before writing.
-  Also pulled 2026-12-19: `carnotaurus vs t rex` 1,000/mo **SD 45** (skip at DA 17), `dilophosaurus vs velociraptor`
-  170/mo SD 31 (too small).
+- 🎯 **Day 92 (Mon 2026-12-21): `indominus rex vs t rex`** — **2,400/mo** | **SD 32** (stretch) | $0 CPC |
+  Informational (`keyword_overview`, locId 2840, 2026-12-20). Curve: Oct–Dec 2025 2,400, Jan–Feb 1,900, **Mar 3,600**,
+  Apr 2,900, May 2,400, Jun–Sep 1,900. ~10 weeks ahead of March. No live post (checked 2026-12-20). Stretch at SD 32:
+  the better page separates what the films say about the fictional hybrid from the real T. rex numbers we already
+  publish (t-rex-size, giganotosaurus-vs-t-rex). Sells the T. rex range. Re-verify first. Monday: run the weekly rank
+  routine too.
+  Also pulled 2026-12-20: `mosasaurus vs megalodon` 6,600/mo SD 27 (Mar 9,900) — still **zero ACTIVE products**
+  (BACKLOG #83); `deinonychus vs velociraptor` 720 SD 35 (stretch, overlaps today); `dinosaur valentines shirt` 50 SD 27,
+  `allosaurus vs velociraptor` 140 SD 32, `pachycephalosaurus vs triceratops` 10 (all too small).
+
+- ✅ **Day 91 (Sun 2026-12-20): `velociraptor vs utahraptor` published** (planned target held, see ✅ Published).
+  Also pulled: `utahraptor vs velociraptor` 1,000/mo SD 32 (secondary). Socks rewrite still unapproved.
 
 - ✅ **Day 90 (Sat 2026-12-19): `dinosaur valentines card` published** (planned target held, see ✅ Published).
   Also pulled: `dinosaur valentine cards` 720/mo SD 24 (secondary). Socks rewrite still unapproved.
