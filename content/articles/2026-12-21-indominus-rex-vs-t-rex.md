@@ -2,7 +2,10 @@
 title: "Indominus Rex vs T. rex: The Movie Hybrid Against the Real Tyrant King"
 slug: indominus-rex-vs-t-rex
 date: 2026-12-21
-status: draft
+status: published
+live_url: https://jurassicapparel.com/blogs/blog/indominus-rex-vs-t-rex
+shopify_article_id: "gid://shopify/Article/636063875222"
+published_at: 2026-12-21T11:06:12Z
 metrics_source: "Ubersuggest live, locId 2840, verified 2026-12-21"
 target_keyword: "indominus rex vs t rex"
 target_volume: 2400

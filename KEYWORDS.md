@@ -1244,6 +1244,7 @@ Ubersuggest figure that justified it.
   (losing one-on-one, won with Blue and the Mosasaurus), two-way verdict, ID guide, 6-question FAQ. Sells T-Rex adult
   shirt, T-Rex kids shirt, T-Rex Skeleton hoodie + dinosaur-shirts, dinosaur-hoodie, kids-dinosaur-apparel, all ACTIVE
   2026-12-21. Links T. rex size, Giganotosaurus vs T. rex, Velociraptor vs T. rex.
+  **LIVE:** https://jurassicapparel.com/blogs/blog/indominus-rex-vs-t-rex
 
 ## 🎯 NEXT UP
 
