@@ -621,6 +621,48 @@
       },
       "articles_published": 85,
       "notes": "Best average position on record again: 9.96 -> 9.27. More keywords slipped than rose (29 vs 20), but mostly by small amounts; the big moves were gains. >5-position moves: dinosaur socks 33->11 (now the women's socks collection; Dec is its peak), dinosaur blanket 27->13, dinosaur stickers 43->24, dinosaur backpack 26->20 (collection back over the product page, #77), irritator 46->31; down: dinosaur mugs 4->10, jaxartosaurus 29->35. November traffic revised 1,576 -> 1,523."
+    },
+    {
+      "date": "2026-12-21",
+      "type": "weekly",
+      "source": "Ubersuggest project_position_info (locId 2840, en, desktop, 2026-12-10..2026-12-21, done=true; old = 2026-12-10 collection for 87 keywords, new = 2026-12-17 collection for 79 (9 still on 12-10); next_update 2026-12-24); domain_overview (locId 2840, 2026-12-21).",
+      "domain_authority": 14,
+      "organic_keywords": 4602,
+      "est_monthly_organic_traffic": 1523,
+      "traffic_month": "202611",
+      "backlinks": 3473,
+      "ref_domains": 2146,
+      "tracked_keywords": 91,
+      "rank_movement": {
+        "up": 18,
+        "down": 29,
+        "unchanged": 43,
+        "_basis": "2026-12-10 vs 2026-12-17 (true week-over-week)"
+      },
+      "tracked_bins": {
+        "top_3": {
+          "old": 24,
+          "new": 19
+        },
+        "top_10": {
+          "old": 33,
+          "new": 35
+        },
+        "top_100": {
+          "old": 26,
+          "new": 27
+        },
+        "not_ranking": {
+          "old": 8,
+          "new": 10
+        }
+      },
+      "average_position": {
+        "2026-12-10": 9.27,
+        "2026-12-17": 8.26
+      },
+      "articles_published": 92,
+      "notes": "Average position best on record again by the tool's series: 9.27 -> 8.26. But top 3 fell 24 -> 19 and not-ranking rose 8 -> 10, so this is a mixed week, not a clean win. >5-position moves: up: dinosaur sweater 21->11 (Dino Nuggies Christmas sweater, in season), dinosaur shirts 14->9, dinosaur socks 11->6, dinosaur christmas new at 19 (our /blogs/blog/dinosaur-christmas post); down: dino kidswear 1->6 (12,100/mo, kids-dinosaur-apparel), dinosaur outfits for adults 13->19, dinosaur stocking 12->25, dinosaur backpack 20->25; dropped out: dinosaur puzzle (was 35), dadasaurus (was 14), 4th of july dinosaur (was 8). DA reads 14 (was 15); backlinks 3,248 -> 3,473 and ref domains 1,916 -> 2,146. November traffic unchanged at 1,523."
     }
   ],
   "traffic_history": {
@@ -717,6 +759,14 @@
         "previous_date": "2026-12-07",
         "top_3": 24,
         "note": "Counted from the 2026-12-10 collection (88 keywords). top_3 26 -> 24, 4-10 30 -> 33: a couple of top-3 terms slipped into 4-10 (dinosaur mugs 4->10, dinosaur sneakers 1->2 stays top 3)."
+      },
+      {
+        "date": "2026-12-21",
+        "positions_4_10": 35,
+        "previous": 33,
+        "previous_date": "2026-12-14",
+        "top_3": 19,
+        "note": "Counted from the 2026-12-17 collection (79 keywords; 9 still 12-10). top_3 24 -> 19, 4-10 33 -> 35: dino kidswear 1->6 is the costly slip; gains in shirts, socks, sweater."
       }
     ]
   },

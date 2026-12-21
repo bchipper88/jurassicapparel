@@ -2928,21 +2928,46 @@
    "slug": "velociraptor-vs-utahraptor",
    "live_url": "https://jurassicapparel.com/blogs/blog/velociraptor-vs-utahraptor",
    "shopify_article_id": "gid://shopify/Article/636057845910"
-  }
- ],
- "next_up": [
+  },
   {
    "keyword": "indominus rex vs t rex",
    "volume": 2400,
    "sd": 32,
    "cpc": 0,
    "intent": "Informational",
-   "verified": "2026-12-20",
-   "status": "next_up",
+   "verified": "2026-12-21",
+   "status": "published",
    "seasonality": "Oct-Dec 2025 2,400, Jan-Feb 2026 1,900, Mar 3,600, Apr 2,900, May 2,400, Jun-Sep 1,900, Oct 2,400",
    "peak_volume": 3600,
    "peak_month": "202603",
-   "note": "next_up for Day 92 (Mon 2026-12-21). Stretch at SD 32. Fictional Jurassic World hybrid vs the real T. rex; no live post (checked 2026-12-20). Sells T. rex range. Re-verify before writing."
+   "note": "Day 92. Film claims (T. rex base genome, raptor, cuttlefish, tree frog DNA; no weight or bite given) kept separate from fossil T. rex numbers (12-13 m, 8-9.5 t, 35,000-57,000 N bite). Movie fight recap, two-way verdict, ID guide, FAQ. Sells T-Rex adult shirt, T-Rex kids shirt, T-Rex Skeleton hoodie (ACTIVE 2026-12-21).",
+   "secondary": [
+    {
+     "keyword": "t rex vs indominus rex",
+     "volume": 2400,
+     "sd": 32,
+     "cpc": 0.71,
+     "note": "verified 2026-12-21; Mar 3,600"
+    }
+   ],
+   "source": "keyword_overview",
+   "date": "2026-12-21",
+   "slug": "indominus-rex-vs-t-rex"
+  }
+ ],
+ "next_up": [
+  {
+   "keyword": "triceratops vs stegosaurus",
+   "volume": 590,
+   "sd": 28,
+   "cpc": 0,
+   "intent": "Informational",
+   "verified": "2026-12-21",
+   "status": "next_up",
+   "seasonality": "Oct 2025-Feb 2026 590, Mar 880, Apr 720, May-Jun 590, Jul-Aug 480, Sep-Oct 590",
+   "peak_volume": 880,
+   "peak_month": "202603",
+   "note": "next_up for Day 93 (Tue 2026-12-22). Winnable at SD 28. No live post owns the matchup (checked 2026-12-21; stegosaurus-vs-ankylosaurus and triceratops-vs-t-rex exist and should be linked). Re-verify and check Triceratops/Stegosaurus products before writing."
   }
  ],
  "queued_seasonal": [

@@ -1234,17 +1234,31 @@ Ubersuggest figure that justified it.
   Links Utahraptor fact file, Velociraptor facts, Velociraptor vs T. rex.
   **LIVE:** https://jurassicapparel.com/blogs/blog/velociraptor-vs-utahraptor
 
+- ✅ **indominus rex vs t rex** — published 2026-12-21 — **2,400/mo** | **SD 32** (stretch) | $0 CPC | Informational
+  (`keyword_overview`, locId 2840, 2026-12-21; unchanged from 12-20). Curve: Oct–Dec 2025 2,400, Jan–Feb 1,900,
+  **Mar 3,600**, Apr 2,900, May 2,400, Jun–Sep 1,900, Oct 2,400; ~10 weeks ahead of March. Secondary
+  `t rex vs indominus rex` 2,400/mo SD 32 $0.71 CPC, Mar 3,600.
+  → `content/articles/2026-12-21-indominus-rex-vs-t-rex.md` (slug `indominus-rex-vs-t-rex`, ~1,580 words).
+  Angle: keeps what the film says (T. rex base genome, raptor, cuttlefish and tree frog DNA; no weight or bite ever
+  given) apart from what the fossils say (12–13 m, 8–9.5 t, 35,000–57,000 N bite). At-a-glance table, movie-fight recap
+  (losing one-on-one, won with Blue and the Mosasaurus), two-way verdict, ID guide, 6-question FAQ. Sells T-Rex adult
+  shirt, T-Rex kids shirt, T-Rex Skeleton hoodie + dinosaur-shirts, dinosaur-hoodie, kids-dinosaur-apparel, all ACTIVE
+  2026-12-21. Links T. rex size, Giganotosaurus vs T. rex, Velociraptor vs T. rex.
+
 ## 🎯 NEXT UP
 
-- 🎯 **Day 92 (Mon 2026-12-21): `indominus rex vs t rex`** — **2,400/mo** | **SD 32** (stretch) | $0 CPC |
-  Informational (`keyword_overview`, locId 2840, 2026-12-20). Curve: Oct–Dec 2025 2,400, Jan–Feb 1,900, **Mar 3,600**,
-  Apr 2,900, May 2,400, Jun–Sep 1,900. ~10 weeks ahead of March. No live post (checked 2026-12-20). Stretch at SD 32:
-  the better page separates what the films say about the fictional hybrid from the real T. rex numbers we already
-  publish (t-rex-size, giganotosaurus-vs-t-rex). Sells the T. rex range. Re-verify first. Monday: run the weekly rank
-  routine too.
-  Also pulled 2026-12-20: `mosasaurus vs megalodon` 6,600/mo SD 27 (Mar 9,900) — still **zero ACTIVE products**
-  (BACKLOG #83); `deinonychus vs velociraptor` 720 SD 35 (stretch, overlaps today); `dinosaur valentines shirt` 50 SD 27,
-  `allosaurus vs velociraptor` 140 SD 32, `pachycephalosaurus vs triceratops` 10 (all too small).
+- 🎯 **Day 93 (Tue 2026-12-22): `triceratops vs stegosaurus`** — **590/mo** | **SD 28** | $0 CPC | Informational
+  (`keyword_overview`, locId 2840, 2026-12-21). Curve: Oct 2025–Feb 2026 590, **Mar 880**, Apr 720, May–Jun 590,
+  Jul–Aug 480, Sep–Oct 590. ~10 weeks ahead of March. No live post owns the matchup (Shopify check 2026-12-21);
+  link the existing `stegosaurus-vs-ankylosaurus` and `triceratops-vs-t-rex`. Winnable at SD 28: they never met (Late
+  Jurassic vs Late Cretaceous, ~80 Myr apart), which is the point the page should lead with. Re-verify; check
+  Triceratops/Stegosaurus products before linking.
+  Also pulled 2026-12-21: `argentinosaurus vs blue whale` 590 SD 30 (Mar/May/Jul 720; backup for Day 94);
+  `spinosaurus vs indominus rex` 480 SD 31, `indominus rex vs indoraptor` 390 SD 32 (Nov–Dec 590), `mosasaurus vs t rex`
+  260 SD 32 (all small); `stegosaurus vs ankylosaurus` 480 SD 28 (already live).
+
+- ✅ **Day 92 (Mon 2026-12-21): `indominus rex vs t rex` published** (planned target held, see ✅ Published).
+  Also pulled: `t rex vs indominus rex` 2,400/mo SD 32 (secondary). Weekly rank routine ran. Socks rewrite still unapproved.
 
 - ✅ **Day 91 (Sun 2026-12-20): `velociraptor vs utahraptor` published** (planned target held, see ✅ Published).
   Also pulled: `utahraptor vs velociraptor` 1,000/mo SD 32 (secondary). Socks rewrite still unapproved.
