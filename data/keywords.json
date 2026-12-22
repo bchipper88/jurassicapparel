@@ -1,6 +1,6 @@
 {
  "_comment": "Machine-readable mirror of KEYWORDS.md. Figures Ubersuggest, locId 2840. KEYWORDS.md is the human source of truth; keep them in sync.",
- "pulled": "2026-12-19",
+ "pulled": "2026-12-22",
  "loc_id": 2840,
  "published": [
   {
@@ -2955,21 +2955,46 @@
    "slug": "indominus-rex-vs-t-rex",
    "live_url": "https://jurassicapparel.com/blogs/blog/indominus-rex-vs-t-rex",
    "shopify_article_id": "gid://shopify/Article/636063875222"
+  },
+  {
+   "keyword": "argentinosaurus vs blue whale",
+   "volume": 590,
+   "sd": 30,
+   "cpc": 0,
+   "intent": "Informational",
+   "verified": "2026-12-22",
+   "status": "published",
+   "seasonality": "Sep 2025-Jan 2026 480, Feb 390, Mar 720, Apr 590, May 720, Jun 590, Jul 720, Aug-Sep 590",
+   "peak_volume": 720,
+   "peak_month": "202603",
+   "note": "Day 93 (backup; planned triceratops vs stegosaurus was already live since 12-16). Whale heavier, dinosaur probably longer; uncertainty explained; why the biggest animal is marine. Sells Brontosaurus Fade adult shirt, Brontosaurus kids shirt, Galactic Brachiosaurus puzzle (ACTIVE 2026-12-22).",
+   "secondary": [
+    {
+     "keyword": "blue whale vs argentinosaurus",
+     "volume": 170,
+     "sd": 31,
+     "cpc": 0,
+     "note": "verified 2026-12-22; Mar 320"
+    }
+   ],
+   "source": "keyword_overview",
+   "date": "2026-12-22",
+   "slug": "argentinosaurus-vs-blue-whale"
   }
  ],
  "next_up": [
   {
-   "keyword": "triceratops vs stegosaurus",
-   "volume": 590,
-   "sd": 28,
+   "keyword": "spinosaurus vs indominus rex",
+   "volume": 480,
+   "sd": 31,
    "cpc": 0,
    "intent": "Informational",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "status": "next_up",
-   "seasonality": "Oct 2025-Feb 2026 590, Mar 880, Apr 720, May-Jun 590, Jul-Aug 480, Sep-Oct 590",
-   "peak_volume": 880,
+   "seasonality": "Nov 2025-Feb 2026 480, Mar 590, Apr-Jun 480, Jul 390, Aug 480, Sep-Oct 390, Nov 480",
+   "peak_volume": 590,
    "peak_month": "202603",
-   "note": "next_up for Day 93 (Tue 2026-12-22). Winnable at SD 28. No live post owns the matchup (checked 2026-12-21; stegosaurus-vs-ankylosaurus and triceratops-vs-t-rex exist and should be linked). Re-verify and check Triceratops/Stegosaurus products before writing."
+   "note": "next_up for Day 94 (Wed 2026-12-23). Stretch at SD 31. No repo or live post owns it. No ACTIVE Spinosaurus products (BACKLOG #81). Re-verify."
   }
  ],
  "queued_seasonal": [
@@ -4194,6 +4219,15 @@
    "verified": "2026-12-19",
    "status": "skipped",
    "note": "SD 45 > 40 at DA 17; no unfair advantage."
+  },
+  {
+   "keyword": "patagotitan vs argentinosaurus",
+   "volume": 390,
+   "sd": 46,
+   "cpc": 0,
+   "verified": "2026-12-22",
+   "status": "skipped",
+   "note": "SD 46 > 40 at DA 17; covered as a section of argentinosaurus-vs-blue-whale."
   }
  ],
  "rescue_content": [

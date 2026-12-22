@@ -1246,17 +1246,33 @@ Ubersuggest figure that justified it.
   2026-12-21. Links T. rex size, Giganotosaurus vs T. rex, Velociraptor vs T. rex.
   **LIVE:** https://jurassicapparel.com/blogs/blog/indominus-rex-vs-t-rex
 
+- ✅ **argentinosaurus vs blue whale** — published 2026-12-22 — **590/mo** | **SD 30** | $0 CPC | Informational
+  (`keyword_overview`, locId 2840, 2026-12-22; unchanged from 12-21). Curve: Sep 2025–Jan 2026 480, Feb 390, **Mar 720**,
+  Apr 590, **May 720**, Jun 590, **Jul 720**, Aug–Sep 590; near-evergreen, ~10 weeks ahead of March. Secondary
+  `blue whale vs argentinosaurus` 170/mo SD 31, Mar 320.
+  → `content/articles/2026-12-22-argentinosaurus-vs-blue-whale.md` (slug `argentinosaurus-vs-blue-whale`, ~1,660 words).
+  Angle: whale heavier (big adults 150 t+ vs ~65–100 t estimated), dinosaur probably longer (30–35 m vs 24–30 m), and why
+  the uncertainty is lopsided (a handful of Argentinosaurus bones vs thousands of measured whales). At-a-glance table,
+  three-way verdict (weight / length / height), why the record-holder is marine (buoyancy, krill lunge-feeding vs
+  pneumatic bones, small eggs), other giants (Patagotitan, Supersaurus, Perucetus revision), 6-question FAQ. Sells
+  Brontosaurus Fade adult shirt, Brontosaurus kids shirt, Galactic Brachiosaurus puzzle + dinosaur-shirts,
+  kids-dinosaur-apparel, dinosaur-puzzles, all ACTIVE 2026-12-22. Links biggest-dinosaur-ever, Argentinosaurus fact file,
+  T. rex size.
+
 ## 🎯 NEXT UP
 
-- 🎯 **Day 93 (Tue 2026-12-22): `triceratops vs stegosaurus`** — **590/mo** | **SD 28** | $0 CPC | Informational
-  (`keyword_overview`, locId 2840, 2026-12-21). Curve: Oct 2025–Feb 2026 590, **Mar 880**, Apr 720, May–Jun 590,
-  Jul–Aug 480, Sep–Oct 590. ~10 weeks ahead of March. No live post owns the matchup (Shopify check 2026-12-21);
-  link the existing `stegosaurus-vs-ankylosaurus` and `triceratops-vs-t-rex`. Winnable at SD 28: they never met (Late
-  Jurassic vs Late Cretaceous, ~80 Myr apart), which is the point the page should lead with. Re-verify; check
-  Triceratops/Stegosaurus products before linking.
-  Also pulled 2026-12-21: `argentinosaurus vs blue whale` 590 SD 30 (Mar/May/Jul 720; backup for Day 94);
-  `spinosaurus vs indominus rex` 480 SD 31, `indominus rex vs indoraptor` 390 SD 32 (Nov–Dec 590), `mosasaurus vs t rex`
-  260 SD 32 (all small); `stegosaurus vs ankylosaurus` 480 SD 28 (already live).
+- 🎯 **Day 94 (Wed 2026-12-23): `spinosaurus vs indominus rex`** — **480/mo** | **SD 31** (stretch) | $0 CPC | Informational
+  (`keyword_overview`, locId 2840, 2026-12-22). Curve: flat 390–480, Mar 590. No repo article or live post owns it;
+  follow-on to `indominus-rex-vs-t-rex` (link it) and `t-rex-vs-spinosaurus`. Stretch at SD 31; the edge is the same
+  film-vs-fossil split. **Merch caveat:** no ACTIVE Spinosaurus products (BACKLOG #81), so it sells into the T. rex /
+  general shirt range only. Re-verify; if a stronger commercial term turns up, swap.
+  Also pulled 2026-12-22: `patagotitan vs argentinosaurus` 390 **SD 46** (skip line), `ankylosaurus vs t rex` 1,000 SD 31
+  (already live 12-05), `dinosaur valentine shirt` 50 SD 30 (Jan–Feb 260; too small).
+
+- ✅ **Day 93 (Tue 2026-12-22): `argentinosaurus vs blue whale` published** (backup taken, see ✅ Published). The planned
+  target `triceratops vs stegosaurus` was **already published 2026-12-16** — Day 92 re-queued it by mistake (its
+  "no live post" check missed the repo's own ✅ entry). Not a skip on evidence; a logging miss. Also pulled:
+  `blue whale vs argentinosaurus` 170/mo SD 31 (secondary). Socks rewrite still unapproved.
 
 - ✅ **Day 92 (Mon 2026-12-21): `indominus rex vs t rex` published** (planned target held, see ✅ Published).
   Also pulled: `t rex vs indominus rex` 2,400/mo SD 32 (secondary). Weekly rank routine ran. Socks rewrite still unapproved.
@@ -1668,6 +1684,8 @@ with little traffic. Re-check them with `page_keywords` before writing any brief
 
 ## ⏭️ SKIPPED
 
+- ⏭️ **patagotitan vs argentinosaurus** — 390/mo | **SD 46** | $0 CPC | Mar 720 (2026-12-22) — above the >40 skip line at
+  DA 17. Covered as a section of `argentinosaurus-vs-blue-whale`.
 - ⏭️ **carnotaurus vs t rex** — 1,000/mo | **SD 45** | $0 CPC | Mar 1,300 (2026-12-19) — above the >40 skip line at DA 17,
   no unfair advantage. Matchup cluster continues with `velociraptor vs utahraptor` instead.
 - ⏭️ **mesozoic era** — 22,200/mo | **SD 58** | $0 CPC | Mar 33,100 (2026-11-27) — far above the DA-17 threshold.

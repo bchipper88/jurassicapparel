@@ -99,3 +99,6 @@ the long end of that range.
       sees pages that rank; an old post that ranks for nothing is invisible to it but still
       takes the handle and splits the topic. If one exists, the job is a rescue brief, not a new
       post. (Added 2026-10-02 after a 2020 `dinosaur-socks` post blocked Day 12's publish.)
+- [ ] **Also check the repo before naming tomorrow's target:** `ls content/articles | grep <slug>` and
+      `grep -n '✅.*<keyword>' KEYWORDS.md`. (Added 2026-12-22: Day 92 queued `triceratops vs stegosaurus`, which had
+      been live since 12-16; a title search on Shopify was run but its result was misread.)
