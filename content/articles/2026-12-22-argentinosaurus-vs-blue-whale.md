@@ -2,7 +2,10 @@
 title: "Argentinosaurus vs Blue Whale: The Biggest Dinosaur Against the Biggest Animal Ever"
 slug: argentinosaurus-vs-blue-whale
 date: 2026-12-22
-status: draft
+status: published
+live_url: https://jurassicapparel.com/blogs/blog/argentinosaurus-vs-blue-whale
+shopify_article_id: "gid://shopify/Article/636068790422"
+published_at: 2026-12-22T11:06:09Z
 metrics_source: "Ubersuggest live, locId 2840, verified 2026-12-22"
 target_keyword: "argentinosaurus vs blue whale"
 target_volume: 590
