@@ -1260,15 +1260,34 @@ Ubersuggest figure that justified it.
   T. rex size.
   **LIVE:** https://jurassicapparel.com/blogs/blog/argentinosaurus-vs-blue-whale
 
+- ✅ Published (2026-12-23) **spinosaurus vs indominus rex** — **480/mo** | **SD 31** (stretch) | $0 CPC | Informational
+  (`keyword_overview`, locId 2840, 2026-12-23; unchanged from 12-22). Curve: Nov 2025–Feb 2026 480, **Mar 590**, Apr–Jun
+  480, Jul 390, Aug 480, Sep–Oct 390, Nov 480; near-flat, ~10 weeks ahead of March. Secondary
+  `indominus rex vs spinosaurus` 480/mo SD 31 $0, Nov–Dec 590, **Mar 720** (combined ~960/mo).
+  → `content/articles/2026-12-23-spinosaurus-vs-indominus-rex.md` (slug `spinosaurus-vs-indominus-rex`, ~1,600 words).
+  Angle: the franchise's two T. rex beaters (JP3 Spinosaurus killed one; JW Indominus was winning until outnumbered),
+  never on screen together except the Spinosaurus skeleton the T. rex smashes in JW. Verdict split by terrain (land
+  Indominus, water Spinosaurus) plus the real fish-eating Spinosaurus (Stromer 1915, Ibrahim 2014/2020, Fabbri 2022 vs
+  wading view). At-a-glance table, ID guide, 6-question FAQ. No Spinosaurus merch (#81): sells Raptor Art hoodie
+  (raptor DNA hook), T-Rex adult shirt, T-Rex Fracture kids shirt + dinosaur-shirts, dinosaur-hoodie,
+  kids-dinosaur-apparel, all ACTIVE 2026-12-23. Links indominus-rex-vs-t-rex, t-rex-vs-spinosaurus, Spinosaurus fact file.
+
 ## 🎯 NEXT UP
 
-- 🎯 **Day 94 (Wed 2026-12-23): `spinosaurus vs indominus rex`** — **480/mo** | **SD 31** (stretch) | $0 CPC | Informational
-  (`keyword_overview`, locId 2840, 2026-12-22). Curve: flat 390–480, Mar 590. No repo article or live post owns it;
-  follow-on to `indominus-rex-vs-t-rex` (link it) and `t-rex-vs-spinosaurus`. Stretch at SD 31; the edge is the same
-  film-vs-fossil split. **Merch caveat:** no ACTIVE Spinosaurus products (BACKLOG #81), so it sells into the T. rex /
-  general shirt range only. Re-verify; if a stronger commercial term turns up, swap.
-  Also pulled 2026-12-22: `patagotitan vs argentinosaurus` 390 **SD 46** (skip line), `ankylosaurus vs t rex` 1,000 SD 31
-  (already live 12-05), `dinosaur valentine shirt` 50 SD 30 (Jan–Feb 260; too small).
+- 🎯 **Day 95 (Thu 2026-12-24): `dinosaur easter basket`** — **880/mo** | **SD 23** | $0.23 CPC | Transactional
+  (`keyword_overview`, locId 2840, 2026-12-23). Curve: Nov 2025 50, Dec 40, Jan 260, **Feb 1,600**, **Mar 6,600 (peak)**,
+  Apr 1,900, then ~50–90 until Nov 880 (the 880 average is the peak smoothed out). Easter 2027 is Sun Mar 28, so the
+  peak lands in March again. Publishing 12-24 is ~6 weeks ahead of the Feb ramp. That's inside the 4–8 week window
+  and gives the page time to index before the 6,600 month. No live post or repo article mentions Easter (Shopify
+  `title:*Easter*` returned nothing 2026-12-23). We sell no Easter-specific product, so the page is a basket-filler
+  guide: dinosaur-stickers (29 ACTIVE), dinosaur-puzzles (14), dinosaur-socks (35), kids-dinosaur-apparel, plus mugs/totes
+  for grown-up baskets. **Do not link `toys` (0/30 ACTIVE).** Re-verify inventory and run the duplicate check.
+  Backup: none from the matchup cluster. `stegosaurus vs ankylosaurus` (480, SD 28) came up but has been live since 12-06.
+
+- ✅ **Day 94 (Wed 2026-12-23): `spinosaurus vs indominus rex` published** (planned target held, see ✅ Published).
+  Also pulled: `indominus rex vs spinosaurus` 480/mo SD 31 (secondary), `dinosaur dress` 880/mo SD 24 (**already owned by
+  a live 2026-10-12 post**, see the evergreen queue), `dinosaur easter basket` 880/mo SD 23 (tomorrow),
+  `stegosaurus vs ankylosaurus` 480 SD 28 (live since 12-06), `dinosaur valentines shirt` 50 SD 27 (Jan–Feb 260; too small).
 
 - ✅ **Day 93 (Tue 2026-12-22): `argentinosaurus vs blue whale` published** (backup taken, see ✅ Published). The planned
   target `triceratops vs stegosaurus` was **already published 2026-12-16** — Day 92 re-queued it by mistake (its
@@ -1517,8 +1536,12 @@ Tracked project keywords already include `dinosaur christmas`, `dinosaur christm
 - 📋 dinosaur polo shirt — 110/mo | SD 12 | $0.98 CPC — pulled 2026-10-06. Spring/summer curve (May 170, Dec 40). `dinosaur-polos` 15 ACTIVE. Schedule for April. *2026-10-29:* re-pulled 110/mo SD 12, unchanged; fold in `dinosaur golf shirt` (140, SD 12, $1.45, May–Jun 260) and `dinosaur golf polo` (70, SD 12) as one April page.
 - ⏭️ dinosaur poster — 1,600/mo | flat | **SD 40** — pulled 2026-10-04. Stretch at DA 16 and only 8
   posters live. Skip unless the range grows.
-- 📋 dinosaur dress — 880/mo | SD 21 | $1.00 CPC — found 2026-10-02. Spring/summer curve (Dec 590);
+- 🔁 dinosaur dress — 880/mo | SD 21 | $1.00 CPC — found 2026-10-02. Spring/summer curve (Dec 590);
   schedule for February. `womens-dinosaur-dresses-skirts` 64 ACTIVE.
+  **Re-pulled 2026-12-23: 880/mo, SD 24, $0.82, Mar–May 1,000.** Not a new post: a live post already owns it,
+  *Dinosaur Dresses for Women and Girls: Skater, Bodycon or Sundress, and How to Size Each*
+  (`/blogs/blog/dinosaur-dresses`, published 2026-10-12, not from this routine and never logged here). Collection now 69
+  products. Treat as a rescue check once it has rank data; fold `dinosaur skirt` into it.
 - 🔁 **dinosaur phone case** — 720/mo avg | flat 590–1,000 (Jul peak) | SD 25 | $0.87 CPC | Transactional
   Found 2026-10-01, reclassified the same day: `/collections/phone-cases` already ranks **#13**
   (tracked) and 62/62 are ACTIVE. That makes it a collection-copy rescue, not a post.

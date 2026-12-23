@@ -1,6 +1,6 @@
 {
  "_comment": "Machine-readable mirror of KEYWORDS.md. Figures Ubersuggest, locId 2840. KEYWORDS.md is the human source of truth; keep them in sync.",
- "pulled": "2026-12-22",
+ "pulled": "2026-12-23",
  "loc_id": 2840,
  "published": [
   {
@@ -2982,21 +2982,46 @@
    "slug": "argentinosaurus-vs-blue-whale",
    "live_url": "https://jurassicapparel.com/blogs/blog/argentinosaurus-vs-blue-whale",
    "shopify_article_id": "gid://shopify/Article/636068790422"
-  }
- ],
- "next_up": [
+  },
   {
    "keyword": "spinosaurus vs indominus rex",
    "volume": 480,
    "sd": 31,
    "cpc": 0,
    "intent": "Informational",
-   "verified": "2026-12-22",
-   "status": "next_up",
+   "verified": "2026-12-23",
+   "status": "published",
    "seasonality": "Nov 2025-Feb 2026 480, Mar 590, Apr-Jun 480, Jul 390, Aug 480, Sep-Oct 390, Nov 480",
    "peak_volume": 590,
    "peak_month": "202603",
-   "note": "next_up for Day 94 (Wed 2026-12-23). Stretch at SD 31. No repo or live post owns it. No ACTIVE Spinosaurus products (BACKLOG #81). Re-verify."
+   "note": "Day 94. Franchise's two T. rex beaters; verdict by terrain; real fish-eating Spinosaurus. No Spinosaurus merch (#81): sells Raptor Art hoodie, T-Rex adult shirt, T-Rex Fracture kids shirt (ACTIVE 2026-12-23).",
+   "secondary": [
+    {
+     "keyword": "indominus rex vs spinosaurus",
+     "volume": 480,
+     "sd": 31,
+     "cpc": 0,
+     "note": "verified 2026-12-23; Nov-Dec 590, Mar 720"
+    }
+   ],
+   "source": "keyword_overview",
+   "date": "2026-12-23",
+   "slug": "spinosaurus-vs-indominus-rex"
+  }
+ ],
+ "next_up": [
+  {
+   "keyword": "dinosaur easter basket",
+   "volume": 880,
+   "sd": 23,
+   "cpc": 0.23,
+   "intent": "Transactional",
+   "verified": "2026-12-23",
+   "status": "next_up",
+   "seasonality": "Nov 2025 50, Dec 40, Jan 260, Feb 1600, Mar 6600, Apr 1900, May-Oct 50-90, Nov 880",
+   "peak_volume": 6600,
+   "peak_month": "202603",
+   "note": "next_up for Day 95 (Thu 2026-12-24). Easter 2027 is Mar 28. ~6 weeks ahead of Feb ramp. No live Easter post. No Easter products: basket-filler guide (stickers, puzzles, socks, kids apparel). Do not link toys (0/30 ACTIVE)."
   }
  ],
  "queued_seasonal": [
@@ -4349,7 +4374,7 @@
    "verified": "2026-10-29"
   }
  ],
- "last_repull": "2026-12-01",
+ "last_repull": "2026-12-23",
  "pulled_2026_12_12": [
   {
    "keyword": "triceratops vs stegosaurus",
@@ -4429,6 +4454,51 @@
    "sd": 13,
    "cpc": 0,
    "note": "no volume"
+  }
+ ],
+ "pulled_2026_12_23": [
+  {
+   "keyword": "spinosaurus vs indominus rex",
+   "volume": 480,
+   "sd": 31,
+   "cpc": 0
+  },
+  {
+   "keyword": "indominus rex vs spinosaurus",
+   "volume": 480,
+   "sd": 31,
+   "cpc": 0,
+   "peak": "Mar 720"
+  },
+  {
+   "keyword": "dinosaur dress",
+   "volume": 880,
+   "sd": 24,
+   "cpc": 0.82,
+   "peak": "Mar-May 1000",
+   "note": "owned by live /blogs/blog/dinosaur-dresses (2026-10-12); rescue check, not new post"
+  },
+  {
+   "keyword": "dinosaur easter basket",
+   "volume": 880,
+   "sd": 23,
+   "cpc": 0.23,
+   "peak": "Mar 6600"
+  },
+  {
+   "keyword": "stegosaurus vs ankylosaurus",
+   "volume": 480,
+   "sd": 28,
+   "cpc": 0.02,
+   "note": "live since 2026-12-06"
+  },
+  {
+   "keyword": "dinosaur valentines shirt",
+   "volume": 50,
+   "sd": 27,
+   "cpc": 0.27,
+   "peak": "Jan-Feb 260",
+   "note": "too small"
   }
  ]
 }
