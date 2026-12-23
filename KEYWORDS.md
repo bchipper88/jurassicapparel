@@ -1271,6 +1271,7 @@ Ubersuggest figure that justified it.
   wading view). At-a-glance table, ID guide, 6-question FAQ. No Spinosaurus merch (#81): sells Raptor Art hoodie
   (raptor DNA hook), T-Rex adult shirt, T-Rex Fracture kids shirt + dinosaur-shirts, dinosaur-hoodie,
   kids-dinosaur-apparel, all ACTIVE 2026-12-23. Links indominus-rex-vs-t-rex, t-rex-vs-spinosaurus, Spinosaurus fact file.
+  **LIVE:** https://jurassicapparel.com/blogs/blog/spinosaurus-vs-indominus-rex
 
 ## 🎯 NEXT UP
 

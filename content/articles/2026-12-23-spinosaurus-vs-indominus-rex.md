@@ -2,7 +2,10 @@
 title: "Spinosaurus vs Indominus Rex: Jurassic Park's Two T. rex Beaters, Compared"
 slug: spinosaurus-vs-indominus-rex
 date: 2026-12-23
-status: draft
+status: published
+live_url: https://jurassicapparel.com/blogs/blog/spinosaurus-vs-indominus-rex
+shopify_article_id: "gid://shopify/Article/636078293142"
+published_at: 2026-12-23T11:06:16Z
 metrics_source: "Ubersuggest live, locId 2840, verified 2026-12-23"
 target_keyword: "spinosaurus vs indominus rex"
 target_volume: 480
