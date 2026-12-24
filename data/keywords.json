@@ -1,6 +1,6 @@
 {
  "_comment": "Machine-readable mirror of KEYWORDS.md. Figures Ubersuggest, locId 2840. KEYWORDS.md is the human source of truth; keep them in sync.",
- "pulled": "2026-12-23",
+ "pulled": "2026-12-24",
  "loc_id": 2840,
  "published": [
   {
@@ -3009,21 +3009,53 @@
    "slug": "spinosaurus-vs-indominus-rex",
    "live_url": "https://jurassicapparel.com/blogs/blog/spinosaurus-vs-indominus-rex",
    "shopify_article_id": "gid://shopify/Article/636078293142"
-  }
- ],
- "next_up": [
+  },
   {
    "keyword": "dinosaur easter basket",
    "volume": 880,
    "sd": 23,
    "cpc": 0.23,
    "intent": "Transactional",
-   "verified": "2026-12-23",
-   "status": "next_up",
+   "verified": "2026-12-24",
+   "status": "published",
    "seasonality": "Nov 2025 50, Dec 40, Jan 260, Feb 1600, Mar 6600, Apr 1900, May-Oct 50-90, Nov 880",
    "peak_volume": 6600,
    "peak_month": "202603",
-   "note": "next_up for Day 95 (Thu 2026-12-24). Easter 2027 is Mar 28. ~6 weeks ahead of Feb ramp. No live Easter post. No Easter products: basket-filler guide (stickers, puzzles, socks, kids apparel). Do not link toys (0/30 ACTIVE)."
+   "note": "Day 95. Basket-filler guide by age; anchor + fillers. Sells Just Hatched bodysuit/bib, Dino Valley puzzle, stickers, Hatching Dino Eggs printable, T-Rex Fracture kids shirt, Dinosaur Egg mug (ACTIVE 2026-12-24). toys not linked.",
+   "date": "2026-12-24",
+   "slug": "dinosaur-easter-basket",
+   "source": "keyword_overview",
+   "secondary": [
+    {
+     "keyword": "easter dinosaur",
+     "volume": 480,
+     "sd": 27,
+     "cpc": 0.09,
+     "note": "verified 2026-12-24; Feb 590, Mar 2400, Apr 1300"
+    },
+    {
+     "keyword": "dinosaur easter basket ideas",
+     "volume": 50,
+     "sd": 30,
+     "cpc": 0,
+     "note": "verified 2026-12-24; Mar 390"
+    }
+   ]
+  }
+ ],
+ "next_up": [
+  {
+   "keyword": "dinosaur easter eggs",
+   "volume": 480,
+   "sd": 26,
+   "cpc": 0.49,
+   "intent": "Informational",
+   "verified": "2026-12-24",
+   "status": "next_up",
+   "seasonality": "Sep 2025 170, Oct 170, Nov 90, Dec 140, Jan 260, Feb 720, Mar 2900, Apr 1300, May-Aug 90-140, Sep 480",
+   "peak_volume": 2900,
+   "peak_month": "202603",
+   "note": "next_up for Day 96 (Fri 2026-12-25). Egg decorating / dino egg hunt / egg fillers. Fold in 'dinosaur egg hunt' 210 SD 35. Link to dinosaur-easter-basket, don't duplicate its egg-filler section. Do not link toys."
   }
  ],
  "queued_seasonal": [
@@ -3154,7 +3186,9 @@
    "keyword": "birthday dinosaur shirt",
    "volume": 390,
    "sd": 28,
-   "cpc": 0.59
+   "cpc": 0.59,
+   "status": "published",
+   "note": "Published 2026-11-08 (Day 49) as 'dinosaur birthday shirt'. Re-pulled 2026-12-24: 390/mo SD 28 $0.64. Status fixed 2026-12-24 (was stale)."
   },
   {
    "keyword": "ladies dinosaur shirt",

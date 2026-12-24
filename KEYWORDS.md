@@ -1273,17 +1273,37 @@ Ubersuggest figure that justified it.
   kids-dinosaur-apparel, all ACTIVE 2026-12-23. Links indominus-rex-vs-t-rex, t-rex-vs-spinosaurus, Spinosaurus fact file.
   **LIVE:** https://jurassicapparel.com/blogs/blog/spinosaurus-vs-indominus-rex
 
+- ✅ Published (2026-12-24) **dinosaur easter basket** — **880/mo** | **SD 23** | $0.23 CPC | Transactional
+  (`keyword_overview`, locId 2840, 2026-12-24; unchanged from 12-23). Curve: Nov 2025 50, Dec 40, Jan 260, **Feb 1,600**,
+  **Mar 6,600 (peak)**, Apr 1,900, May–Oct 50–90, Nov 880. Easter 2027 is Sun Mar 28; ~6 weeks ahead of the Feb ramp.
+  Secondaries: `easter dinosaur` 480/mo SD 27 $0.09 (Feb 590, **Mar 2,400**, Apr 1,300); `dinosaur easter basket ideas`
+  50/mo SD 30 (Mar 390).
+  → `content/articles/2026-12-24-dinosaur-easter-basket.md` (slug `dinosaur-easter-basket`, ~1,500 words). Basket-filler
+  guide by age (baby / 2–5 / 6–10 / teens & grown-ups), anchor + fillers rule, quick table, plastic-egg fillers, order
+  timing (lead time read from the mug listing), 6-question FAQ. Sells Just Hatched bodysuit + bib, Dino Valley puzzle
+  with tin, Neon Bambiraptor sticker, Hatching Dino Eggs printable, T-Rex Fracture kids shirt, Dinosaur Egg mug +
+  dinosaur-stickers, dinosaur-puzzles, dinosaur-socks, kids-dinosaur-apparel, dinosaur-mugs, all ACTIVE 2026-12-24.
+  `toys` not linked (0/30 ACTIVE). Links dinosaur-puzzles and dinosaur-stocking-stuffers posts.
+
 ## 🎯 NEXT UP
 
-- 🎯 **Day 95 (Thu 2026-12-24): `dinosaur easter basket`** — **880/mo** | **SD 23** | $0.23 CPC | Transactional
-  (`keyword_overview`, locId 2840, 2026-12-23). Curve: Nov 2025 50, Dec 40, Jan 260, **Feb 1,600**, **Mar 6,600 (peak)**,
-  Apr 1,900, then ~50–90 until Nov 880 (the 880 average is the peak smoothed out). Easter 2027 is Sun Mar 28, so the
-  peak lands in March again. Publishing 12-24 is ~6 weeks ahead of the Feb ramp. That's inside the 4–8 week window
-  and gives the page time to index before the 6,600 month. No live post or repo article mentions Easter (Shopify
-  `title:*Easter*` returned nothing 2026-12-23). We sell no Easter-specific product, so the page is a basket-filler
-  guide: dinosaur-stickers (29 ACTIVE), dinosaur-puzzles (14), dinosaur-socks (35), kids-dinosaur-apparel, plus mugs/totes
-  for grown-up baskets. **Do not link `toys` (0/30 ACTIVE).** Re-verify inventory and run the duplicate check.
-  Backup: none from the matchup cluster. `stegosaurus vs ankylosaurus` (480, SD 28) came up but has been live since 12-06.
+- 🎯 **Day 96 (Fri 2026-12-25): `dinosaur easter eggs`** — **480/mo** | **SD 26** | $0.49 CPC | Informational
+  (`keyword_overview`, locId 2840, 2026-12-24). Curve: Sep 2025 170, Oct 170, Nov 90, Dec 140, Jan 260, **Feb 720**,
+  **Mar 2,900 (peak)**, Apr 1,300, May–Aug 90–140, Sep 480. Same Easter window as Day 95. Distinct intent from the
+  basket page: decorating/dyeing eggs as dinosaur eggs, a dinosaur egg hunt, what fits in a plastic egg. Fold in
+  `dinosaur egg hunt` (210/mo, SD 35, Mar 590, Apr 480). Sells into dinosaur-stickers (2"–3" sizes fit an egg),
+  dinosaur-printables (Hatching Dino Eggs page, coloring 3-pack), Dinosaur Egg mug, Just Hatched baby bodysuit.
+  **Do not link `toys` (0/30 ACTIVE).** Keep the plastic-egg section of `dinosaur-easter-basket` short and link to it
+  rather than duplicating it. Re-verify, and run the Shopify + repo duplicate checks first (`title:*egg*` returned no
+  article 2026-12-24). Backup: none strong. `dinosaur hatching egg` (8,100, SD 31) is a Nov toy term we can't sell;
+  `dinosaur coloring pages` (40,500, SD 28) is blocked by the free-library SERP (BACKLOG #61).
+
+- ✅ **Day 95 (Thu 2026-12-24): `dinosaur easter basket` published** (planned target held, see ✅ Published).
+  Also pulled: `easter dinosaur` 480 SD 27, `dinosaur easter basket ideas` 50 SD 30 (secondaries),
+  `dinosaur easter eggs` 480 SD 26 (tomorrow), `dinosaur egg hunt` 210 SD 35, `dinosaur easter shirt` 50 SD 26 (Mar 320;
+  too small), `dinosaur hatching egg` 8,100 SD 31 (Nov toy peak; no stock), `dinosaur coloring pages` 40,500 SD 28
+  (BACKLOG #61), `birthday dinosaur shirt` 390 SD 28 (**already live since 11-08**; stale in keywords.json's evergreen
+  list), `dinosaur st patricks day shirt` 10, `dinosaur gifts for 5 year olds` 10, `dinosaur baby shower` 0.
 
 - ✅ **Day 94 (Wed 2026-12-23): `spinosaurus vs indominus rex` published** (planned target held, see ✅ Published).
   Also pulled: `indominus rex vs spinosaurus` 480/mo SD 31 (secondary), `dinosaur dress` 880/mo SD 24 (**already owned by
