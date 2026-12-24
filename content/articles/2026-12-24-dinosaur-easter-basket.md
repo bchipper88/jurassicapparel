@@ -2,7 +2,10 @@
 title: "Dinosaur Easter Basket Ideas: What to Put In One, by Age (Baby to Grown-Up)"
 slug: dinosaur-easter-basket
 date: 2026-12-24
-status: draft
+status: published
+live_url: https://jurassicapparel.com/blogs/blog/dinosaur-easter-basket
+shopify_article_id: "gid://shopify/Article/636084420758"
+published_at: 2026-12-24T11:06:38Z
 metrics_source: "Ubersuggest live, locId 2840, verified 2026-12-24"
 target_keyword: "dinosaur easter basket"
 target_volume: 880
@@ -58,7 +61,7 @@ at the end).
 | Who it's for | Anchor gift (the "big" thing) | Fillers | Rough budget |
 |---|---|---|---|
 | **Baby (first Easter)** | A "Just Hatched" bodysuit | A bib, one board book | $25–50 |
-| **Toddler and preschool (2–5)** | A 30- or 110-piece puzzle in a tin | Big vinyl stickers, a coloring page | $35–45 |
+| **Toddler and preschool (2–5)** | A 30- or 110-piece puzzle in a tin | Vinyl stickers, a coloring page | $35–45 |
 | **Big kids (6–10)** | A dinosaur shirt or hoodie | Stickers, a 252-piece puzzle, socks | $40–70 |
 | **Teens and grown-ups** | A mug, tote or tee | Socks, stickers for a laptop or water bottle | $25–60 |
 
@@ -150,8 +153,8 @@ or a sticker for the laptop. Grown-ups don't need much in the basket. They need 
 If your Easter includes a hunt, the egg is a filler too. Standard plastic eggs are small, so most things won't fit,
 but a few do:
 
-- **A 2- or 3-inch sticker, folded once.** Several designs come as small as 2 inches square, which fits in a standard
-  egg.
+- **A 2- or 3-inch sticker.** Several designs come as small as 2 inches square, small enough to lie flat in a
+  standard egg.
 - **A rolled coloring page**, printed at half size.
 - **A note** saying "the big one is in the laundry basket," for an egg that leads to the anchor gift.
 
@@ -180,7 +183,7 @@ No. We don't sell pre-made baskets or plastic eggs, just what goes in them: stic
 and printables.
 
 **Is a dinosaur Easter basket OK for a baby?**
-Yes, if you stick to things they can wear or chew safely: a bodysuit, a bib, a soft book. Skip candy and small parts.
+Yes, if you stick to things that are safe in a baby's hands: a bodysuit, a bib, a soft book. Skip candy and small parts.
 
 **What fits inside a plastic Easter egg?**
 Small stickers (2–3 inches), a rolled-up half-size coloring page, or a note that leads to a bigger present.
