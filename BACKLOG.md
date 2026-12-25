@@ -1858,3 +1858,14 @@ The first two are live, indexed pages a shopper can land on and not buy. If they
 probably the same as the rest of the catalog's POD lines (inventory not tracked, or stock set like the 9,999-per-variant
 items). If they're discontinued, draft them. The third looks fine to shoppers but its inventory record disagrees with
 itself, so it's worth a look at the same time. **Owner action** (product edits are gated). Not linked from any article.
+
+## 85. Hidden `dinosaur-eggs` draft in the `blog` blog, not tracked in this repo 🟢 LOW — content — added 2026-12-25
+
+Found during Day 96's duplicate check (`articles(query: "title:*egg*")`, 2026-12-25): **Dinosaur Eggs: What Fossil Eggs
+Tell Us About How Dinosaurs Started Life** (`gid://shopify/Article/635995160726`, handle `dinosaur-eggs`, author Jurassic
+Apparel, created 2026-12-14, `isPublished: false`). Nothing in `content/articles/` or `git log` matches it, so it didn't
+come from this routine. Its summary covers fossil eggs (the 1923 Gobi find, egg size, shell color, Maiasaura nesting)
+and ends with "easy dinosaur egg activities for kids." Day 96's `dinosaur-easter-eggs` page is Easter decorating and egg
+hunts, so the overlap is small and the handles differ. **Owner question:** is this a draft you're holding on purpose, or
+should it go live (it would be a natural internal link from the Easter eggs page)? I haven't touched it. Publishing or
+editing an existing article is outside standing approval.

@@ -3043,21 +3043,46 @@
    ],
    "live_url": "https://jurassicapparel.com/blogs/blog/dinosaur-easter-basket",
    "shopify_article_id": "gid://shopify/Article/636084420758"
-  }
- ],
- "next_up": [
+  },
   {
    "keyword": "dinosaur easter eggs",
    "volume": 480,
    "sd": 26,
    "cpc": 0.49,
    "intent": "Informational",
-   "verified": "2026-12-24",
-   "status": "next_up",
+   "verified": "2026-12-25",
+   "status": "published",
    "seasonality": "Sep 2025 170, Oct 170, Nov 90, Dec 140, Jan 260, Feb 720, Mar 2900, Apr 1300, May-Aug 90-140, Sep 480",
    "peak_volume": 2900,
    "peak_month": "202603",
-   "note": "next_up for Day 96 (Fri 2026-12-25). Egg decorating / dino egg hunt / egg fillers. Fold in 'dinosaur egg hunt' 210 SD 35. Link to dinosaur-easter-basket, don't duplicate its egg-filler section. Do not link toys."
+   "note": "Day 96. Six decorating methods + dinosaur egg hunt by age. Sells Hatching Dino Eggs printable, coloring 3-pack, Baby Dino sticker, Freshly Hatched bodysuit, Dinosaur Egg mug (ACTIVE 2026-12-25). toys not linked.",
+   "date": "2026-12-25",
+   "slug": "dinosaur-easter-eggs",
+   "source": "keyword_overview",
+   "secondary": [
+    {
+     "keyword": "dinosaur egg hunt",
+     "volume": 210,
+     "sd": 35,
+     "cpc": 0.45,
+     "note": "verified 2026-12-25; Mar 590, Apr 480"
+    }
+   ]
+  }
+ ],
+ "next_up": [
+  {
+   "keyword": "baryonyx vs spinosaurus",
+   "volume": 320,
+   "sd": 31,
+   "cpc": 0,
+   "intent": "Informational",
+   "verified": "2026-12-25",
+   "status": "next_up",
+   "seasonality": "Nov 2025 260, Dec 320, Jan 210, Feb 320, Mar 390, Apr 320, May-Jun 260, Jul 390, Aug 320, Sep 260, Oct-Nov 320",
+   "peak_volume": 390,
+   "peak_month": "202603",
+   "note": "next_up for Day 97 (Sat 2026-12-26). SD 31 stretch. Baryonyx shirt + hoodie ACTIVE; re-check Spinosaurus stock. Link t-rex-vs-spinosaurus, spinosaurus-vs-giganotosaurus, dinosaur-facts/baryonyx."
   }
  ],
  "queued_seasonal": [
@@ -4537,6 +4562,74 @@
    "cpc": 0.27,
    "peak": "Jan-Feb 260",
    "note": "too small"
+  }
+ ],
+ "pulled_2026_12_25": [
+  {
+   "keyword": "dinosaur easter eggs",
+   "volume": 480,
+   "sd": 26,
+   "cpc": 0.49
+  },
+  {
+   "keyword": "dinosaur egg hunt",
+   "volume": 210,
+   "sd": 35,
+   "cpc": 0.45
+  },
+  {
+   "keyword": "easter dinosaur",
+   "volume": 480,
+   "sd": 27,
+   "cpc": 0.09
+  },
+  {
+   "keyword": "dinosaur nursery",
+   "volume": 720,
+   "sd": 27,
+   "cpc": 0.49,
+   "note": "covered by live dinosaur-nursery-decor"
+  },
+  {
+   "keyword": "dinosaur wall art",
+   "volume": 480,
+   "sd": 22,
+   "cpc": 0.98,
+   "note": "live since 2026-10-19"
+  },
+  {
+   "keyword": "dinosaur room decor",
+   "volume": 1000,
+   "sd": 27,
+   "cpc": 0.65,
+   "note": "live since 2026-10-20"
+  },
+  {
+   "keyword": "dinosaur valentine cards",
+   "volume": 720,
+   "sd": 24,
+   "cpc": 0.17,
+   "note": "covered by live dinosaur-valentines-cards (12-19)"
+  },
+  {
+   "keyword": "carnotaurus vs t rex",
+   "volume": 1000,
+   "sd": 45,
+   "cpc": 0,
+   "note": "skip: SD 45"
+  },
+  {
+   "keyword": "baryonyx vs spinosaurus",
+   "volume": 320,
+   "sd": 31,
+   "cpc": 0
+  },
+  {
+   "keyword": "mosasaurus vs t rex",
+   "volume": 260,
+   "sd": 32,
+   "cpc": 0,
+   "note": "no marine-reptile stock (#83)"
   }
  ]
 }

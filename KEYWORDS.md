@@ -1286,18 +1286,32 @@ Ubersuggest figure that justified it.
   `toys` not linked (0/30 ACTIVE). Links dinosaur-puzzles and dinosaur-stocking-stuffers posts.
   **LIVE:** https://jurassicapparel.com/blogs/blog/dinosaur-easter-basket
 
+- ✅ Published (2026-12-25) **dinosaur easter eggs** — **480/mo** | **Feb 720 · Mar 2,900 (peak) · Apr 1,300**, Jan 260,
+  floor 90–170 | **SD 26** | $0.49 CPC | Informational | Day 96. Re-verified 2026-12-25 (`keyword_overview`, locId 2840),
+  unchanged from 12-24. Secondary: `dinosaur egg hunt` 210/mo SD 35 $0.45 (Mar 590, Apr 480). Easter 2027 is Mar 28.
+  → `content/articles/2026-12-25-dinosaur-easter-eggs.md` (slug `dinosaur-easter-eggs`, ~1,900 words). Six decorating
+  methods (speckled, dino-skin scales, onion-skin fossil, cracked "hatching" plastic eggs, volcano, nest display) with a
+  quick table and a food-safety note, then a dinosaur egg hunt (species-and-color rule, hatched eggs, golden egg, clues,
+  by age). Short filler section links the basket page instead of repeating it. Sells Hatching Dino Eggs printable,
+  coloring 3-pack, Baby Dino watercolor sticker, Freshly Hatched bodysuit, Dinosaur Egg mug + dinosaur-printables (11
+  live), dinosaur-stickers (29 live). `toys` not linked. Links dinosaur-easter-basket and dinosaur-scavenger-hunt posts.
+
 ## 🎯 NEXT UP
 
-- 🎯 **Day 96 (Fri 2026-12-25): `dinosaur easter eggs`** — **480/mo** | **SD 26** | $0.49 CPC | Informational
-  (`keyword_overview`, locId 2840, 2026-12-24). Curve: Sep 2025 170, Oct 170, Nov 90, Dec 140, Jan 260, **Feb 720**,
-  **Mar 2,900 (peak)**, Apr 1,300, May–Aug 90–140, Sep 480. Same Easter window as Day 95. Distinct intent from the
-  basket page: decorating/dyeing eggs as dinosaur eggs, a dinosaur egg hunt, what fits in a plastic egg. Fold in
-  `dinosaur egg hunt` (210/mo, SD 35, Mar 590, Apr 480). Sells into dinosaur-stickers (2"–3" sizes fit an egg),
-  dinosaur-printables (Hatching Dino Eggs page, coloring 3-pack), Dinosaur Egg mug, Just Hatched baby bodysuit.
-  **Do not link `toys` (0/30 ACTIVE).** Keep the plastic-egg section of `dinosaur-easter-basket` short and link to it
-  rather than duplicating it. Re-verify, and run the Shopify + repo duplicate checks first (`title:*egg*` returned no
-  article 2026-12-24). Backup: none strong. `dinosaur hatching egg` (8,100, SD 31) is a Nov toy term we can't sell;
-  `dinosaur coloring pages` (40,500, SD 28) is blocked by the free-library SERP (BACKLOG #61).
+- 🎯 **Day 97 (Sat 2026-12-26): `baryonyx vs spinosaurus`** — **320/mo** | **SD 31 (stretch)** | $0 CPC | Informational
+  (`keyword_overview`, locId 2840, 2026-12-25). Flat curve 210–390 (Mar 390, Jul 390); no deadline. Both spinosaurids, so
+  the page is "close cousins compared": size, snout, diet, Early Cretaceous England vs Mid-Cretaceous North Africa, and
+  why they never met. Matchup SD-31 pages have shipped fine (Day 94). Sells the Baryonyx adult shirt and hoodie (ACTIVE
+  2026-12-25); a `title:*spinosaurus* AND status:active` product search returned nothing, so re-check Spinosaurus stock
+  before promising any. Link the live `t-rex-vs-spinosaurus` and `spinosaurus-vs-giganotosaurus` posts. A published
+  `dinosaur-facts/baryonyx` post exists (different intent: species profile), link it, don't compete. Re-verify and
+  run duplicate checks. Backup: none strong; the Jan 1 monthly opportunity scan has to restock the queue.
+
+- ✅ **Day 96 (Fri 2026-12-25): `dinosaur easter eggs` published** (planned target held, see ✅ Published).
+  Also pulled: `dinosaur egg hunt` 210 SD 35 (secondary), `easter dinosaur` 480 SD 27 (unchanged), `dinosaur nursery`
+  720 SD 27, `dinosaur wall art` 480 SD 22, `dinosaur room decor` 1,000 SD 27, `dinosaur valentine cards` 720 SD 24
+  (**all four already live**, Oct 19–22 and Dec 19), `carnotaurus vs t rex` 1,000 **SD 45** (skip),
+  `mosasaurus vs t rex` 260 SD 32 (no marine-reptile stock, #83), `baryonyx vs spinosaurus` 320 SD 31 (tomorrow).
 
 - ✅ **Day 95 (Thu 2026-12-24): `dinosaur easter basket` published** (planned target held, see ✅ Published).
   Also pulled: `easter dinosaur` 480 SD 27, `dinosaur easter basket ideas` 50 SD 30 (secondaries),
