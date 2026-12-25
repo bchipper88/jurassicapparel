@@ -2,7 +2,10 @@
 title: "Dinosaur Easter Eggs: 6 Ways to Decorate Them, Plus How to Run a Dino Egg Hunt"
 slug: dinosaur-easter-eggs
 date: 2026-12-25
-status: draft
+status: published
+live_url: https://jurassicapparel.com/blogs/blog/dinosaur-easter-eggs
+shopify_article_id: "gid://shopify/Article/636088778902"
+published_at: 2026-12-25T11:06:12Z
 metrics_source: "Ubersuggest live, locId 2840, verified 2026-12-25"
 target_keyword: "dinosaur easter eggs"
 target_volume: 480
