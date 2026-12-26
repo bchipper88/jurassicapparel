@@ -3070,21 +3070,46 @@
    ],
    "live_url": "https://jurassicapparel.com/blogs/blog/dinosaur-easter-eggs",
    "shopify_article_id": "gid://shopify/Article/636088778902"
-  }
- ],
- "next_up": [
+  },
   {
    "keyword": "baryonyx vs spinosaurus",
    "volume": 320,
    "sd": 31,
    "cpc": 0,
    "intent": "Informational",
-   "verified": "2026-12-25",
-   "status": "next_up",
+   "verified": "2026-12-26",
+   "status": "published",
    "seasonality": "Nov 2025 260, Dec 320, Jan 210, Feb 320, Mar 390, Apr 320, May-Jun 260, Jul 390, Aug 320, Sep 260, Oct-Nov 320",
    "peak_volume": 390,
    "peak_month": "202603",
-   "note": "next_up for Day 97 (Sat 2026-12-26). SD 31 stretch. Baryonyx shirt + hoodie ACTIVE; re-check Spinosaurus stock. Link t-rex-vs-spinosaurus, spinosaurus-vs-giganotosaurus, dinosaur-facts/baryonyx."
+   "note": "Day 97. Close cousins compared: table, branches, time/place gap, Baryonyx find and gut contents, Spinosaurus makeovers, bone density, verdict, FAQ. Sells Baryonyx adult shirt + hoodie (ACTIVE 2026-12-26). No Spinosaurus product (BACKLOG #86).",
+   "date": "2026-12-26",
+   "slug": "baryonyx-vs-spinosaurus",
+   "source": "keyword_overview",
+   "secondary": [
+    {
+     "keyword": "spinosaurus vs baryonyx",
+     "volume": 320,
+     "sd": 31,
+     "cpc": 0,
+     "note": "verified 2026-12-26; identical curve"
+    }
+   ]
+  }
+ ],
+ "next_up": [
+  {
+   "keyword": "carnotaurus vs allosaurus",
+   "volume": 1000,
+   "sd": 30,
+   "cpc": 0,
+   "intent": "Informational",
+   "verified": "2026-12-26",
+   "status": "next_up",
+   "seasonality": "Oct 2025 1300, Nov 1300, Dec 1000, Jan-Feb 1000, Mar 1600, Apr 1300, May-Jun 880, Jul-Oct 1000",
+   "peak_volume": 1600,
+   "peak_month": "202603",
+   "note": "next_up for Day 98 (Sun 2026-12-27). Allosaurus adult hoodie ACTIVE; no Carnotaurus product. Link allosaurus-vs-t-rex, stegosaurus-vs-allosaurus, dinosaur-facts/carnotaurus. Backup: allosaurus vs giganotosaurus 320 SD 31."
   }
  ],
  "queued_seasonal": [
@@ -4439,7 +4464,7 @@
    "verified": "2026-10-29"
   }
  ],
- "last_repull": "2026-12-23",
+ "last_repull": "2026-12-26",
  "pulled_2026_12_12": [
   {
    "keyword": "triceratops vs stegosaurus",
@@ -4632,6 +4657,59 @@
    "sd": 32,
    "cpc": 0,
    "note": "no marine-reptile stock (#83)"
+  }
+ ],
+ "pulled_2026_12_26": [
+  {
+   "keyword": "baryonyx vs spinosaurus",
+   "volume": 320,
+   "sd": 31,
+   "cpc": 0
+  },
+  {
+   "keyword": "spinosaurus vs baryonyx",
+   "volume": 320,
+   "sd": 31,
+   "cpc": 0
+  },
+  {
+   "keyword": "carnotaurus vs allosaurus",
+   "volume": 1000,
+   "sd": 30,
+   "cpc": 0
+  },
+  {
+   "keyword": "allosaurus vs giganotosaurus",
+   "volume": 320,
+   "sd": 31,
+   "cpc": 0,
+   "note": "Mar 590; backup"
+  },
+  {
+   "keyword": "raptor vs t rex",
+   "volume": 1300,
+   "sd": 30,
+   "cpc": 0.23,
+   "note": "owned by live velociraptor-vs-t-rex post"
+  },
+  {
+   "keyword": "pachycephalosaurus vs triceratops",
+   "volume": 10,
+   "sd": 13,
+   "cpc": 0
+  },
+  {
+   "keyword": "dinosaur valentine ideas",
+   "volume": 40,
+   "sd": 30,
+   "cpc": 0,
+   "note": "Feb 170"
+  },
+  {
+   "keyword": "dinosaur 100th day of school shirt",
+   "volume": 0,
+   "sd": 4,
+   "cpc": 0
   }
  ]
 }

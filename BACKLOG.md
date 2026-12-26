@@ -1869,3 +1869,13 @@ and ends with "easy dinosaur egg activities for kids." Day 96's `dinosaur-easter
 hunts, so the overlap is small and the handles differ. **Owner question:** is this a draft you're holding on purpose, or
 should it go live (it would be a natural internal link from the Easter eggs page)? I haven't touched it. Publishing or
 editing an existing article is outside standing approval.
+
+## 86. No Spinosaurus product in the catalog 🟡 MEDIUM — merchandising — added 2026-12-26
+
+Product search `title:*spinosaurus* OR title:*baryonyx*` (2026-12-26) returned only the Baryonyx adult shirt and hoodie;
+no product of any status has "Spinosaurus" in the title. Day 96 flagged a possible search-syntax miss; this broader
+query rules that out. The blog now has **five live Spinosaurus matchup pages** (t-rex-vs-spinosaurus,
+spinosaurus-vs-giganotosaurus, spinosaurus-vs-indominus-rex, baryonyx-vs-spinosaurus, plus the river-monster story)
+covering well over 2,000 searches/mo between them (Ubersuggest locId 2840), and each one has to sell a different
+species. **Owner question:** add a Spinosaurus design to the adult shirt/hoodie line (same template as the Baryonyx and
+Allosaurus pieces)? Creating products is outside standing approval.

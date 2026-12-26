@@ -1297,16 +1297,33 @@ Ubersuggest figure that justified it.
   live), dinosaur-stickers (29 live). `toys` not linked. Links dinosaur-easter-basket and dinosaur-scavenger-hunt posts.
   **LIVE:** https://jurassicapparel.com/blogs/blog/dinosaur-easter-eggs
 
+- ✅ **2026-12-26 — `baryonyx vs spinosaurus`** — **320/mo** | flat 210–390 (Mar/Jul 390) | **SD 31** | $0 CPC |
+  Informational | Day 97. Re-verified 2026-12-26 (`keyword_overview`, locId 2840), unchanged from 12-25. Secondary:
+  `spinosaurus vs baryonyx` 320/mo SD 31 $0 (identical curve).
+  → `content/articles/2026-12-26-baryonyx-vs-spinosaurus.md` (slug `baryonyx-vs-spinosaurus`, ~1,980 words). Close
+  cousins compared: at-a-glance table, baryonychine vs spinosaurine branches, ~25–30 Myr and two landmasses apart, the
+  1983 Smokejacks find and gut contents (fish + juvenile Iguanodon), the Spinosaurus makeovers, Fabbri 2022 bone density,
+  verdict (Spinosaurus on size), movies, how to tell them apart, 6-question FAQ. Sells Baryonyx adult shirt (XS–4XL) and
+  hoodie (S–5XL) + dinosaur-shirts, dinosaur-hoodie, kids-dinosaur-apparel. **No Spinosaurus product exists** (BACKLOG #86).
+  Links dinosaur-facts/baryonyx, /spinosaurus, /suchomimus, the Spinosaurus story, t-rex-vs-spinosaurus,
+  spinosaurus-vs-giganotosaurus.
+  **LIVE:** (pending)
+
 ## 🎯 NEXT UP
 
-- 🎯 **Day 97 (Sat 2026-12-26): `baryonyx vs spinosaurus`** — **320/mo** | **SD 31 (stretch)** | $0 CPC | Informational
-  (`keyword_overview`, locId 2840, 2026-12-25). Flat curve 210–390 (Mar 390, Jul 390); no deadline. Both spinosaurids, so
-  the page is "close cousins compared": size, snout, diet, Early Cretaceous England vs Mid-Cretaceous North Africa, and
-  why they never met. Matchup SD-31 pages have shipped fine (Day 94). Sells the Baryonyx adult shirt and hoodie (ACTIVE
-  2026-12-25); a `title:*spinosaurus* AND status:active` product search returned nothing, so re-check Spinosaurus stock
-  before promising any. Link the live `t-rex-vs-spinosaurus` and `spinosaurus-vs-giganotosaurus` posts. A published
-  `dinosaur-facts/baryonyx` post exists (different intent: species profile), link it, don't compete. Re-verify and
-  run duplicate checks. Backup: none strong; the Jan 1 monthly opportunity scan has to restock the queue.
+- 🎯 **Day 98 (Sun 2026-12-27): `carnotaurus vs allosaurus`** — **1,000/mo** | **SD 30** | $0 CPC | Informational
+  (`keyword_overview`, locId 2840, 2026-12-26). Steady 880–1,300 with a Mar 1,600 peak; no deadline. Different families
+  and eras: Late Jurassic North America vs Late Cretaceous Argentina (~80 Myr apart). Horns, tiny arms, speed vs
+  Allosaurus's hatchet bite. Sells the Allosaurus adult hoodie (ACTIVE 2026-12-26); no Carnotaurus product found. Link
+  live `allosaurus-vs-t-rex`, `stegosaurus-vs-allosaurus`, `dinosaur-facts/carnotaurus` (profile, don't compete) and
+  `dinosaur-facts/allosaurus-king-of-the-jurassic-predators`. Duplicate check 2026-12-26: no matchup post exists.
+  Backup: `allosaurus vs giganotosaurus` 320 SD 31 (Mar 590).
+
+- ✅ **Day 97 (Sat 2026-12-26): `baryonyx vs spinosaurus` published** (planned target held, see ✅ Published).
+  Also pulled: `spinosaurus vs baryonyx` 320 SD 31 (secondary), `carnotaurus vs allosaurus` 1,000 SD 30 (tomorrow),
+  `allosaurus vs giganotosaurus` 320 SD 31 (backup), `raptor vs t rex` 1,300 SD 30 (**owned by the live
+  velociraptor-vs-t-rex post**; rescue/secondary check, not a new page), `pachycephalosaurus vs triceratops` 10,
+  `dinosaur valentine ideas` 40 (Feb 170), `dinosaur 100th day of school shirt` 0.
 
 - ✅ **Day 96 (Fri 2026-12-25): `dinosaur easter eggs` published** (planned target held, see ✅ Published).
   Also pulled: `dinosaur egg hunt` 210 SD 35 (secondary), `easter dinosaur` 480 SD 27 (unchanged), `dinosaur nursery`
