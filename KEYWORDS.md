@@ -1307,7 +1307,7 @@ Ubersuggest figure that justified it.
   hoodie (S–5XL) + dinosaur-shirts, dinosaur-hoodie, kids-dinosaur-apparel. **No Spinosaurus product exists** (BACKLOG #86).
   Links dinosaur-facts/baryonyx, /spinosaurus, /suchomimus, the Spinosaurus story, t-rex-vs-spinosaurus,
   spinosaurus-vs-giganotosaurus.
-  **LIVE:** (pending)
+  **LIVE:** https://jurassicapparel.com/blogs/blog/baryonyx-vs-spinosaurus
 
 ## 🎯 NEXT UP
 

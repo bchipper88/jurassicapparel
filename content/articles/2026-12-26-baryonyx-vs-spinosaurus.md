@@ -2,7 +2,10 @@
 title: "Baryonyx vs Spinosaurus: Two Fish-Eating Cousins, Compared"
 slug: baryonyx-vs-spinosaurus
 date: 2026-12-26
-status: draft
+status: published
+live_url: https://jurassicapparel.com/blogs/blog/baryonyx-vs-spinosaurus
+shopify_article_id: "gid://shopify/Article/636095496342"
+published_at: 2026-12-26T11:06:21Z
 metrics_source: "Ubersuggest live, locId 2840, verified 2026-12-26"
 target_keyword: "baryonyx vs spinosaurus"
 target_volume: 320
