@@ -2,7 +2,10 @@
 title: "Carnotaurus vs Allosaurus: Horns and Speed vs the Hatchet Bite"
 slug: carnotaurus-vs-allosaurus
 date: 2026-12-27
-status: draft
+status: published
+live_url: https://jurassicapparel.com/blogs/blog/carnotaurus-vs-allosaurus
+shopify_article_id: "gid://shopify/Article/636100149398"
+published_at: 2026-12-27T11:06:24Z
 metrics_source: "Ubersuggest live, locId 2840, verified 2026-12-27"
 target_keyword: "carnotaurus vs allosaurus"
 target_volume: 1000

@@ -1319,6 +1319,7 @@ Ubersuggest figure that justified it.
   Allosaurus adult hoodie (S–3XL, 10 colors) + dinosaur-hoodie, dinosaur-shirts, kids-dinosaur-apparel. **No Carnotaurus
   product exists.** Links dinosaur-facts/carnotaurus, /allosaurus-king-of-the-jurassic-predators, /ceratosaurus,
   morrison-formation, stegosaurus-vs-allosaurus, allosaurus-vs-t-rex.
+  **LIVE:** https://jurassicapparel.com/blogs/blog/carnotaurus-vs-allosaurus
 
 ## 🎯 NEXT UP
 
