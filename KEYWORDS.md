@@ -1308,16 +1308,31 @@ Ubersuggest figure that justified it.
   Links dinosaur-facts/baryonyx, /spinosaurus, /suchomimus, the Spinosaurus story, t-rex-vs-spinosaurus,
   spinosaurus-vs-giganotosaurus.
   **LIVE:** https://jurassicapparel.com/blogs/blog/baryonyx-vs-spinosaurus
+- ✅ **2026-12-27 — `carnotaurus vs allosaurus`** — **1,000/mo** | steady 880–1,300 (Mar 1,600) | **SD 30** | $0 CPC |
+  Informational | Day 98. Re-verified 2026-12-27 (`keyword_overview`, locId 2840), unchanged from 12-26. Secondary:
+  `allosaurus vs carnotaurus` 1,000/mo SD 31 $0 (identical curve); `carnotaurus size` 2,400/mo SD 25 $0.16 (answered in
+  table + FAQ; natural owner is the dinosaur-facts/carnotaurus profile, BACKLOG #87).
+  → `content/articles/2026-12-27-carnotaurus-vs-allosaurus.md` (slug `carnotaurus-vs-allosaurus`, ~1,800 words).
+  At-a-glance table, abelisaurid vs allosauroid branches (Ceratosaurus as Allosaurus's real neighbor and Carnotaurus's
+  distant cousin), ~80 Myr apart, Carnotaurus horns/arms/skin/tail-muscle speed, Allosaurus hatchet bite (Rayfield 2001),
+  Big Al, verdict (Allosaurus in a fight, Carnotaurus in a race), films, how to tell apart, 6-question FAQ. Sells the
+  Allosaurus adult hoodie (S–3XL, 10 colors) + dinosaur-hoodie, dinosaur-shirts, kids-dinosaur-apparel. **No Carnotaurus
+  product exists.** Links dinosaur-facts/carnotaurus, /allosaurus-king-of-the-jurassic-predators, /ceratosaurus,
+  morrison-formation, stegosaurus-vs-allosaurus, allosaurus-vs-t-rex.
 
 ## 🎯 NEXT UP
 
-- 🎯 **Day 98 (Sun 2026-12-27): `carnotaurus vs allosaurus`** — **1,000/mo** | **SD 30** | $0 CPC | Informational
-  (`keyword_overview`, locId 2840, 2026-12-26). Steady 880–1,300 with a Mar 1,600 peak; no deadline. Different families
-  and eras: Late Jurassic North America vs Late Cretaceous Argentina (~80 Myr apart). Horns, tiny arms, speed vs
-  Allosaurus's hatchet bite. Sells the Allosaurus adult hoodie (ACTIVE 2026-12-26); no Carnotaurus product found. Link
-  live `allosaurus-vs-t-rex`, `stegosaurus-vs-allosaurus`, `dinosaur-facts/carnotaurus` (profile, don't compete) and
-  `dinosaur-facts/allosaurus-king-of-the-jurassic-predators`. Duplicate check 2026-12-26: no matchup post exists.
-  Backup: `allosaurus vs giganotosaurus` 320 SD 31 (Mar 590).
+- 🎯 **Day 99 (Mon 2026-12-28): `allosaurus vs giganotosaurus`** — **320/mo** | **SD 31** | $0 CPC | Informational
+  (`keyword_overview`, locId 2840, 2026-12-27). Nov 2025 320, Dec 210, Jan 260, Feb 210, **Mar 590**, Apr 390, then
+  210–320; publishing now is ~10 weeks ahead of the March bump. Same allosauroid family, ~50 Myr and two continents
+  apart; Giganotosaurus far bigger. Sells the Allosaurus adult hoodie. Link carnotaurus-vs-allosaurus,
+  giganotosaurus-vs-t-rex, spinosaurus-vs-giganotosaurus, dinosaur-facts/giganotosaurus. Run the duplicate check first.
+  Monday: also run the weekly rank routine.
+
+- ✅ **Day 98 (Sun 2026-12-27): `carnotaurus vs allosaurus` published** (planned target held, see ✅ Published).
+  Also pulled: `allosaurus vs carnotaurus` 1,000 SD 31 (secondary), `carnotaurus size` **2,400 SD 25** (profile rescue
+  candidate, BACKLOG #87), `carnotaurus vs t rex` 1,000 **SD 45** (skip at DA 17), `allosaurus vs giganotosaurus`
+  320 SD 31 (tomorrow).
 
 - ✅ **Day 97 (Sat 2026-12-26): `baryonyx vs spinosaurus` published** (planned target held, see ✅ Published).
   Also pulled: `spinosaurus vs baryonyx` 320 SD 31 (secondary), `carnotaurus vs allosaurus` 1,000 SD 30 (tomorrow),
@@ -1988,3 +2003,7 @@ with little traffic. Re-check them with `page_keywords` before writing any brief
   has **three active pajama products** (two adult pajama-pant designs, one women's pajama
   short), which will not carry a page against retailers showing dozens. Recorded here rather
   than queued so the reasoning survives; revisit if the pajama range grows.
+
+- ⏭️ **carnotaurus vs t rex** — 1,000/mo | Mar 1,300 | **SD 45** | $0 CPC | Informational
+  Skipped 2026-12-27 (`keyword_overview`, locId 2840). SD 45 is past the >40 line at DA 17. The new
+  `carnotaurus-vs-allosaurus` page links the T. rex matchups; revisit if that page ranks.

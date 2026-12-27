@@ -1879,3 +1879,13 @@ spinosaurus-vs-giganotosaurus, spinosaurus-vs-indominus-rex, baryonyx-vs-spinosa
 covering well over 2,000 searches/mo between them (Ubersuggest locId 2840), and each one has to sell a different
 species. **Owner question:** add a Spinosaurus design to the adult shirt/hoodie line (same template as the Baryonyx and
 Allosaurus pieces)? Creating products is outside standing approval.
+
+## 87. The live Carnotaurus fact file has two factual errors, and `carnotaurus size` is 2,400/mo at SD 25 🟢 LOW — blog accuracy / rescue candidate — added 2026-12-27
+
+`/blogs/dinosaur-facts/carnotaurus` (read via Admin API 2026-12-27) says Carnotaurus appeared in **"The Good Dinosaur"**.
+It didn't: the film is Disney's *Dinosaur* (2000). It also calls its habitat "semi-arid… open plains", but the La Colonia
+Formation it comes from is usually read as a coastal or estuarine setting. Its sources are bare homepage links (amnh.org,
+science.org, imdb.com). Meanwhile `carnotaurus size` is **2,400/mo, SD 25, $0.16 CPC** (Ubersuggest `keyword_overview`,
+locId 2840, 2026-12-27; 1,900–2,900 all year). That profile is the natural owner for the term. **Rescue candidate for
+the Jan 1 scan:** fix the two errors, add a sourced size section. Editing a live page is gated, so this needs a brief in
+`content/rescues/` and owner approval. No Carnotaurus product exists either (`title:*carnotaurus*` returned none).
