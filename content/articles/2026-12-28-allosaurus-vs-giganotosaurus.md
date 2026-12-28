@@ -2,7 +2,10 @@
 title: "Allosaurus vs Giganotosaurus: The Jurassic Original and Its Giant Cousin"
 slug: allosaurus-vs-giganotosaurus
 date: 2026-12-28
-status: draft
+status: published
+live_url: https://jurassicapparel.com/blogs/blog/allosaurus-vs-giganotosaurus
+shopify_article_id: "gid://shopify/Article/636105588886"
+published_at: 2026-12-28T11:06:58Z
 metrics_source: "Ubersuggest live, locId 2840, verified 2026-12-28"
 target_keyword: "allosaurus vs giganotosaurus"
 target_volume: 320

@@ -1333,6 +1333,7 @@ Ubersuggest figure that justified it.
   kids-dinosaur-apparel. **No Giganotosaurus product exists** (#81). Links dinosaur-facts/giganotosaurus, /allosaurus-king-
   of-the-jurassic-predators, /acrocanthosaurus-the-high-spined-predator-of-the-cretaceous, /mapusaurus,
   giganotosaurus-vs-t-rex, carnotaurus-vs-allosaurus.
+  **LIVE:** https://jurassicapparel.com/blogs/blog/allosaurus-vs-giganotosaurus
 
 ## 🎯 NEXT UP
 
