@@ -1753,6 +1753,14 @@ purse products, `dinosaur posters` 4 → 27 and `dinosaur blanket` 10 → 27 (bo
 moved off the tag page back to the article, but at 46. **Next step (agent):** the internal-linking briefs narrow to
 **purses, backpacks, posters, blankets**; the others no longer need one.
 
+**Update 2026-12-28 (weekly pull, 12-17 → 12-24 collection):** two new swaps, both away from the collection.
+`dinosaur socks` (880) **6 → 28**, now on the `4th-of-july-stripes-dinosaur-socks` product, and `dinosaur shirts` (2,900)
+**9 → 19**, now on the `t-reps` product. `dinosaur purse` 12 → 33 is still a product page. `dino kidswear` recovered 6 → 4
+on the collection. Average position 8.26 → 11.55. One collection isn't enough to act on, but socks lost the
+collection URL in the same month the socks rewrite brief (`content/rescues/2026-10-02-dinosaur-socks-rewrite.md`) has
+been waiting. **Next step (agent, Jan 1 scan):** if socks and shirts are still on product URLs in the 12-31 collection,
+add **socks and shirts** to the internal-linking briefs.
+
 ## 78. Two live `dinosaur-facts` posts are labeled with the wrong period 🟢 LOW — blog accuracy — added 2026-11-27
 
 Found during the Day 68 Shopify title search for Cretaceous posts:

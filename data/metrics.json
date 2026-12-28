@@ -663,6 +663,48 @@
       },
       "articles_published": 92,
       "notes": "Average position best on record again by the tool's series: 9.27 -> 8.26. But top 3 fell 24 -> 19 and not-ranking rose 8 -> 10, so this is a mixed week, not a clean win. >5-position moves: up: dinosaur sweater 21->11 (Dino Nuggies Christmas sweater, in season), dinosaur shirts 14->9, dinosaur socks 11->6, dinosaur christmas new at 19 (our /blogs/blog/dinosaur-christmas post); down: dino kidswear 1->6 (12,100/mo, kids-dinosaur-apparel), dinosaur outfits for adults 13->19, dinosaur stocking 12->25, dinosaur backpack 20->25; dropped out: dinosaur puzzle (was 35), dadasaurus (was 14), 4th of july dinosaur (was 8). DA reads 14 (was 15); backlinks 3,248 -> 3,473 and ref domains 1,916 -> 2,146. November traffic unchanged at 1,523."
+    },
+    {
+      "date": "2026-12-28",
+      "type": "weekly",
+      "source": "Ubersuggest project_position_info (locId 2840, en, desktop, 2026-12-17..2026-12-28, done=true; old = 2026-12-17 collection, new = 2026-12-24 collection for 82 keywords; 7 with no data; next_update 2026-12-31); domain_overview (locId 2840, 2026-12-28).",
+      "domain_authority": 14,
+      "organic_keywords": 4602,
+      "est_monthly_organic_traffic": 1523,
+      "traffic_month": "202611",
+      "backlinks": 3551,
+      "ref_domains": 2228,
+      "tracked_keywords": 91,
+      "rank_movement": {
+        "up": 26,
+        "down": 25,
+        "unchanged": 40,
+        "_basis": "2026-12-17 vs 2026-12-24 (true week-over-week)"
+      },
+      "tracked_bins": {
+        "top_3": {
+          "old": 19,
+          "new": 18
+        },
+        "top_10": {
+          "old": 31,
+          "new": 32
+        },
+        "top_100": {
+          "old": 28,
+          "new": 29
+        },
+        "not_ranking": {
+          "old": 13,
+          "new": 12
+        }
+      },
+      "average_position": {
+        "2026-12-17": 8.26,
+        "2026-12-24": 11.55
+      },
+      "articles_published": 99,
+      "notes": "Average position 8.26 -> 11.55, the first real slip in weeks; top 3 19 -> 18, top 10 31 -> 32, so the damage is in the tail and in two URL swaps, not the head. >5-position moves: up: dinosaur stocking 25->13, dinosaur puzzle back at 27 (was out); down: dinosaur socks 6->28 (Google swapped to a 4th-of-July socks product page, BACKLOG #77), dinosaur shirts 9->19 (swapped to /products/t-reps, #77), dinosaur purse 12->33, dinosaur sweater 11->18 and dinosaur christmas 19->27 (post-Christmas, expected), triceratops 30->41. Backlinks 3,473 -> 3,551, ref domains 2,146 -> 2,228. No December traffic figure yet."
     }
   ],
   "traffic_history": {
@@ -767,6 +809,14 @@
         "previous_date": "2026-12-14",
         "top_3": 19,
         "note": "Counted from the 2026-12-17 collection (79 keywords; 9 still 12-10). top_3 24 -> 19, 4-10 33 -> 35: dino kidswear 1->6 is the costly slip; gains in shirts, socks, sweater."
+      },
+      {
+        "date": "2026-12-28",
+        "positions_4_10": 32,
+        "previous": 35,
+        "previous_date": "2026-12-21",
+        "top_3": 18,
+        "note": "Counted from the 2026-12-24 collection (82 keywords with data). Socks and shirts URL swaps (#77) and post-Christmas decay on sweater/christmas."
       }
     ]
   },

@@ -1321,14 +1321,34 @@ Ubersuggest figure that justified it.
   morrison-formation, stegosaurus-vs-allosaurus, allosaurus-vs-t-rex.
   **LIVE:** https://jurassicapparel.com/blogs/blog/carnotaurus-vs-allosaurus
 
+- ✅ **2026-12-28 — `allosaurus vs giganotosaurus`** — **320/mo** | Nov 2025 320, Dec 210, Jan 260, Feb 210, **Mar 590**,
+  Apr 390, then 210–320 | **SD 31** | $0 CPC | Informational | Day 99. Re-verified 2026-12-28 (`keyword_overview`,
+  locId 2840), unchanged from 12-27. Secondary: `giganotosaurus vs allosaurus` 320/mo SD 31 $0 (identical curve);
+  `giganotosaurus size` 1,000/mo **SD 43** (answered in table + FAQ, too hard to target alone).
+  → `content/articles/2026-12-28-allosaurus-vs-giganotosaurus.md` (slug `allosaurus-vs-giganotosaurus`, ~1,880 words).
+  Same-family matchup: at-a-glance table, allosaurid vs carcharodontosaurid (cousins, not ancestor/descendant), the
+  carcharodontosaurid giants (Acrocanthosaurus, Carcharodontosaurus, Mapusaurus), Allosaurus hatchet bite, Carolini's
+  1993 find, Meraxes 2022 short arms, ~50 Myr apart, verdict (Giganotosaurus at ~3x the weight), films/TV, how to tell
+  apart, 6-question FAQ. Sells the Allosaurus adult hoodie (S–3XL, 10 colors) + dinosaur-hoodie, dinosaur-shirts,
+  kids-dinosaur-apparel. **No Giganotosaurus product exists** (#81). Links dinosaur-facts/giganotosaurus, /allosaurus-king-
+  of-the-jurassic-predators, /acrocanthosaurus-the-high-spined-predator-of-the-cretaceous, /mapusaurus,
+  giganotosaurus-vs-t-rex, carnotaurus-vs-allosaurus.
+
 ## 🎯 NEXT UP
 
-- 🎯 **Day 99 (Mon 2026-12-28): `allosaurus vs giganotosaurus`** — **320/mo** | **SD 31** | $0 CPC | Informational
-  (`keyword_overview`, locId 2840, 2026-12-27). Nov 2025 320, Dec 210, Jan 260, Feb 210, **Mar 590**, Apr 390, then
-  210–320; publishing now is ~10 weeks ahead of the March bump. Same allosauroid family, ~50 Myr and two continents
-  apart; Giganotosaurus far bigger. Sells the Allosaurus adult hoodie. Link carnotaurus-vs-allosaurus,
-  giganotosaurus-vs-t-rex, spinosaurus-vs-giganotosaurus, dinosaur-facts/giganotosaurus. Run the duplicate check first.
-  Monday: also run the weekly rank routine.
+- 🎯 **Day 100 (Tue 2026-12-29): `carcharodontosaurus vs t rex`** — **880/mo** | **SD 30** | $0 CPC | Informational
+  (`keyword_overview`, locId 2840, 2026-12-28). Nov 2025 880, Dec 880, Jan 720, Feb 880, **Mar 1,300**, Apr–May 880,
+  Jun 720, Jul 590, Aug 720, Sep 880, Oct 1,000, Nov 880. Steady with a March peak. Duplicate check done 2026-12-28:
+  Shopify `title:*carcharodontosaurus*` returned nothing and the repo has no file. Carcharodontosaurid vs tyrannosaurid,
+  North Africa vs North America, ~30 Myr apart. Sells T. rex products (check ACTIVE + inventory first; many T. rex
+  POD items show 0, #51). Link giganotosaurus-vs-t-rex, allosaurus-vs-giganotosaurus, spinosaurus-vs-giganotosaurus.
+  Backups: `giganotosaurus vs carcharodontosaurus` 480 SD 32, `acrocanthosaurus vs t rex` 390 SD 32.
+
+- ✅ **Day 99 (Mon 2026-12-28): `allosaurus vs giganotosaurus` published** (planned target held, see ✅ Published).
+  Also pulled: `giganotosaurus vs allosaurus` 320 SD 31 (secondary), `giganotosaurus size` 1,000 **SD 43** (skip as a
+  standalone), `carcharodontosaurus vs t rex` **880 SD 30** (tomorrow), `giganotosaurus vs carcharodontosaurus` 480 SD 32,
+  `acrocanthosaurus vs t rex` 390 SD 32. Weekly rank routine ran: average position 8.26 → 11.55; socks and shirts lost
+  their collection URLs (#77).
 
 - ✅ **Day 98 (Sun 2026-12-27): `carnotaurus vs allosaurus` published** (planned target held, see ✅ Published).
   Also pulled: `allosaurus vs carnotaurus` 1,000 SD 31 (secondary), `carnotaurus size` **2,400 SD 25** (profile rescue

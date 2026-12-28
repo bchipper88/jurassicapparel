@@ -1,6 +1,6 @@
 {
  "_comment": "Machine-readable mirror of KEYWORDS.md. Figures Ubersuggest, locId 2840. KEYWORDS.md is the human source of truth; keep them in sync.",
- "pulled": "2026-12-27",
+ "pulled": "2026-12-28",
  "loc_id": 2840,
  "published": [
   {
@@ -3131,21 +3131,51 @@
    ],
    "live_url": "https://jurassicapparel.com/blogs/blog/carnotaurus-vs-allosaurus",
    "shopify_article_id": "gid://shopify/Article/636100149398"
-  }
- ],
- "next_up": [
+  },
   {
    "keyword": "allosaurus vs giganotosaurus",
    "volume": 320,
    "sd": 31,
    "cpc": 0,
    "intent": "Informational",
-   "verified": "2026-12-27",
-   "status": "next_up",
+   "verified": "2026-12-28",
+   "status": "published",
    "seasonality": "Nov 2025 320, Dec 210, Jan 260, Feb 210, Mar 590, Apr 390, May 320, Jun-Jul 210, Aug-Sep 260, Oct 210, Nov 320",
    "peak_volume": 590,
    "peak_month": "202603",
-   "note": "next_up for Day 99 (Mon 2026-12-28). Sells Allosaurus adult hoodie. Duplicate check pending. Skip noted: carnotaurus vs t rex 1000 SD 45."
+   "note": "Day 99. Table, allosaurid vs carcharodontosaurid, carcharodontosaurid giants, Allosaurus hatchet bite, Giganotosaurus discovery, Meraxes arms, verdict, FAQ. Sells Allosaurus adult hoodie (ACTIVE 2026-12-28). No Giganotosaurus product (#81).",
+   "date": "2026-12-28",
+   "slug": "allosaurus-vs-giganotosaurus",
+   "source": "keyword_overview",
+   "secondary": [
+    {
+     "keyword": "giganotosaurus vs allosaurus",
+     "volume": 320,
+     "sd": 31,
+     "cpc": 0
+    },
+    {
+     "keyword": "giganotosaurus size",
+     "volume": 1000,
+     "sd": 43,
+     "cpc": 0
+    }
+   ]
+  }
+ ],
+ "next_up": [
+  {
+   "keyword": "carcharodontosaurus vs t rex",
+   "volume": 880,
+   "sd": 30,
+   "cpc": 0,
+   "intent": "Informational",
+   "verified": "2026-12-28",
+   "status": "next_up",
+   "seasonality": "Nov 2025 880, Dec 880, Jan 720, Feb 880, Mar 1300, Apr-May 880, Jun 720, Jul 590, Aug 720, Sep 880, Oct 1000, Nov 880",
+   "peak_volume": 1300,
+   "peak_month": "202603",
+   "note": "next_up for Day 100 (Tue 2026-12-29). Duplicate check done 2026-12-28 (none). Check T. rex product inventory before linking (#51)."
   }
  ],
  "queued_seasonal": [
@@ -4390,6 +4420,15 @@
    "verified": "2026-12-27",
    "status": "skipped",
    "note": "SD 45 > 40 at DA 17. Revisit if carnotaurus-vs-allosaurus ranks."
+  },
+  {
+   "keyword": "giganotosaurus size",
+   "volume": 1000,
+   "sd": 43,
+   "cpc": 0,
+   "verified": "2026-12-28",
+   "status": "skipped",
+   "note": "SD 43 > 40 at DA 17. Answered inside allosaurus-vs-giganotosaurus; natural owner is dinosaur-facts/giganotosaurus (rescue)."
   }
  ],
  "rescue_content": [
@@ -4755,6 +4794,31 @@
    "volume": 0,
    "sd": 4,
    "cpc": 0
+  }
+ ],
+ "pulled_2026_12_28": [
+  {
+   "keyword": "giganotosaurus vs carcharodontosaurus",
+   "volume": 480,
+   "sd": 32,
+   "cpc": 0,
+   "peak": "Dec/Mar-Apr 590",
+   "note": "backup"
+  },
+  {
+   "keyword": "acrocanthosaurus vs t rex",
+   "volume": 390,
+   "sd": 32,
+   "cpc": 0,
+   "peak": "Nov-Dec/Mar-Apr 480",
+   "note": "backup"
+  },
+  {
+   "keyword": "carcharodontosaurus vs t rex",
+   "volume": 880,
+   "sd": 30,
+   "cpc": 0,
+   "note": "next_up"
   }
  ]
 }
