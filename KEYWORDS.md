@@ -1335,15 +1335,34 @@ Ubersuggest figure that justified it.
   giganotosaurus-vs-t-rex, carnotaurus-vs-allosaurus.
   **LIVE:** https://jurassicapparel.com/blogs/blog/allosaurus-vs-giganotosaurus
 
+- ✅ **2026-12-29 — `carcharodontosaurus vs t rex`** — **880/mo** | Nov 2025 880, Dec 880, Jan 720, Feb 880, **Mar 1,300**,
+  Apr–May 880, Jun 720, Jul 590, Aug 720, Sep 880, Oct 1,000, Nov 880 | **SD 30** | $0 CPC | Informational | Day 100.
+  Re-verified 2026-12-29 (`keyword_overview`, locId 2840), unchanged from 12-28. Secondary: `t rex vs carcharodontosaurus`
+  880/mo **SD 26** $0 (same curve); `carcharodontosaurus size` 590/mo SD 36 $0.34 (answered in table + FAQ).
+  → `content/articles/2026-12-29-carcharodontosaurus-vs-t-rex.md` (slug `carcharodontosaurus-vs-t-rex`, ~1,960 words).
+  At-a-glance table, 30 Myr + an ocean apart, the north-to-south family handover (Acrocanthosaurus → tiny Moros → T. rex),
+  the 1925 teeth / Stromer 1931 / skeleton lost in the 1944 Munich bombing / Sereno's 1996 Kem Kem skull / C. iguidensis /
+  Tameryraptor 2025, slicer vs bone-crusher, braincase, verdict (T. rex), how to tell apart, Planet Dinosaur, 6-question
+  FAQ. Sells T-Rex adult + kids shirts, Sunset T-Rex hoodie, T-Rex Sunset poster, Allosaurus adult hoodie + dinosaur-shirts,
+  kids-dinosaur-apparel, dinosaur-hoodie, dinosaur-posters. **No Carcharodontosaurus product exists.** Links dinosaur-facts/
+  carcharodonto-saurus, /acrocanthosaurus-the-high-spined-predator-of-the-cretaceous, giganotosaurus-vs-t-rex,
+  allosaurus-vs-giganotosaurus, spinosaurus-vs-giganotosaurus, t-rex-size, t-rex-teeth, where-did-t-rex-live.
+
 ## 🎯 NEXT UP
 
-- 🎯 **Day 100 (Tue 2026-12-29): `carcharodontosaurus vs t rex`** — **880/mo** | **SD 30** | $0 CPC | Informational
-  (`keyword_overview`, locId 2840, 2026-12-28). Nov 2025 880, Dec 880, Jan 720, Feb 880, **Mar 1,300**, Apr–May 880,
-  Jun 720, Jul 590, Aug 720, Sep 880, Oct 1,000, Nov 880. Steady with a March peak. Duplicate check done 2026-12-28:
-  Shopify `title:*carcharodontosaurus*` returned nothing and the repo has no file. Carcharodontosaurid vs tyrannosaurid,
-  North Africa vs North America, ~30 Myr apart. Sells T. rex products (check ACTIVE + inventory first; many T. rex
-  POD items show 0, #51). Link giganotosaurus-vs-t-rex, allosaurus-vs-giganotosaurus, spinosaurus-vs-giganotosaurus.
-  Backups: `giganotosaurus vs carcharodontosaurus` 480 SD 32, `acrocanthosaurus vs t rex` 390 SD 32.
+- 🎯 **Day 101 (Wed 2026-12-30): `carcharodontosaurus vs spinosaurus`** — **880/mo** | **SD 33** | $0 CPC | Informational
+  (`keyword_overview`, locId 2840, 2026-12-29). Oct 2025 1,000, Nov 1,000, Dec 880, Jan 880, Feb 1,000, **Mar 1,300**,
+  Apr 1,000, May 880, Jun–Sep 720, Oct 880. SD 33 is a stretch at DA 17; the case for it is that this is the one giant-
+  predator matchup that really happened (both in Morocco's Kem Kem beds), so the page can beat "who would win" fluff with
+  the real ecology (Ibrahim et al. 2020, "Stromer's riddle"). Duplicate check 2026-12-29: Shopify `title:*carcharo*`
+  returned only the fact file; repo has no file. **No product for either animal** (#86, #88) — sells T. rex/Allosaurus
+  cousins and collections only. Link spinosaurus-vs-giganotosaurus, carcharodontosaurus-vs-t-rex, baryonyx-vs-spinosaurus.
+  Backups: `giganotosaurus vs carcharodontosaurus` 480 SD 32, `acrocanthosaurus vs t rex` 390 SD 32 (both re-pulled 12-29).
+
+- ✅ **Day 100 (Tue 2026-12-29): `carcharodontosaurus vs t rex` published** (planned target held, see ✅ Published).
+  Also pulled: `t rex vs carcharodontosaurus` 880 SD 26 (secondary), `carcharodontosaurus size` 590 SD 36 (answered in
+  page; too hard alone), `carcharodontosaurus vs spinosaurus` 880 SD 33 (tomorrow), `giganotosaurus vs carcharodontosaurus`
+  480 SD 32, `acrocanthosaurus vs t rex` 390 SD 32. Found errors in the live Carcharodontosaurus fact file (#88).
 
 - ✅ **Day 99 (Mon 2026-12-28): `allosaurus vs giganotosaurus` published** (planned target held, see ✅ Published).
   Also pulled: `giganotosaurus vs allosaurus` 320 SD 31 (secondary), `giganotosaurus size` 1,000 **SD 43** (skip as a

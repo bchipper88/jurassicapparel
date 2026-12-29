@@ -1897,3 +1897,15 @@ science.org, imdb.com). Meanwhile `carnotaurus size` is **2,400/mo, SD 25, $0.16
 locId 2840, 2026-12-27; 1,900–2,900 all year). That profile is the natural owner for the term. **Rescue candidate for
 the Jan 1 scan:** fix the two errors, add a sourced size section. Editing a live page is gated, so this needs a brief in
 `content/rescues/` and owner approval. No Carnotaurus product exists either (`title:*carnotaurus*` returned none).
+
+## 88. The live Carcharodontosaurus fact file has factual errors, and there's no Carcharodontosaurus product 🟢 LOW — blog accuracy / merchandising — added 2026-12-29
+
+`/blogs/dinosaur-facts/carcharodonto-saurus` (read via Admin API 2026-12-29; live since 2024-07-27, AI-written) says the
+fossils "reveal a long neck", credits it with a "lightweight body structure", and says it may have hunted "in packs".
+None of that is supported: carcharodontosaurid necks were short and heavily muscled, the animal weighed 6–8 tonnes, and
+there's no pack-hunting evidence for this genus. Its sources are bare homepage links (amnh.org, britannica.com). The
+handle (`carcharodonto-saurus`) and H1 ("Carcharodonto-saurus") are also hyphenated oddly. `carcharodontosaurus size` is
+590/mo SD 36 (Ubersuggest locId 2840, 2026-12-29). **Rescue candidate for the Jan 1 scan** (gated: brief in
+`content/rescues/`). Separately, `title:*carcharo*` returns no product, while the Carcharodontosaurus matchups now
+total ~2,200/mo (vs T. rex 880, vs Spinosaurus 880, vs Giganotosaurus 480). Same owner question as #86.
+
