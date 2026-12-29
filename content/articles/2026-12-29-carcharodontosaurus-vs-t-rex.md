@@ -2,7 +2,10 @@
 title: "Carcharodontosaurus vs T. rex: The Shark-Toothed Lizard Meets the Tyrant King"
 slug: carcharodontosaurus-vs-t-rex
 date: 2026-12-29
-status: draft
+status: published
+live_url: https://jurassicapparel.com/blogs/blog/carcharodontosaurus-vs-t-rex
+shopify_article_id: "gid://shopify/Article/636113879190"
+published_at: 2026-12-29T11:06:32Z
 metrics_source: "Ubersuggest live, locId 2840, verified 2026-12-29"
 target_keyword: "carcharodontosaurus vs t rex"
 target_volume: 880

@@ -1347,6 +1347,7 @@ Ubersuggest figure that justified it.
   kids-dinosaur-apparel, dinosaur-hoodie, dinosaur-posters. **No Carcharodontosaurus product exists.** Links dinosaur-facts/
   carcharodonto-saurus, /acrocanthosaurus-the-high-spined-predator-of-the-cretaceous, giganotosaurus-vs-t-rex,
   allosaurus-vs-giganotosaurus, spinosaurus-vs-giganotosaurus, t-rex-size, t-rex-teeth, where-did-t-rex-live.
+  **LIVE:** https://jurassicapparel.com/blogs/blog/carcharodontosaurus-vs-t-rex
 
 ## 🎯 NEXT UP
 
