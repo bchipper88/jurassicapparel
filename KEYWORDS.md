@@ -1349,16 +1349,33 @@ Ubersuggest figure that justified it.
   allosaurus-vs-giganotosaurus, spinosaurus-vs-giganotosaurus, t-rex-size, t-rex-teeth, where-did-t-rex-live.
   **LIVE:** https://jurassicapparel.com/blogs/blog/carcharodontosaurus-vs-t-rex
 
+- ✅ **2026-12-30 — `carcharodontosaurus vs spinosaurus`** — **880/mo** | Oct 2025 1,000, Nov 1,000, Dec 880, Jan 880,
+  Feb 1,000, **Mar 1,300**, Apr 1,000, May 880, Jun–Sep 720, Oct 880 | **SD 33** (stretch) | $0 CPC | Informational | Day 101.
+  Re-verified 2026-12-30 (`keyword_overview`, locId 2840), unchanged from 12-29. Secondary: `spinosaurus vs
+  carcharodontosaurus` 880/mo SD 33 $0 (identical curve).
+  → `content/articles/2026-12-30-carcharodontosaurus-vs-spinosaurus.md` (slug `carcharodontosaurus-vs-spinosaurus`, ~1,920
+  words). The one giant-predator pair that really coexisted: at-a-glance table, same Kem Kem rocks / same Stromer / both
+  lost in 1944 (plus the river-mixing caveat), "Stromer's riddle" (Ibrahim et al. 2020 ZooKeys), tooth isotopes showing
+  the diet split (Amiot 2010, Hassler 2018), swim-vs-wade debate (Ibrahim 2020, Fabbri 2022, Sereno 2022), verdict (land:
+  Carcharodontosaurus; water: Spinosaurus; real life: they avoided each other), how to tell apart, 6-question FAQ. Sells
+  Allosaurus adult hoodie, T-Rex adult + kids shirts, T-Rex Sunset poster + dinosaur-shirts, kids-dinosaur-apparel,
+  dinosaur-hoodie, dinosaur-posters. **No product for either animal** (#86, #88). Links dinosaur-facts/carcharodonto-saurus,
+  dinosaur-facts/spinosaurus, carcharodontosaurus-vs-t-rex, spinosaurus-vs-giganotosaurus, baryonyx-vs-spinosaurus,
+  t-rex-vs-spinosaurus.
+
 ## 🎯 NEXT UP
 
-- 🎯 **Day 101 (Wed 2026-12-30): `carcharodontosaurus vs spinosaurus`** — **880/mo** | **SD 33** | $0 CPC | Informational
-  (`keyword_overview`, locId 2840, 2026-12-29). Oct 2025 1,000, Nov 1,000, Dec 880, Jan 880, Feb 1,000, **Mar 1,300**,
-  Apr 1,000, May 880, Jun–Sep 720, Oct 880. SD 33 is a stretch at DA 17; the case for it is that this is the one giant-
-  predator matchup that really happened (both in Morocco's Kem Kem beds), so the page can beat "who would win" fluff with
-  the real ecology (Ibrahim et al. 2020, "Stromer's riddle"). Duplicate check 2026-12-29: Shopify `title:*carcharo*`
-  returned only the fact file; repo has no file. **No product for either animal** (#86, #88) — sells T. rex/Allosaurus
-  cousins and collections only. Link spinosaurus-vs-giganotosaurus, carcharodontosaurus-vs-t-rex, baryonyx-vs-spinosaurus.
-  Backups: `giganotosaurus vs carcharodontosaurus` 480 SD 32, `acrocanthosaurus vs t rex` 390 SD 32 (both re-pulled 12-29).
+- 🎯 **Day 102 (Thu 2026-12-31): `carcharodontosaurus vs giganotosaurus`** — **480/mo** | **SD 30** | $0 CPC | Informational
+  (`keyword_overview`, locId 2840, 2026-12-30). Nov 2025 480, **Dec 590**, Jan–Feb 480, **Mar–Apr 590**, May 480, Jun–Jul
+  390, Aug–Nov 480. Flat, winnable. Secondary: `giganotosaurus vs carcharodontosaurus` 480/mo SD 32 (same curve). The two
+  closest cousins in the family, near-identical in size, on either side of a newly opened South Atlantic; completes the
+  carcharodontosaurid cluster (six pages). Duplicate check 2026-12-30: Shopify `title:*giganoto*` returned the fact file
+  and three matchups, none this pair; repo has no file. **No product for either animal** (#81, #88) — sells Allosaurus
+  hoodie + collections. Backup: `acrocanthosaurus vs t rex` 390 SD 32 (re-pulled 12-30).
+
+- ✅ **Day 101 (Wed 2026-12-30): `carcharodontosaurus vs spinosaurus` published** (planned target held, see ✅ Published).
+  Also pulled: `spinosaurus vs carcharodontosaurus` 880 SD 33 (secondary), `carcharodontosaurus vs giganotosaurus` **480
+  SD 30** (tomorrow), `giganotosaurus vs carcharodontosaurus` 480 SD 32, `acrocanthosaurus vs t rex` 390 SD 32.
 
 - ✅ **Day 100 (Tue 2026-12-29): `carcharodontosaurus vs t rex` published** (planned target held, see ✅ Published).
   Also pulled: `t rex vs carcharodontosaurus` 880 SD 26 (secondary), `carcharodontosaurus size` 590 SD 36 (answered in

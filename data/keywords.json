@@ -3195,21 +3195,45 @@
    ],
    "live_url": "https://jurassicapparel.com/blogs/blog/carcharodontosaurus-vs-t-rex",
    "shopify_article_id": "gid://shopify/Article/636113879190"
-  }
- ],
- "next_up": [
+  },
   {
    "keyword": "carcharodontosaurus vs spinosaurus",
    "volume": 880,
    "sd": 33,
    "cpc": 0,
    "intent": "Informational",
-   "verified": "2026-12-29",
-   "status": "next_up",
+   "verified": "2026-12-30",
+   "status": "published",
    "seasonality": "Oct 2025 1000, Nov 1000, Dec 880, Jan 880, Feb 1000, Mar 1300, Apr 1000, May 880, Jun-Sep 720, Oct 880",
    "peak_volume": 1300,
    "peak_month": "202603",
-   "note": "next_up for Day 101 (Wed 2026-12-30). SD 33 stretch; real coexisting pair (Kem Kem). Duplicate check done 2026-12-29 (none). No product for either animal (#86, #88)."
+   "note": "Day 101. Real Kem Kem neighbors: table, same rocks/same Stromer/1944, Stromer's riddle, tooth isotopes show diet split (Amiot 2010, Hassler 2018), swim-vs-wade debate, verdict land=Carcharodontosaurus / water=Spinosaurus, FAQ. Sells T. rex shirts/poster + Allosaurus hoodie. No product for either animal (#86, #88).",
+   "date": "2026-12-30",
+   "slug": "carcharodontosaurus-vs-spinosaurus",
+   "source": "keyword_overview",
+   "secondary": [
+    {
+     "keyword": "spinosaurus vs carcharodontosaurus",
+     "volume": 880,
+     "sd": 33,
+     "cpc": 0
+    }
+   ]
+  }
+ ],
+ "next_up": [
+  {
+   "keyword": "carcharodontosaurus vs giganotosaurus",
+   "volume": 480,
+   "sd": 30,
+   "cpc": 0,
+   "intent": "Informational",
+   "verified": "2026-12-30",
+   "status": "next_up",
+   "seasonality": "Nov 2025 480, Dec 590, Jan-Feb 480, Mar-Apr 590, May 480, Jun-Jul 390, Aug-Nov 480",
+   "peak_volume": 590,
+   "peak_month": "202603",
+   "note": "next_up for Day 102 (Thu 2026-12-31). SD 30 winnable; reverse order 'giganotosaurus vs carcharodontosaurus' 480 SD 32 as secondary. Closest-cousin pair, completes the carcharodontosaurid cluster. Duplicate check 2026-12-30: Shopify title:*giganoto* has no such page; repo has no file."
   }
  ],
  "queued_seasonal": [
@@ -4892,6 +4916,46 @@
    "cpc": 0,
    "peak": "Dec/Mar-Apr 590",
    "note": "backup"
+  },
+  {
+   "keyword": "acrocanthosaurus vs t rex",
+   "volume": 390,
+   "sd": 32,
+   "cpc": 0,
+   "peak": "Nov-Dec/Mar-Apr 480",
+   "note": "backup"
+  }
+ ],
+ "pulled_2026_12_30": [
+  {
+   "keyword": "carcharodontosaurus vs spinosaurus",
+   "volume": 880,
+   "sd": 33,
+   "cpc": 0,
+   "note": "published Day 101"
+  },
+  {
+   "keyword": "spinosaurus vs carcharodontosaurus",
+   "volume": 880,
+   "sd": 33,
+   "cpc": 0,
+   "note": "secondary"
+  },
+  {
+   "keyword": "carcharodontosaurus vs giganotosaurus",
+   "volume": 480,
+   "sd": 30,
+   "cpc": 0,
+   "peak": "Dec/Mar-Apr 590",
+   "note": "next_up"
+  },
+  {
+   "keyword": "giganotosaurus vs carcharodontosaurus",
+   "volume": 480,
+   "sd": 32,
+   "cpc": 0,
+   "peak": "Dec/Mar-Apr 590",
+   "note": "secondary for tomorrow"
   },
   {
    "keyword": "acrocanthosaurus vs t rex",
