@@ -1362,6 +1362,7 @@ Ubersuggest figure that justified it.
   dinosaur-hoodie, dinosaur-posters. **No product for either animal** (#86, #88). Links dinosaur-facts/carcharodonto-saurus,
   dinosaur-facts/spinosaurus, carcharodontosaurus-vs-t-rex, spinosaurus-vs-giganotosaurus, baryonyx-vs-spinosaurus,
   t-rex-vs-spinosaurus.
+  **LIVE:** https://jurassicapparel.com/blogs/blog/carcharodontosaurus-vs-spinosaurus
 
 ## 🎯 NEXT UP
 

@@ -2,7 +2,10 @@
 title: "Carcharodontosaurus vs Spinosaurus: The Giant-Predator Matchup That Really Happened"
 slug: carcharodontosaurus-vs-spinosaurus
 date: 2026-12-30
-status: draft
+status: published
+live_url: https://jurassicapparel.com/blogs/blog/carcharodontosaurus-vs-spinosaurus
+shopify_article_id: "gid://shopify/Article/636122988694"
+published_at: 2026-12-30T11:06:21Z
 metrics_source: "Ubersuggest live, locId 2840, verified 2026-12-30"
 target_keyword: "carcharodontosaurus vs spinosaurus"
 target_volume: 880
@@ -56,7 +59,7 @@ word_count: 1923
 
 Most "who would win" dinosaur fights are imaginary. **Carcharodontosaurus vs Spinosaurus** is not. These two giants
 lived in the same place at the same time: the river country of North Africa, about 100 to 94 million years ago. Their
-teeth turn up in the same Moroccan sandstones. Their first skeletons were dug up by the same scientist, Ernst
+teeth turn up in the same Moroccan sandstones. Their first skeletons were described by the same scientist, Ernst
 Stromer, and both were destroyed in the same 1944 bombing raid.
 
 So the better question isn't only who would win. It's how two of the biggest meat-eaters ever found managed to share
@@ -116,7 +119,7 @@ river deposits favor tough teeth over fragile bones. But the main answer seems t
 long with toothed snouts, lungfish, and big crocodile relatives. That's an enormous amount of meat that never walked on
 land. A predator that could fish had a food supply that the land hunters couldn't touch.
 
-**Their teeth prove they split it.** Teeth hold a chemical record of what an animal ate and drank. A 2010 study of
+**Their teeth suggest they split it.** Teeth hold a chemical record of what an animal ate and drank. A 2010 study of
 oxygen in spinosaurid teeth found values close to those of turtles and crocodiles, which suggests they spent much of
 their time in water. A 2018 study of calcium in Kem Kem teeth went further. It found that *Spinosaurus* and its
 relatives ate more water-dwelling prey than the other big predators did, while *Carcharodontosaurus* and the
@@ -224,6 +227,6 @@ It's the puzzle of why North Africa's mid-Cretaceous rocks hold so many big pred
 likely answer is that the rivers were full of large fish, which fed predators like *Spinosaurus* without competing
 with the land hunters.
 
-**Were both dinosaurs discovered by the same person?**
+**Were both dinosaurs named by the same person?**
 Yes. Ernst Stromer named *Spinosaurus* in 1915 and *Carcharodontosaurus* in 1931. Both original skeletons were
 destroyed when the Munich museum holding them was bombed in April 1944.
