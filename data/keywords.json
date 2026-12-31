@@ -3221,21 +3221,45 @@
    ],
    "live_url": "https://jurassicapparel.com/blogs/blog/carcharodontosaurus-vs-spinosaurus",
    "shopify_article_id": "gid://shopify/Article/636122988694"
-  }
- ],
- "next_up": [
+  },
   {
    "keyword": "carcharodontosaurus vs giganotosaurus",
    "volume": 480,
    "sd": 30,
    "cpc": 0,
    "intent": "Informational",
-   "verified": "2026-12-30",
-   "status": "next_up",
+   "verified": "2026-12-31",
+   "status": "published",
    "seasonality": "Nov 2025 480, Dec 590, Jan-Feb 480, Mar-Apr 590, May 480, Jun-Jul 390, Aug-Nov 480",
    "peak_volume": 590,
    "peak_month": "202603",
-   "note": "next_up for Day 102 (Thu 2026-12-31). SD 30 winnable; reverse order 'giganotosaurus vs carcharodontosaurus' 480 SD 32 as secondary. Closest-cousin pair, completes the carcharodontosaurid cluster. Duplicate check 2026-12-30: Shopify title:*giganoto* has no such page; repo has no file."
+   "note": "Day 102. Near-twin cousins split by the South Atlantic: table, vicariance, histories, parallel worlds (rebbachisaurids, Argentinosaurus myth, Mapusaurus), how to tell apart, coin-toss verdict, FAQ. Sells Allosaurus hoodie + T. rex shirts/poster. No product for either animal (#86, #88).",
+   "date": "2026-12-31",
+   "slug": "carcharodontosaurus-vs-giganotosaurus",
+   "source": "keyword_overview",
+   "secondary": [
+    {
+     "keyword": "giganotosaurus vs carcharodontosaurus",
+     "volume": 480,
+     "sd": 32,
+     "cpc": 0
+    }
+   ]
+  }
+ ],
+ "next_up": [
+  {
+   "keyword": "acrocanthosaurus vs t rex",
+   "volume": 390,
+   "sd": 32,
+   "cpc": 0,
+   "intent": "Informational",
+   "verified": "2026-12-31",
+   "status": "next_up",
+   "seasonality": "Nov-Dec 2025 480, Jan-Feb 390, Mar-Apr 480, May 390, Jun-Jul 320, Aug-Nov 390",
+   "peak_volume": 480,
+   "peak_month": "202603",
+   "note": "next_up for Day 103 (Fri 2027-01-01). SD 32 stretch. Duplicate check 2026-12-31: Shopify title:*acrocantho* returned only the dinosaur-facts profile; repo has no file."
   }
  ],
  "queued_seasonal": [

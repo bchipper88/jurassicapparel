@@ -1364,15 +1364,29 @@ Ubersuggest figure that justified it.
   t-rex-vs-spinosaurus.
   **LIVE:** https://jurassicapparel.com/blogs/blog/carcharodontosaurus-vs-spinosaurus
 
+- ✅ **2026-12-31 — `carcharodontosaurus vs giganotosaurus`** — **480/mo** | Nov 2025 480, Dec 590, Jan–Feb 480,
+  **Mar–Apr 590**, May 480, Jun–Jul 390, Aug–Nov 480 | **SD 30** (winnable) | $0 CPC | Informational | Day 102.
+  Re-verified 2026-12-31 (`keyword_overview`, locId 2840), unchanged from 12-30. Secondary: `giganotosaurus vs
+  carcharodontosaurus` 480/mo SD 32 $0 (identical curve).
+  → `content/articles/2026-12-31-carcharodontosaurus-vs-giganotosaurus.md` (slug `carcharodontosaurus-vs-giganotosaurus`,
+  ~1,780 words). Near-twin cousins split by the opening South Atlantic: at-a-glance table, vicariance story (Sereno et al.
+  1996), each animal's history (neotype 2007, larger 1998 jaw), parallel worlds (rebbachisaurids on both sides;
+  Argentinosaurus myth, Mapusaurus), how to tell apart (chin, skull details, location), coin-toss verdict, 6-question FAQ.
+  Sells Allosaurus hoodie, T-Rex adult + kids shirts, T-Rex Sunset poster + dinosaur-shirts, kids-dinosaur-apparel,
+  dinosaur-hoodie, dinosaur-posters. **No product for either animal** (#86, #88). Completes the carcharodontosaurid cluster.
+
 ## 🎯 NEXT UP
 
-- 🎯 **Day 102 (Thu 2026-12-31): `carcharodontosaurus vs giganotosaurus`** — **480/mo** | **SD 30** | $0 CPC | Informational
-  (`keyword_overview`, locId 2840, 2026-12-30). Nov 2025 480, **Dec 590**, Jan–Feb 480, **Mar–Apr 590**, May 480, Jun–Jul
-  390, Aug–Nov 480. Flat, winnable. Secondary: `giganotosaurus vs carcharodontosaurus` 480/mo SD 32 (same curve). The two
-  closest cousins in the family, near-identical in size, on either side of a newly opened South Atlantic; completes the
-  carcharodontosaurid cluster (six pages). Duplicate check 2026-12-30: Shopify `title:*giganoto*` returned the fact file
-  and three matchups, none this pair; repo has no file. **No product for either animal** (#81, #88) — sells Allosaurus
-  hoodie + collections. Backup: `acrocanthosaurus vs t rex` 390 SD 32 (re-pulled 12-30).
+- 🎯 **Day 103 (Fri 2027-01-01): `acrocanthosaurus vs t rex`** — **390/mo** | **SD 32** (stretch) | $0 CPC | Informational
+  (`keyword_overview`, locId 2840, 2026-12-31). Nov–Dec 2025 480, Jan–Feb 390, **Mar–Apr 480**, May 390, Jun–Jul 320,
+  Aug–Nov 390. Flat. The one carcharodontosaurid-family giant that lived in North America, and the predator T. rex's
+  ancestors grew up under. Duplicate check 2026-12-31: Shopify `title:*acrocantho*` returned only the dinosaur-facts
+  profile; repo has no file. No Acrocanthosaurus product — sells T. rex products + Allosaurus hoodie. Jan 1 is also the
+  monthly scan, which should restock the queue.
+
+- ✅ **Day 102 (Thu 2026-12-31): `carcharodontosaurus vs giganotosaurus` published** (planned target held, see ✅ Published).
+  Also pulled: `giganotosaurus vs carcharodontosaurus` 480 SD 32 (secondary), `acrocanthosaurus vs t rex` 390 SD 32
+  (tomorrow).
 
 - ✅ **Day 101 (Wed 2026-12-30): `carcharodontosaurus vs spinosaurus` published** (planned target held, see ✅ Published).
   Also pulled: `spinosaurus vs carcharodontosaurus` 880 SD 33 (secondary), `carcharodontosaurus vs giganotosaurus` **480
