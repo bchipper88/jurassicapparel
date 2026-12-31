@@ -2,7 +2,10 @@
 title: "Carcharodontosaurus vs Giganotosaurus: Two Cousins on Either Side of a New Ocean"
 slug: carcharodontosaurus-vs-giganotosaurus
 date: 2026-12-31
-status: draft
+status: published
+live_url: https://jurassicapparel.com/blogs/blog/carcharodontosaurus-vs-giganotosaurus
+shopify_article_id: "gid://shopify/Article/636131573910"
+published_at: 2026-12-31T11:05:48Z
 metrics_source: "Ubersuggest live, locId 2840, verified 2026-12-31"
 target_keyword: "carcharodontosaurus vs giganotosaurus"
 target_volume: 480

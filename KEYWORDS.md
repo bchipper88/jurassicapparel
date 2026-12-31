@@ -1374,6 +1374,7 @@ Ubersuggest figure that justified it.
   Argentinosaurus myth, Mapusaurus), how to tell apart (chin, skull details, location), coin-toss verdict, 6-question FAQ.
   Sells Allosaurus hoodie, T-Rex adult + kids shirts, T-Rex Sunset poster + dinosaur-shirts, kids-dinosaur-apparel,
   dinosaur-hoodie, dinosaur-posters. **No product for either animal** (#86, #88). Completes the carcharodontosaurid cluster.
+  **LIVE:** https://jurassicapparel.com/blogs/blog/carcharodontosaurus-vs-giganotosaurus
 
 ## 🎯 NEXT UP
 
