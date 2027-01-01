@@ -2,7 +2,10 @@
 title: "Acrocanthosaurus vs T. rex: Two Kings of North America, 45 Million Years Apart"
 slug: acrocanthosaurus-vs-t-rex
 date: 2027-01-01
-status: draft
+status: published
+live_url: https://jurassicapparel.com/blogs/blog/acrocanthosaurus-vs-t-rex
+shopify_article_id: "gid://shopify/Article/636139896982"
+published_at: 2027-01-01T11:09:35Z
 metrics_source: "Ubersuggest live, locId 2840, verified 2027-01-01"
 target_keyword: "acrocanthosaurus vs t rex"
 target_volume: 390
@@ -98,7 +101,7 @@ rex* lived on the western half, Laramidia, along with *Triceratops* and *Edmonto
 **In between, the tyrannosaurs grew up.** When *Acrocanthosaurus* ruled, tyrannosaurs were small. Even 96 million years
 ago, *Moros* from Utah was about the weight of a person. The big allosauroids like *Acrocanthosaurus* disappeared
 from North America during the mid-Cretaceous, and after that the tyrannosaurs grew into the top-predator role. By the
-time *T. rex* arrived, it had held that role for more than 20 million years.
+time *T. rex* arrived, its family had held that role for more than 20 million years.
 
 So *Acrocanthosaurus* isn't *T. rex*'s rival so much as its predecessor. It held the job first.
 
@@ -130,7 +133,7 @@ back off, let blood loss do the work. Its arms were short compared to its body b
 of motion suggests it used them to hold prey close against its chest.
 
 **Its family.** *Acrocanthosaurus* is usually placed with the carcharodontosaurids, the family of *Carcharodontosaurus*
-and *Giganotosaurus*, and it's an older cousin of *Allosaurus*'s line. Despite what some old descriptions say, it is not
+and *Giganotosaurus*, and it sits on the same allosauroid branch as the older *Allosaurus*. Despite what some old descriptions say, it is not
 a close relative of *T. rex*. The two sit on different main branches of the theropod tree. For the basic profile, see
 our [Acrocanthosaurus fact file](/blogs/dinosaur-facts/acrocanthosaurus-the-high-spined-predator-of-the-cretaceous).
 

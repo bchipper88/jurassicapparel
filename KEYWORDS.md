@@ -1387,6 +1387,7 @@ Ubersuggest figure that justified it.
   how to tell apart, 6-question FAQ. Sells T-Rex adult + kids shirts, Sunset T-Rex hoodie, T-Rex Sunset poster,
   Allosaurus hoodie + dinosaur-shirts, kids-dinosaur-apparel, dinosaur-hoodie, dinosaur-posters. **No Acrocanthosaurus
   product.** Corrects the live fact file's "closely related to T. rex" (BACKLOG #89).
+  **LIVE:** https://jurassicapparel.com/blogs/blog/acrocanthosaurus-vs-t-rex
 
 ## 🎯 NEXT UP
 
