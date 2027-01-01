@@ -1,100 +1,89 @@
 # Strategy — Jurassic Apparel
 
-**Written:** 2026-12-01 (replaces the 2026-11-01 version) · **Next review:** 2027-01-01
-**Basis:** Ubersuggest `domain_overview`, `seo_opportunities` (1,766 keyword rows), the 2026-11-26 tracked-position
-collection (69 of 91 keywords), and a live Shopify collection recount. All figures US (`locId 2840`), pulled 2026-12-01
-unless marked otherwise.
+**Written:** 2027-01-01 (replaces the 2026-12-01 version) · **Next review:** 2027-02-01
+**Basis:** Ubersuggest `domain_overview` and `seo_opportunities` (1,253 keyword rows)
+and a live Shopify recount of all 109 collections. All figures US (`locId 2840`), pulled 2027-01-01 unless marked.
 
 ---
 
 ## Where we are
 
-| Metric | 2026-08-30 | 2026-11-01 | 2026-12-01 |
+| Metric | 2026-08-30 | 2026-12-01 | 2027-01-01 |
 |---|---|---|---|
-| Domain authority | 17 | 16 | 15 |
-| Organic keywords | 4,544 | 4,392 | 4,392 (no new month yet) |
-| Est. monthly organic traffic | 1,141 (Jul) | 1,095 (Oct) | **1,117 (Oct, revised)**. Ubersuggest hasn't published November yet. |
-| Referring domains | 1,268 | 1,244 | 1,341 |
-| Tracked keywords: top 3 / positions 4–10 | — / 29 | 26 / 22 | **11 / 30** (2026-11-26 collection) |
-| Articles published | 0 | 42 | **72** |
-| Rescue briefs delivered / approved | 0 / 0 | 4 / 0 | **6 / 0** |
+| Domain authority | 17 | 15 | **14** |
+| Organic keywords | 4,544 | 4,392 | 4,602 |
+| Est. monthly organic traffic | 1,141 (Jul) | 1,117 (Oct) | **1,523 (Nov)**; Nov 2025 was 1,445 |
+| Referring domains | 1,268 | 1,341 | 2,228 (see below) |
+| Top-3 keywords (Ubersuggest tier count) | 39 (Jul) | 29 (Oct) | 18 (Nov) |
+| Articles published | 0 | 72 | **103** |
+| Rescue briefs delivered / approved | 0 / 0 | 6 / 0 | 6 / 0 |
 
-**What November did:** thirty articles shipped, one a day, and all went live under standing approval. Positions 4–10
-went from 22 to 30, ahead of the 25 target. But **top 3 fell from 26 to 11**. Most of that loss is Google swapping
-which of our own URLs ranks for a head term (#77), not competitors beating us. The November traffic figure is still
-missing, so the traffic verdict on the Christmas pages has to wait for the January review.
+**What December did:** thirty-one articles, one a day, all live the same day under standing approval. November
+traffic came in at **1,523**, up 36% on October and the first month above the same month last year since the routine
+started. That's inside the 1,100–1,500 range the December strategy set, at the top of it. It was the month the
+Christmas pages were meant to catch, so it's the first traffic evidence that the daily pages are being found.
 
-## What November taught us
+**What didn't move:** the top of the rankings. Top-3 keywords kept falling (29 → 18), the same striking-distance list
+sits where it was a month ago, and no rescue has been approved. DA slipped to 14. The referring-domain jump (1,341 →
+2,228) came with DA falling, which usually means low-quality links pointing at us. It's not something we built and I'm
+not counting it as progress.
 
-1. **Informational clusters work at our authority.** November ran in tight clusters: T. rex (teeth, skull, size,
-   footprint, feathers, range), then deep time (K-Pg, Hell Creek, Cretaceous, Jurassic, Morrison), then the visit
-   cluster (Dinosaur Ridge, Dinosaur National Monument). Each page links into its siblings, so every new page
-   strengthens the ones already up. It's cheaper to win at DA 15 than scattered one-off terms.
-2. **Our biggest losses are self-inflicted.** Top-3 rankings fell because several of our own URLs compete for the
-   same term: product vs collection for backpacks, purses and adult apparel, and a tag page vs the article for
-   *Irritator*. On the blog side, three live T. rex facts posts split one term (only one ranks), and so do two
-   flying-dinosaur pages. Adding new pages doesn't fix any of this.
-3. **The approval queue has now stalled for three months.** No rescue has been approved since the first brief on
-   2026-09-24. Socks (the December term) is about to miss its second peak. The November strategy said to shrink briefs
-   if none were approved, and that's now the rule: every brief leads with the **two-minute version** (a title, a meta
-   description or one redirect), with the full rewrite as optional.
-4. **The store kept growing.** New `dinosaur-pajamas` (9), `dinosaur-sweatshirts` (16) and `dinosaur-gifts-for-adults`
-   (32) collections; Christmas 72 → 86, Christmas sweaters 13 → 17. #21, the oldest high-priority merchandising ask,
-   is now done.
-5. **Striking distance moved.** The flying-dinosaurs post went from outside the top 50 to **#21 for `dinosaurs that
-   fly` (27,100/mo, SD 23)** with no edits. That's the largest single opportunity in the scan, and it makes the
-   existing #65 brief more valuable, not less.
+## What December taught us
 
-## The plays, re-ranked for December–February
+1. **Matchups are the best evergreen vein we've found.** The "X vs T. rex" and predator-family pages (28 of them now)
+   are informational, flat all year with a March–April bump, sit at SD 30–33, and each one links into the others. They
+   also sell: every page points at T. rex shirts, hoodies and posters, which are our deepest-stocked designs.
+2. **Our species fact files are hurting us.** Three in a row (Carnotaurus #87, Carcharodontosaurus #88,
+   Acrocanthosaurus #89) have basic errors, and the matchups that link to them now contradict them. These are the pages
+   that rank for the species names. Fixing them is cheap and gated.
+3. **The rescue track is closed in practice.** The December strategy said that if nothing was approved by January,
+   the daily slot should go fully to new pages. Nothing was. So: **every daily slot goes to new content.** Rescue
+   findings still get logged, as two-minute asks in the daily update, but I won't spend writing days on full rewrite
+   briefs until one is approved.
+4. **We keep finding demand we can't sell.** Spinosaurus, Giganotosaurus, Carcharodontosaurus and Mosasaurus together
+   drive most of the matchup volume, and we have no product for any of them (#86, #83). A single print of each would
+   let a dozen live pages sell their own subject.
 
-### Play 1: rescue the pages we already have *(owner, two minutes each where possible)*
+## The plays for January–March
 
-In deadline order:
+### Play 1: daily matchups and spring terms *(agent, daily)*
 
-| # | Page | Term (vol, SD) | Today | Two-minute version |
-|---|---|---|---|---|
-| 1 | Socks post (`content/rescues/2026-10-02-…`) | `dinosaur socks` (Dec 1,900) | #19 | Retitle to the brief's H1 |
-| 2 | Flying dinosaurs (#65) | `dinosaurs that fly` 27,100 SD 23; `flying dinosaurs names` 5,400 | #21 / #9 | 301 the duplicate `dinosaur-facts` post to it |
-| 3 | T. rex facts (#76, new brief) | `t rex facts` 5,400 SD 29, Mar–May 9,900 | #18–#35 | 301 the two non-ranking facts posts to the Top 10 post |
-| 4 | URL swaps (#77, new brief) | `dinosaur backpacks` 5,400 SD 17 and others | #19 | One footer line on each backpack listing |
-| 5 | Gifts consolidation (#12) | `dinosaur gifts` Dec 4,400 | — | after Christmas, re-time for Valentine's/birthdays |
+- **January:** finish the tyrannosaur cluster: `tarbosaurus vs t rex` (1,000, SD 32), then `albertosaurus vs t rex`
+  (210, SD 30). Then marine and crossover matchups ahead of March: `mosasaurus vs t rex` (260, Mar 480),
+  `allosaurus vs spinosaurus` (260). Restock from `keyword_suggestions` on "vs t rex" and "vs spinosaurus" mid-month.
+- **February:** summer apparel goes up 4–8 weeks ahead of its ramp: `dinosaur swimsuit` (Jun 590) early February,
+  `hawaiian dinosaur shirt` (Jun 390) mid-February, polos in March. Check each for collection cannibalisation first;
+  the swimsuit collection already ranks #2 for the plural.
+- Rules that held: duplicate-check Shopify and the repo before writing; SD ≤ 32 for matchups with a clearly better
+  page; every page links to 3–6 stocked collections and 2–3 siblings; no size or color claims unless re-read from the
+  listing that day.
 
-### Play 2: informational clusters, one article a day *(agent, daily)*
+### Play 2: two-minute asks for the owner *(owner)*
 
-These terms peak in spring (school dinosaur units in March–May, visit season from January to July). Publishing
-December–February gives them eight to sixteen weeks to settle. Rules that held up in November:
-- **Check the 323-post `dinosaur-facts` blog and the `blog` blog before writing.** Most species already have a page
-  there. A species term is a rescue, not a new post.
-- SD ≤ 30 is the default. SD 31–40 only when the SERP shows a site of DA ≤ 35 on page one (that's how Dinosaur National
-  Monument qualified).
-- Every page links to 3–6 stocked collections and two or three siblings in its cluster.
+In value order. None needs a rewrite:
 
-**Next clusters:** the Morrison matchups (`stegosaurus vs allosaurus` 720 SD 31), then a sweep of the striking-distance
-species posts the scan surfaced, as rescue briefs (alamosaurus 9,900 #15, velociraptor size 8,100 #20, ornithomimus
-6,600 #22). Then Valentine's Day: `valentine dinosaurs` 2,400 SD 28 ranks #27 on an existing post, so that's a rescue
-too, and it needs to be done by mid-January.
+| # | Ask | Why |
+|---|---|---|
+| 1 | #86: one Spinosaurus (and ideally Giganotosaurus) print, adult + kids tee | The matchup cluster can only sell the T. rex side |
+| 2 | #72: Valentine's products listed by mid-January | Two live Valentine's posts with nothing seasonal to sell |
+| 3 | #65: 301 the duplicate flying-dinosaurs post | `dinosaurs that fly` 27,100/mo, still #21 |
+| 4 | #87/#88/#89: fix the worst sentences in three fact files | They contradict the matchups that link to them |
+| 5 | #60: kids' shoe sizes buyable | Open since 2026-10-23 |
+| 6 | #79/#90: bulk-template product meta descriptions | 671 duplicates site-wide |
 
-### Play 3: catalog fixes that unlock demand *(owner, merchandising)*
+### Play 3: merchandising decisions with a deadline *(owner)*
 
-- **#60:** kids' shoe sizes still can't be bought. It's been open since 10-23.
-- **Unserved demand from this scan (new_content, SD ≤ 30):** `dino mask` 8,100, `inflatable dinosaur` / `dinosaur blow
-  up` 5,400–6,600, `t rex costume` 5,400, `dinosaur onesie` 3,600, `dinosaur costume adult` 3,600, dinosaur party
-  supplies 4,400. None of these can be sold today. Costume demand peaks in October, so a decision by June is in time
-  for October 2027.
-- **#25 shipping policy page** is still empty.
+- Costumes, inflatables and masks (`inflatable dinosaur outfit` 22,200 SD 32, `dino mask` 6,600, `t rex costume`
+  5,400): decide by **June 2027** for October.
+- Christmas backlog items (#17, #22, #29, #30, #34): re-timed to **August 2027**.
 
-## What success looks like by 2027-01-01
+## What success looks like by 2027-02-01
 
-Honest ranges, with assumptions:
+- **December traffic estimate 1,400–1,800** when Ubersuggest publishes it (Dec 2025 was 1,478). Under 1,400 would mean
+  November was the Christmas pages' peak rather than a new floor.
+- **Top-3 count stops falling** (18 in November). Without #77 being worked, 15–20 is the realistic range.
+- **31 more articles**, all live same day. At least four of them in the summer-apparel set by the end of February.
+- **One owner ask done from Play 2.** If none is, the February strategy will say so and drop Play 2 to a monthly
+  digest instead of daily mentions.
 
-- **At least one rescue live.** If the owner does only the two-minute versions of items 1–3 in Play 1, we'd expect
-  `dinosaurs that fly` and `t rex facts` to move into the top 15 within four to six weeks. If nothing is approved by
-  January, the January strategy should say plainly that the rescue track is closed and put the daily slot fully into
-  new clusters.
-- **Top 3 back to 18 or more** (11 on 11-26). This depends on #77. Without it, expect 10–15.
-- **Positions 4–10 at 30 or more** (30 today).
-- **November traffic estimate 1,100–1,500** when Ubersuggest publishes it (Nov 2025 was 1,445). Under 1,100 would
-  mean the Christmas pages didn't rank. The January review would then move Christmas 2027 content to August–September.
-
-Assumptions: no algorithm shock, one article a day continues, publishing stays unattended (it has worked on
-recent runs), and the Ubersuggest daily quota holds (#63).
+Assumptions: no algorithm shock, publishing stays unattended, the Ubersuggest daily quota holds (#63).

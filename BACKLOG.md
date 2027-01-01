@@ -5,6 +5,20 @@ scopes and proposes. The owner executes or approves.
 
 Ordered by value ÷ effort. Discovered 2026-08-30 unless noted.
 
+### Monthly review — 2027-01-01
+
+**Closed this month:** **#74** (rank tracking resumed on its own on 2026-11-23; nothing to do). The product half of
+**#81** is merged into **#86** (one Spinosaurus ask, not two); #81 now covers only the duplicate Hell Heron posts.
+
+**Re-timed, not deleted:** the Christmas-window items (**#17, #22, #29, #30, #34**) missed the 2026 season. They still
+matter, but the next deadline is **August 2027**, when Christmas content and listings need to be ready. Don't work
+them before July.
+
+**Still the top owner asks, in order:** #86 (Spinosaurus/Giganotosaurus/Carcharodontosaurus print), #72 (Valentine's
+products, needs listing by mid-January), #60 (kids' shoe sizes), #25 (shipping policy page), #83, the socks retitle.
+
+**New this month:** #89 (Acrocanthosaurus fact file errors), #90 (the 2027-01-01 scan).
+
 ### Monthly review — 2026-12-01
 
 **Closed this month:** **#21**: a `dinosaur-pajamas` collection now exists (created 2026-11-09, 9 ACTIVE with
@@ -1681,7 +1695,7 @@ I checked all 53 posts this routine has published, by ID: **the other 52 are liv
 admin (Online Store → Blog posts → *Dinosaur Hats* → Visible). I haven't republished it: it's an existing page, so
 under the charter it's yours to decide.
 
-## 74. Ubersuggest rank tracking skipped its 2026-11-11 collection; the 11-16 weekly pull has no new data 🟢 LOW — tooling / measurement — added 2026-11-16
+## 74. ~~Ubersuggest rank tracking skipped its 2026-11-11 collection; the 11-16 weekly pull has no new data~~ ✅ CLOSED 2027-01-01 (resolved itself 2026-11-23) — added 2026-11-16
 
 `project_position_info` (locId 2840, 2026-10-17..2026-11-16) returned `done: true` with `next_update: 2026-11-11`, but
 the latest collection is still **2026-11-04** (82 of 91 keywords; 5 have no date). Last week's report promised 11-11.
@@ -1824,7 +1838,7 @@ in the species-post sweep in `STRATEGY.md`. Today's article links only the `dino
 ## 81. Spinosaurus: no ACTIVE products, and two near-duplicate live "Hell Heron" posts in `blog` 🟢 LOW — merchandising / blog consolidation — added 2026-12-03
 
 Found while vetting tomorrow's target (Shopify `products` and `articles`, 2026-12-03).
-- **No sellable Spinosaurus product.** `products(query: "title:*spinosaurus* AND status:active")` returns nothing, yet
+- *(2027-01-01: this ask is merged into #86.)* **No sellable Spinosaurus product.** `products(query: "title:*spinosaurus* AND status:active")` returns nothing, yet
   `t rex vs spinosaurus` is 5,400/mo (SD 34; Mar 12,100) and Spinosaurus is a top-five kid favorite. A matchup page can
   only sell the T. rex side. **Ask:** is one Spinosaurus print (adult tee + kids tee) worth adding to the POD line?
 - **Duplicate posts.** Four Spinosaurus posts are live in `blog`, and two of them are the same story:
@@ -1909,3 +1923,37 @@ handle (`carcharodonto-saurus`) and H1 ("Carcharodonto-saurus") are also hyphena
 `content/rescues/`). Separately, `title:*carcharo*` returns no product, while the Carcharodontosaurus matchups now
 total ~2,200/mo (vs T. rex 880, vs Spinosaurus 880, vs Giganotosaurus 480). Same owner question as #86.
 
+## 89. The live Acrocanthosaurus fact file has factual errors 🟢 LOW — blog accuracy — added 2027-01-01
+
+`/blogs/dinosaur-facts/acrocanthosaurus-the-high-spined-predator-of-the-cretaceous` (read via Admin API 2027-01-01) says
+Acrocanthosaurus is "closely related to the all-time famous Tyrannosaurus Rex" (it isn't: it's an allosauroid,
+usually placed with the carcharodontosaurids), that it was "described in 1950 by paleontologist Everett C. Olson" (it
+was named by J. Willis Stovall and Wann Langston Jr.), and that its fossils come "primarily from the eastern United
+States" (the main finds are from Oklahoma and Texas). It also claims possible group hunting on "Science Daily" with no
+link, and the body ends with a stray "```" that shows on the page. The H1 in the body ("The Spiky Predator") doesn't
+match the title ("The High-Spined Predator"). Today's `acrocanthosaurus-vs-t-rex` post links to it and says plainly
+that the two aren't close relatives, so the two pages now disagree. **Two-minute version (owner):** delete the stray
+backticks and change "closely related to" to "a distant relative of". A fuller fix is a rescue brief, queued behind
+#87 and #88.
+
+## 90. Monthly opportunity scan, 2027-01-01: November traffic up to 1,523, DA down to 14, the same 671 duplicate meta descriptions 🟡 MEDIUM — SEO / measurement — added 2027-01-01
+
+From `seo_opportunities` (project 0e26…5e39) and `domain_overview` (locId 2840), both 2027-01-01.
+- **Traffic:** Ubersuggest's November 2026 estimate is **1,523** (October 1,117; November 2025 1,445). That's the first
+  month above last year since the routine started. DA is **14** (15 on 12-01, 17 at the start). Referring domains show
+  2,228 against 1,341 a month ago; a jump that size with DA falling usually means low-quality links, so I'm not
+  reading it as a win. Organic keywords 4,602. Top-tier (top 3) keywords in Ubersuggest's count fell to 18 (29 in
+  October), which matches #77.
+- **Site audit:** unchanged from December. 671 duplicate meta descriptions (was 672), 195 long titles, 8 duplicate
+  titles, 2 short titles. The #79 ask (bulk-template product meta descriptions) still stands.
+- **Striking distance:** same top list as December, no movement: `dinosaurs that fly` 27,100 #21 (#65), `alamosaurus
+  dinosaur` 9,900 #15, `size of velociraptor` 8,100 #20, `dinosaur carnivore` 6,600 #15, `dinosaur ornithomimus` 6,600
+  #22, the T. rex facts set #18–#35 (#76), `dinosaur pentaceratops` 4,400 #29 (SD 17). **New on the list:** `dinosaur
+  shirt` 2,400 SD 15 at #20 on `/collections/adult-dinosaur-apparel`, and `what did t rex eat` 2,400 SD 31–35 at #11 on
+  the T. rex diet post. Both are rescue candidates; neither needs a new page.
+- **Unserved demand:** the same costume/inflatable/mask list as #79 (`inflatable dinosaur outfit` 22,200 SD 32 is new
+  at the top). Decision needed by June 2027.
+- **Queue restock (new pages we can sell into):** `tarbosaurus vs t rex` 1,000 SD 32, `albertosaurus vs t rex` 210
+  SD 30, `mosasaurus vs t rex` 260 SD 32 (Mar 480), `allosaurus vs spinosaurus` 260 SD 32, `dinosaur swimsuit` 260 SD
+  27 (Mar–Jun ramp; ship early February). Logged in KEYWORDS.md.
+- **Not done this month:** the #87 and #88 fact-file briefs, and a re-check of #77. Both carry to the next quiet day.

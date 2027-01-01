@@ -3,7 +3,7 @@
 The content queue. One article a day comes off this list. Every entry carries the real
 Ubersuggest figure that justified it.
 
-**All data US (`locId 2840`).** Research pulls: 2026-08-30, 2026-09-05, 2026-09-23, 2026-09-24, 2026-09-26, 2026-09-27, 2026-09-30, 2026-10-01, 2026-10-02, 2026-10-04, 2026-10-05, 2026-10-06, 2026-10-09, 2026-10-10, 2026-10-11, 2026-10-12, 2026-10-13, 2026-10-15, 2026-10-16, 2026-10-17, 2026-10-18, 2026-10-19, 2026-10-20, 2026-10-21, 2026-10-22, 2026-10-23, 2026-10-24, 2026-10-25, …, 2026-11-13, 2026-11-14.
+**All data US (`locId 2840`).** Research pulls: 2026-08-30, 2026-09-05, 2026-09-23, 2026-09-24, 2026-09-26, 2026-09-27, 2026-09-30, 2026-10-01, 2026-10-02, 2026-10-04, 2026-10-05, 2026-10-06, 2026-10-09, 2026-10-10, 2026-10-11, 2026-10-12, 2026-10-13, 2026-10-15, 2026-10-16, 2026-10-17, 2026-10-18, 2026-10-19, 2026-10-20, 2026-10-21, 2026-10-22, 2026-10-23, 2026-10-24, 2026-10-25, …, 2026-11-13, 2026-11-14, …, 2027-01-01.
 
 ## Status Legend
 - 🎯 **Next up** — selected for the next article
@@ -1376,14 +1376,33 @@ Ubersuggest figure that justified it.
   dinosaur-hoodie, dinosaur-posters. **No product for either animal** (#86, #88). Completes the carcharodontosaurid cluster.
   **LIVE:** https://jurassicapparel.com/blogs/blog/carcharodontosaurus-vs-giganotosaurus
 
+- ✅ **2027-01-01 — `acrocanthosaurus vs t rex`** — **390/mo** | Nov–Dec 2025 480, Jan–Feb 390, **Mar–Apr 480**, May 390,
+  Jun–Jul 320, Aug–Nov 390 | **SD 32** (stretch) | $0 CPC | Informational | Day 103.
+  Re-verified 2027-01-01 (`keyword_overview`, locId 2840), unchanged from 12-31. Secondary: `t rex vs acrocanthosaurus`
+  390/mo SD 32 $0 (identical curve).
+  → `content/articles/2027-01-01-acrocanthosaurus-vs-t-rex.md` (slug `acrocanthosaurus-vs-t-rex`, ~1,810 words). The
+  one giant-predator pair that shared a continent: at-a-glance table, "same continent, different North America" (united
+  continent vs Laramidia, seaway ~100 Ma, Moros), the high-spined lizard (Stovall & Langston 1950, Fran at Raleigh, Glen
+  Rose tracks as likely-not-certain, prey and neighbors), T. rex the bone-crusher, verdict (T. rex, with room to spare),
+  how to tell apart, 6-question FAQ. Sells T-Rex adult + kids shirts, Sunset T-Rex hoodie, T-Rex Sunset poster,
+  Allosaurus hoodie + dinosaur-shirts, kids-dinosaur-apparel, dinosaur-hoodie, dinosaur-posters. **No Acrocanthosaurus
+  product.** Corrects the live fact file's "closely related to T. rex" (BACKLOG #89).
+
 ## 🎯 NEXT UP
 
-- 🎯 **Day 103 (Fri 2027-01-01): `acrocanthosaurus vs t rex`** — **390/mo** | **SD 32** (stretch) | $0 CPC | Informational
-  (`keyword_overview`, locId 2840, 2026-12-31). Nov–Dec 2025 480, Jan–Feb 390, **Mar–Apr 480**, May 390, Jun–Jul 320,
-  Aug–Nov 390. Flat. The one carcharodontosaurid-family giant that lived in North America, and the predator T. rex's
-  ancestors grew up under. Duplicate check 2026-12-31: Shopify `title:*acrocantho*` returned only the dinosaur-facts
-  profile; repo has no file. No Acrocanthosaurus product — sells T. rex products + Allosaurus hoodie. Jan 1 is also the
-  monthly scan, which should restock the queue.
+- 🎯 **Day 104 (Sat 2027-01-02): `tarbosaurus vs t rex`** — **1,000/mo** | **SD 32** (stretch) | $0 CPC | Informational
+  (`keyword_overview`, locId 2840, 2027-01-01). Oct–Dec 2025 1,300, Jan–Feb 1,000, **Mar–Apr 1,300**, May–Jul 1,000, Aug
+  880, Sep 1,300, Oct 1,000. Flat-high. Secondary `t rex vs tarbosaurus` 1,000 SD 32 (identical). The closest cousin T.
+  rex had: Asia's tyrannosaur, and the "is it a T. rex?" debate. Duplicate check 2027-01-01: Shopify `title:*tarbosaur*`
+  returned only the dinosaur-facts profile (`/blogs/dinosaur-facts/tarbosaurus`); repo has no file; no Tarbosaurus
+  product. Sells T. rex products. Biggest matchup left in the tyrannosaur cluster.
+
+- ✅ **Day 103 (Fri 2027-01-01): `acrocanthosaurus vs t rex` published** (planned target held, see ✅ Published).
+  Also pulled (monthly scan): `t rex vs acrocanthosaurus` 390 SD 32 (secondary), `tarbosaurus vs t rex` **1,000 SD 32**
+  (tomorrow), `albertosaurus vs t rex` 210 SD 30, `mosasaurus vs t rex` 260 SD 32, `allosaurus vs spinosaurus` 260 SD 32,
+  `dinosaur swimsuit` 260 SD 27, `dinosaur hawaiian shirt` 210 SD 22, `dinosaur polo shirt` 110 SD 15, `dinosaur phone
+  case` 590 SD 22 (already owned; see 🔁), `acrocanthosaurus vs giganotosaurus` 70, `acrocanthosaurus vs allosaurus` 40,
+  `dilophosaurus vs t rex` 50, `st patricks day dinosaur shirt` 10 (all four skipped, too small).
 
 - ✅ **Day 102 (Thu 2026-12-31): `carcharodontosaurus vs giganotosaurus` published** (planned target held, see ✅ Published).
   Also pulled: `giganotosaurus vs carcharodontosaurus` 480 SD 32 (secondary), `acrocanthosaurus vs t rex` 390 SD 32
@@ -1677,7 +1696,7 @@ Tracked project keywords already include `dinosaur christmas`, `dinosaur christm
 - ✅ **dinosaur hat** — published 2026-10-27 (Day 36, see ✅ Published).
 - ✅ **dinosaur purse** — published 2026-10-04 (Day 14, see ✅ Published).
 - ✅ **dinosaur sweatshirt** — published 2026-10-06 (Day 16, see ✅ Published).
-- 📋 dinosaur polo shirt — 110/mo | SD 12 | $0.98 CPC — pulled 2026-10-06. Spring/summer curve (May 170, Dec 40). `dinosaur-polos` 15 ACTIVE. Schedule for April. *2026-10-29:* re-pulled 110/mo SD 12, unchanged; fold in `dinosaur golf shirt` (140, SD 12, $1.45, May–Jun 260) and `dinosaur golf polo` (70, SD 12) as one April page.
+- 📋 dinosaur polo shirt — 110/mo | SD 12 | $0.98 CPC — pulled 2026-10-06. Spring/summer curve (May 170, Dec 40). `dinosaur-polos` 15 ACTIVE. Schedule for April. *2026-10-29:* re-pulled 110/mo SD 12, unchanged. *2027-01-01:* 110/mo SD 15, $2.13, Aug 210 / May 170; `/collections/dinosaur-polos` ranks #6 for it (domain_overview), so check for cannibalisation first. Fold in `dinosaur golf shirt` (140, SD 12, $1.45, May–Jun 260) and `dinosaur golf polo` (70, SD 12) as one April page.
 - ⏭️ dinosaur poster — 1,600/mo | flat | **SD 40** — pulled 2026-10-04. Stretch at DA 16 and only 8
   posters live. Skip unless the range grows.
 - 🔁 dinosaur dress — 880/mo | SD 21 | $1.00 CPC — found 2026-10-02. Spring/summer curve (Dec 590);
@@ -1689,6 +1708,8 @@ Tracked project keywords already include `dinosaur christmas`, `dinosaur christm
 - 🔁 **dinosaur phone case** — 720/mo avg | flat 590–1,000 (Jul peak) | SD 25 | $0.87 CPC | Transactional
   Found 2026-10-01, reclassified the same day: `/collections/phone-cases` already ranks **#13**
   (tracked) and 62/62 are ACTIVE. That makes it a collection-copy rescue, not a post.
+  *2027-01-01:* 590/mo SD 22, collection at #16. A live post also exists (`/blogs/blog/dinosaur-phone-case`, not from this
+  routine). Stays 🔁.
 - ⏭️ **dinosaur leggings** — 320/mo avg | Nov 590 | SD 15 | $1.26 CPC | Transactional
   Skipped 2026-10-01. `/collections/dinosaur-leggings` already ranks **#3** (tracked). A post
   would only compete with it.
@@ -1701,6 +1722,8 @@ Tracked project keywords already include `dinosaur christmas`, `dinosaur christm
   numbers hold, but the curve is a summer one (Jun 390, Aug 390 → Dec 140, Jan 110, ramping again
   from March). Publishing now would go live into six months of decline while Christmas terms
   with 20× the peak volume are 5–6 weeks from their ramp. 10 ACTIVE products.
+  *2027-01-01:* `dinosaur hawaiian shirt` 210/mo SD 22, Jan 110 → Mar 260 → Jun 390. `dinosaur-hawaiian-shirts` 11. Still
+  mid-February.
 
 - 📋 **dinosaur shirt adults** — 1,000/mo | SD 44 | $0.80 CPC
   SD 44 is above the DA-17 threshold. Only worth it via the `adult-dinosaur-shirt`
@@ -1761,6 +1784,25 @@ Tracked project keywords already include `dinosaur christmas`, `dinosaur christm
   keyword set. Volume is tiny; the click value is not. A section, never a page.
 
 ---
+
+## 📋 QUEUE — Matchups and spring terms (added 2027-01-01 monthly scan)
+
+All `keyword_overview`, locId 2840, 2027-01-01. Duplicate-check each on Shopify and in the repo the day before writing.
+
+- 📋 **albertosaurus vs t rex** — 210/mo | Sep–Oct 2025 260, Jan 170, Feb 140 low, **Mar 260** | SD 30 | $0 | Informational.
+  Shopify has only the dinosaur-facts profile (`albertosaurus-the-agile-predator-of-the-late-cretaceous`). Follows
+  Tarbosaurus in the tyrannosaur cluster.
+- 📋 **mosasaurus vs t rex** — 260/mo | Nov–Feb 260, **Mar 480**, Apr–May 320, Aug–Oct 170–210 | SD 32 | $0 | Informational.
+  Publish by mid-February for the March bump. Sells the T. rex side only (no Mosasaurus product, #83).
+- 📋 **allosaurus vs spinosaurus** — 260/mo | Nov 170, Jan–Feb 260, **Mar 320** | SD 32 | $0 | Informational. Sells the
+  Allosaurus hoodie; no Spinosaurus product (#86).
+- 📋 **dinosaur swimsuit** — 260/mo | Nov–Dec 90–110 low, Jan 210, Feb 260, **Mar 480, May 480, Jun 590** | SD 27 | $1.15
+  CPC | Transactional. Ship early February. `dinosaur-swimsuits` 25, `womens-dinosaur-swimsuits` 14,
+  `mens-dinosaur-swimsuits` 4 (productsCount 2027-01-01; re-check ACTIVE). Watch: `/collections/womens-dinosaur-swimsuits`
+  already ranks **#2 for `dinosaur swimsuits`** (5,400). Duplicate-check and check that a post wouldn't compete with it
+  before writing; if it would, make it a collection rescue instead.
+- ⏭️ acrocanthosaurus vs giganotosaurus 70/mo SD 30; acrocanthosaurus vs allosaurus 40/mo SD 30; dilophosaurus vs t rex
+  50/mo SD 32; st patricks day dinosaur shirt 10/mo SD 24. Too small for a day (2027-01-01).
 
 ## 🔁 RESCUE QUEUE — striking distance (existing URLs, position 8–40)
 
