@@ -1400,6 +1400,7 @@ Ubersuggest figure that justified it.
   bigger build, verdict (T. rex on size), how to tell apart, 6-question FAQ. Sells T-Rex adult + kids shirts, Sunset
   T-Rex hoodie, T-Rex Sunset poster + dinosaur-shirts, kids-dinosaur-apparel, dinosaur-hoodie, dinosaur-posters. **No
   Tarbosaurus product.** Live fact file overstates length (BACKLOG #91).
+  **LIVE:** https://jurassicapparel.com/blogs/blog/tarbosaurus-vs-t-rex
 
 ## 🎯 NEXT UP
 

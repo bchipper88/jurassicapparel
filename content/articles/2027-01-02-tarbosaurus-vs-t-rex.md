@@ -2,7 +2,10 @@
 title: "Tarbosaurus vs T. rex: The Tyrant King's Closest Cousin"
 slug: tarbosaurus-vs-t-rex
 date: 2027-01-02
-status: draft
+status: published
+live_url: https://jurassicapparel.com/blogs/blog/tarbosaurus-vs-t-rex
+shopify_article_id: "gid://shopify/Article/636147695766"
+published_at: 2027-01-02T11:05:57Z
 metrics_source: "Ubersuggest live, locId 2840, verified 2027-01-02"
 target_keyword: "tarbosaurus vs t rex"
 target_volume: 1000
