@@ -1,6 +1,6 @@
 {
   "_comment": "Machine-readable mirror of KEYWORDS.md. Figures Ubersuggest, locId 2840. KEYWORDS.md is the human source of truth; keep them in sync.",
-  "pulled": "2026-12-29, 2027-01-01",
+  "pulled": "2026-12-29, 2027-01-01, 2027-01-02",
   "loc_id": 2840,
   "published": [
     {
@@ -3273,21 +3273,45 @@
       ],
       "live_url": "https://jurassicapparel.com/blogs/blog/acrocanthosaurus-vs-t-rex",
       "shopify_article_id": "gid://shopify/Article/636139896982"
-    }
-  ],
-  "next_up": [
+    },
     {
       "keyword": "tarbosaurus vs t rex",
       "volume": 1000,
       "sd": 32,
       "cpc": 0,
       "intent": "Informational",
-      "verified": "2027-01-01",
-      "status": "next_up",
+      "verified": "2027-01-02",
+      "status": "published",
       "seasonality": "Oct-Dec 2025 1300, Jan-Feb 1000, Mar-Apr 1300, May-Jul 1000, Aug 880, Sep 1300, Oct 1000",
       "peak_volume": 1300,
       "peak_month": "202603",
-      "note": "next_up for Day 104 (Sat 2027-01-02). SD 32 stretch. Secondary t rex vs tarbosaurus 1000 SD 32. Duplicate check 2027-01-01: Shopify title:*tarbosaur* returned only dinosaur-facts/tarbosaurus; repo has no file; no product."
+      "note": "Day 104. T. rex's closest cousin: table, 'is it a T. rex?' (Maleev 1955, Rozhdestvensky 1965, Hurum & Sabath 2003), origin debate, Nemegt world, tiniest arms, juvenile skull, 2012 smuggled skeleton, verdict T. rex on size, FAQ. Sells T. rex shirts/hoodie/poster. No Tarbosaurus product. Live fact file overstates length (#91).",
+      "date": "2027-01-02",
+      "slug": "tarbosaurus-vs-t-rex",
+      "source": "keyword_overview",
+      "secondary": [
+        {
+          "keyword": "t rex vs tarbosaurus",
+          "volume": 1000,
+          "sd": 32,
+          "cpc": 0
+        }
+      ]
+    }
+  ],
+  "next_up": [
+    {
+      "keyword": "albertosaurus vs t rex",
+      "volume": 210,
+      "sd": 30,
+      "cpc": 0,
+      "intent": "Informational",
+      "verified": "2027-01-02",
+      "status": "next_up",
+      "seasonality": "Sep-Oct 2025 260, Nov-Dec 210, Jan 170, Feb 140, Mar 260, Apr-May 210, Jun 170, Jul-Aug 140, Sep 210",
+      "peak_volume": 260,
+      "peak_month": "202603",
+      "note": "next_up for Day 105 (Sun 2027-01-03). SD 30. Duplicate check 2027-01-02: Shopify title:*albertosaur* returned only dinosaur-facts profile; repo has no file; no product."
     }
   ],
   "queued_seasonal": [
@@ -3580,8 +3604,8 @@
       "sd": 30,
       "cpc": 0,
       "intent": "Informational",
-      "verified": "2027-01-01",
-      "status": "queued",
+      "verified": "2027-01-02",
+      "status": "next_up",
       "source": "keyword_overview"
     },
     {

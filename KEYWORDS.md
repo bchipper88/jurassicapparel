@@ -1389,14 +1389,29 @@ Ubersuggest figure that justified it.
   product.** Corrects the live fact file's "closely related to T. rex" (BACKLOG #89).
   **LIVE:** https://jurassicapparel.com/blogs/blog/acrocanthosaurus-vs-t-rex
 
+- ✅ **2027-01-02 — `tarbosaurus vs t rex`** — **1,000/mo** | Oct–Dec 2025 1,300, Jan–Feb 1,000, **Mar–Apr 1,300**, May–Jul
+  1,000, Aug 880, Sep 1,300, Oct 1,000 | **SD 32** (stretch) | $0 CPC | Informational | Day 104.
+  Re-verified 2027-01-02 (`keyword_overview`, locId 2840), unchanged from 01-01. Secondary: `t rex vs tarbosaurus`
+  1,000/mo SD 32 $0 (identical curve).
+  → `content/articles/2027-01-02-tarbosaurus-vs-t-rex.md` (slug `tarbosaurus-vs-t-rex`, ~1,760 words). T. rex's closest
+  cousin: at-a-glance table, "is Tarbosaurus just a T. rex?" (Maleev 1955 as Tyrannosaurus bataar, Rozhdestvensky 1965,
+  Carpenter 1992, Hurum & Sabath 2003 skull differences, Asia-vs-North-America origin debate incl. T. mcraeensis 2024),
+  Nemegt world (Deinocheirus bite marks), tiniest arms, juvenile skull 2011, the 2012 smuggled-skeleton case, T. rex's
+  bigger build, verdict (T. rex on size), how to tell apart, 6-question FAQ. Sells T-Rex adult + kids shirts, Sunset
+  T-Rex hoodie, T-Rex Sunset poster + dinosaur-shirts, kids-dinosaur-apparel, dinosaur-hoodie, dinosaur-posters. **No
+  Tarbosaurus product.** Live fact file overstates length (BACKLOG #91).
+
 ## 🎯 NEXT UP
 
-- 🎯 **Day 104 (Sat 2027-01-02): `tarbosaurus vs t rex`** — **1,000/mo** | **SD 32** (stretch) | $0 CPC | Informational
-  (`keyword_overview`, locId 2840, 2027-01-01). Oct–Dec 2025 1,300, Jan–Feb 1,000, **Mar–Apr 1,300**, May–Jul 1,000, Aug
-  880, Sep 1,300, Oct 1,000. Flat-high. Secondary `t rex vs tarbosaurus` 1,000 SD 32 (identical). The closest cousin T.
-  rex had: Asia's tyrannosaur, and the "is it a T. rex?" debate. Duplicate check 2027-01-01: Shopify `title:*tarbosaur*`
-  returned only the dinosaur-facts profile (`/blogs/dinosaur-facts/tarbosaurus`); repo has no file; no Tarbosaurus
-  product. Sells T. rex products. Biggest matchup left in the tyrannosaur cluster.
+- 🎯 **Day 105 (Sun 2027-01-03): `albertosaurus vs t rex`** — **210/mo** | **SD 30** (winnable) | $0 CPC | Informational
+  (`keyword_overview`, locId 2840, 2027-01-02). Sep–Oct 2025 260, Nov–Dec 210, Jan 170, Feb 140 (low), **Mar 260**,
+  Apr–May 210, Jun 170, Jul–Aug 140, Sep 210. Publishing ~8 weeks ahead of the March bump. Duplicate check 2027-01-02:
+  Shopify `title:*albertosaur*` returned only the dinosaur-facts profile
+  (`/blogs/dinosaur-facts/albertosaurus-the-agile-predator-of-the-late-cretaceous`); repo has no file; no Albertosaurus
+  product. Sells T. rex products. The older, lighter tyrannosaurid of Alberta, and the Dry Island bonebed pack question.
+
+- ✅ **Day 104 (Sat 2027-01-02): `tarbosaurus vs t rex` published** (planned target held, see ✅ Published).
+  Also pulled: `t rex vs tarbosaurus` 1,000 SD 32 (secondary), `albertosaurus vs t rex` **210 SD 30** (tomorrow).
 
 - ✅ **Day 103 (Fri 2027-01-01): `acrocanthosaurus vs t rex` published** (planned target held, see ✅ Published).
   Also pulled (monthly scan): `t rex vs acrocanthosaurus` 390 SD 32 (secondary), `tarbosaurus vs t rex` **1,000 SD 32**
@@ -1790,9 +1805,6 @@ Tracked project keywords already include `dinosaur christmas`, `dinosaur christm
 
 All `keyword_overview`, locId 2840, 2027-01-01. Duplicate-check each on Shopify and in the repo the day before writing.
 
-- 📋 **albertosaurus vs t rex** — 210/mo | Sep–Oct 2025 260, Jan 170, Feb 140 low, **Mar 260** | SD 30 | $0 | Informational.
-  Shopify has only the dinosaur-facts profile (`albertosaurus-the-agile-predator-of-the-late-cretaceous`). Follows
-  Tarbosaurus in the tyrannosaur cluster.
 - 📋 **mosasaurus vs t rex** — 260/mo | Nov–Feb 260, **Mar 480**, Apr–May 320, Aug–Oct 170–210 | SD 32 | $0 | Informational.
   Publish by mid-February for the March bump. Sells the T. rex side only (no Mosasaurus product, #83).
 - 📋 **allosaurus vs spinosaurus** — 260/mo | Nov 170, Jan–Feb 260, **Mar 320** | SD 32 | $0 | Informational. Sells the

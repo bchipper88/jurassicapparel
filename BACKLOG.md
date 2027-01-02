@@ -1957,3 +1957,16 @@ From `seo_opportunities` (project 0e26…5e39) and `domain_overview` (locId 2840
   SD 30, `mosasaurus vs t rex` 260 SD 32 (Mar 480), `allosaurus vs spinosaurus` 260 SD 32, `dinosaur swimsuit` 260 SD
   27 (Mar–Jun ramp; ship early February). Logged in KEYWORDS.md.
 - **Not done this month:** the #87 and #88 fact-file briefs, and a re-check of #77. Both carry to the next quiet day.
+
+## 91. The live Tarbosaurus fact file overstates its size and contradicts itself on teeth 🟢 LOW — blog accuracy — added 2027-01-02
+
+`/blogs/dinosaur-facts/tarbosaurus` (read via Admin API 2027-01-02) gives the length as "12-13 meters (39-43 feet)".
+Most estimates put big adults around 10 m, with the largest maybe near 12 m; 13 m would make it longer than the
+biggest *T. rex*. It also calls the teeth "blade-like" and says they "could crush bone" in the same sentence (they were
+thick, bone-crushing teeth like *T. rex*'s, not blades), says its legs show it was "a fast runner" (not established for
+an adult), and gives the discovery only as "the 1940s" with no mention that it was first named *Tyrannosaurus bataar*
+(Maleev 1955). The weight (4-5 tons) is fine. The body also carries stray `<meta>` and `<title>` tags pasted inside the
+article HTML. Today's `tarbosaurus-vs-t-rex` post links to it and gives ~10 m, so the two pages disagree.
+**Two-minute version (owner):** change the length line to "Approximately 10-12 meters (33-39 feet)" and "blade-like
+teeth that could crush bone" to "thick teeth that could crush bone". Fourth fact file with errors this week (#87, #88,
+#89); these AI-written profiles look worth a batch audit.
